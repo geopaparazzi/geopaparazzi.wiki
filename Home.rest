@@ -1,1 +1,4 @@
+Test
+=====
+
 Welcome to the geopaparazzi wiki!
