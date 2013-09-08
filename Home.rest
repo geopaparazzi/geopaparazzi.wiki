@@ -1,5 +1,1 @@
-
-Test
-=======
-
-Welcome to the geopaparazzi wiki!
+Nothing here, go to: http://moovida.github.io/geopaparazzi/
