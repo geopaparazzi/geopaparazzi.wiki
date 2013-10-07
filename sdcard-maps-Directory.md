@@ -105,11 +105,16 @@ Note: for .mapurl extension:
 ***
 
 Tips: for .mapurl creation:
+  * possible restrictions of tile / wms servers
+      * the Application User should be aware that some tile / wms servers have restrictions of usage terms
+         * some do not permit the local storage of there tiles
+         * some only permit the usage for non-commercial purposes
+            * please take this into consideration when using the `mbtiles=` parameter   
   * for wms servern retrieve the 'GetCapabilities' Information:
-  * `wget 'http://fbinter.stadt-berlin.de/fb/wms/senstadt/plz?&SERVICE=WMS&REQUEST=GetCapabilities' -O Berliner_Postleitzahlen.txt`
-      * search for : 'LatLonBoundingBox'
-         * `<LatLonBoundingBox minx="13.0512" miny="52.3246" maxx="13.7785" maxy="52.6935" />`
-            * use these values for the bounds:   `bounds=13.0512 52.3246 13.7785 52.6935`
-      * search for : '`<SRS>EPSG:4326</SRS>`'
-         * geopaparazzi can only retrieve data from servers that support EPSG:4326 [Wsg84]
+      * `wget 'http://fbinter.stadt-berlin.de/fb/wms/senstadt/plz?&SERVICE=WMS&REQUEST=GetCapabilities' -O Berliner_Postleitzahlen.txt`
+         * search for : 'LatLonBoundingBox'
+            * `<LatLonBoundingBox minx="13.0512" miny="52.3246" maxx="13.7785" maxy="52.6935" />`
+               * use these values for the bounds:   `bounds=13.0512 52.3246 13.7785 52.6935`
+         * search for : '`<SRS>EPSG:4326</SRS>`'
+            * geopaparazzi can only retrieve data from servers that support EPSG:4326 [Wsg84]
 
