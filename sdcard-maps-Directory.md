@@ -107,7 +107,7 @@ Note: for .mapurl extension:
 Tips: for .mapurl creation:
   * possible restrictions of tile / wms servers
       * the Application User should be aware that some tile / wms servers have restrictions of usage terms
-         * some do not permit the local storage of there tiles
+         * some do not permit the local storage of their tiles
          * some only permit the usage for non-commercial purposes
             * please take this into consideration when using the `mbtiles=` parameter   
   * for wms servern retrieve the 'GetCapabilities' Information:
