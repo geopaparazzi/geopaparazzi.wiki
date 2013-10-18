@@ -77,7 +77,7 @@ this mbtiles implementation is based on the idea/concept: that, where possible, 
                  * for usage with 'blank' images
                     * 'blank' is when all 256*256 pixels have the same rgb value
                         * the value will be given in lowercase hex [`9d-e7-9c.rgb`]
-    * `map` [table] - this table 'connects' the specific z/x/y values to a 'tile_id
+    * `map` [table] - this table 'connects' the specific z/x/y values to a 'tile_id'
     * `tiles` [view] - this view 'brings together [map,images] what belongs together'
     * `metadata` [table] - holds information for the reading/writing application how to deal with this file
 
