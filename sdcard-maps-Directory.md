@@ -4,6 +4,14 @@ General Information about the sdcard/maps Directory and how it is used in geopap
 * since it is assumed that other Application will also use this directory for the reading of maps
   *  no assumptions are made as to the name of a sub-directory or in which directory a file has been placed
 
+***
+to every general rule, there are, of course, exceptions:
+* since 3.7.0 geopaparazzi creates a `defaulttiles` directory
+  *  here the tiles from the default online services (mapnik and opencycle) will be stored as .mbtiles files
+     *  `_mapnik.mbtiles` and `_opencycle.mbtiles`
+
+***
+
 geopaparazzi will search all sub-directories inside sdcard/maps for supported file-types
 * file types can be:
   * Offline Maps
@@ -109,7 +117,9 @@ Tips: for .mapurl creation:
       * the Application User should be aware that some tile / wms servers have restrictions of usage terms
          * some do not permit the local storage of their tiles
          * some only permit the usage for non-commercial purposes
-            * please take this into consideration when using the `mbtiles=` parameter   
+            * please take this into consideration when using the `mbtiles=` parameter  
+         * some only permit the usage when they are named as the original source
+            * please use the `description=` parameter for this
   * for wms servern retrieve the 'GetCapabilities' Information:
       * `wget 'http://fbinter.stadt-berlin.de/fb/wms/senstadt/plz?&SERVICE=WMS&REQUEST=GetCapabilities' -O Berliner_Postleitzahlen.txt`
          * search for : 'LatLonBoundingBox'
@@ -117,4 +127,5 @@ Tips: for .mapurl creation:
                * use these values for the bounds:   `bounds=13.0512 52.3246 13.7785 52.6935`
          * search for : '`<SRS>EPSG:4326</SRS>`'
             * geopaparazzi can only retrieve data from servers that support EPSG:4326 [Wsg84]
+
 
