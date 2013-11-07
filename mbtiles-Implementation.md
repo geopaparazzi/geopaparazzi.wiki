@@ -38,7 +38,7 @@ Note: the mbtiles specification only requires a table 'tiles'
 
 ***
 
-   * TODO: further checks if the `mbtiles` file is valid 
+   * further checks if the `mbtiles` file is valid 
        *  `tiles` : do the fields `zoom_level` [z], `tile_column` [x], `tile_row` [y] and `tile_data` exist
          * both as 'view' or 'table' must have these fields
        *  when `tiles` is a view:
@@ -46,6 +46,9 @@ Note: the mbtiles specification only requires a table 'tiles'
              * this table should also have a `grid_id` [but not needed for this implementation]
          * `images` : do the fields `tile_data` and `tile_id` exist
        *  with these checks, reading / writing should always work
+       * 2013-11-07: implemented in MBTilesDroidSpitter.check_type_tiles()
+         * will be called once when metadata is first retrieved
+             * `isValid()` : will return true if valid
 
 ***
 
