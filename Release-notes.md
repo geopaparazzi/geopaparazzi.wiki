@@ -1,5 +1,10 @@
 ## version 3.8.0 (released 2013-11-16) 
 
+New languages:
+
+  * Portuguese (Brazil)
+  * Russian
+
 Enhancements:
   * review the add note workflow 
   * zoom to start and end points of logs 
