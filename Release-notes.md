@@ -1,4 +1,24 @@
-# version 3.7.0 (released 2013-10-11) 
+## version 3.8.0 (released 2013-11-16) 
+
+Enhancements:
+  * review the add note workflow 
+  * zoom to start and end points of logs 
+  * gps log should show the start and end points 
+  * picture form view should not show the paths 
+  * remove automatic keyboard popup in forms 
+  * integrate with markers 
+  * add share button 
+  * change tags.json 
+  * make webproject responses more flexible 
+  * enable ACRA for the project 
+
+Bugs:
+  * map screenshot doesn't contain overlay items 
+  * webproject authentication sent even if no user and passwd available 
+  * add mock locations check to avoid crash in demo mode 
+  * gpx import fails 
+
+## version 3.7.0 (released 2013-10-11) 
 
  * various new translations
  * new WMS backed by mbtiles support
@@ -8,14 +28,14 @@
 
 More here: http://www.slideshare.net/moovida/geopaparazzi-state-of-the-art
 
-# version 3.6.2 (released 2013-08-21) 
+## version 3.6.2 (released 2013-08-21) 
 
  * new Norwegian translation
  * support for tilemill exported mbtiles
  * fix for form labels not updating in the map view
  * updated translations
 
-# version 3.6.0 (released 2013-08-15) 
+## version 3.6.0 (released 2013-08-15) 
 
 New features:
 
@@ -39,12 +59,12 @@ Fixes:
  * fix for: notes removal should remove any type of note 	 
  * fix for: sketch view sometimes crashing
 
-# version 3.5.1 (released 2013-06-28) 
+## version 3.5.1 (released 2013-06-28) 
 
  * language packs aupdate
  * Hungarian translation added
 
-# version 3.5.0 (released 2013-05-27) 
+## version 3.5.0 (released 2013-05-27) 
 
  * map buttons layout for low resolution phones
  * gps status as colored line at bottom of map view
@@ -53,7 +73,7 @@ Fixes:
  * preference to keep the screen on
  * fix for kmz export with images and sketches
 
-# version 3.4.0 (released 2012-12-09) 
+## version 3.4.0 (released 2012-12-09) 
 
  * spatialite vector data support!!!
  * support for NFC reading through forms and activity
@@ -61,7 +81,7 @@ Fixes:
  * various fixes
 
 
-# version 3.3.0 (released 2012-11-10) 
+## version 3.3.0 (released 2012-11-10) 
 
  * added sketch pad for forms
  * added textarea for forms
@@ -71,32 +91,32 @@ Fixes:
  * better geocoding
  * better about window
 
-# version 3.2.7 (released 2012-10-13) 
+## version 3.2.7 (released 2012-10-13) 
 
  * bugfix on kmz export not supporting some special characters
 
-# version 3.2.6 (released 2012-10-11) 
+## version 3.2.6 (released 2012-10-11) 
  
  * fix on gps handler
 
-# version 3.2.5 (released 2012-10-09) 
+## version 3.2.5 (released 2012-10-09) 
  
  * added French translation
  * updated Italian translation
 
-# version 3.2.4 (released 2012-10-09) 
+## version 3.2.4 (released 2012-10-09) 
 
  * added lat/long info to notes
  * added start and end timestamp to logs info
  * fixed merge of logs bug
  * fixed GPS stability problems
 
-# version 3.2.1 (released 2012-09-21) 
+## version 3.2.1 (released 2012-09-21) 
 
  * removed unused contacts permission 
  * added possibility to move app to sdcard
 
-# version 3.2.0 (released 2012-09-20) 
+## version 3.2.0 (released 2012-09-20) 
  
  * huge enhancement of forms with support for multiple tabs, fragments for tablets, images and map screenshots, date widgets...
  * integration of forms with kmz export
@@ -115,19 +135,19 @@ Fixes:
 Known issues: exif tags are not properly handled.
 
 
-# version 3.1.1 (released 2012-06-12) 
+## version 3.1.1 (released 2012-06-12) 
 
  * fix for android camera duplicating geopaparazzi taken pictures also in default media folder. On some phones it would create them only in the default media folder
  * better handling of missing tiles in custom tilesets
 
-# version 3.1.0 (released 2012-06-08) 
+## version 3.1.0 (released 2012-06-08) 
 
  * fix for crashing on position to mapcenter in mapsforge
  * fix for Android 4 not downloading OSM tags
  * OSM tags notifications only when network is available
  * selecting GPS icon opens GPS settings
 
-# version 3.0.0 (released 2012-06-04) 
+## version 3.0.0 (released 2012-06-04) 
 
  * migration to mapsforge rendering engine
  * vector maps support (also cycle maps)
@@ -137,7 +157,7 @@ Known issues: exif tags are not properly handled.
 
 [Full feature description here.](http://jgrasstechtips.blogspot.it/2012/06/geopaparazzi-3-is-out-explained-through.html)
 
-# version 2.6.0 (released 2012-02-12) 
+## version 2.6.0 (released 2012-02-12) 
 
  * support for OSM points and their syncronization with an online account
  * integration with mixare augmented reality engine
@@ -147,25 +167,25 @@ Known issues: exif tags are not properly handled.
  * the project has been split in a library project and application project
  * the map tiles are no longer deleted from the disk (happened in certain low memory situation)
 
-# version 2.5.0 (released 2011-11-19... yes really, same day... I got lost in the code) 
+## version 2.5.0 (released 2011-11-19... yes really, same day... I got lost in the code) 
 
  * pictures are now referenced in the database
  * pictures can now be viewed as overlay on the map
  * notes workflow has been unified: both from the main and map view a notes view opens with both simple image/text notes and form based notes
 
-# version 2.4.3 (released 2011-11-19) 
+## version 2.4.3 (released 2011-11-19) 
 
 Exif Gps data are now put inside the images.
 
-# version 2.4.2 (released 2011-11-17) 
+## version 2.4.2 (released 2011-11-17) 
 
 Fix for missing menu button on tablets.
 
-# version 2.3.4 - 2.4.1 (released 2011-11-06) 
+## version 2.3.4 - 2.4.1 (released 2011-11-06) 
 
 Support for tablets in market.
 
-# version 2.3.4 (released 2011-10-25) 
+## version 2.3.4 (released 2011-10-25) 
 
 Enhancement:
   * large icons for tablets
@@ -173,12 +193,12 @@ Enhancement:
 New Localization:
   * added Japanese translation
 
-# version 2.3.3 (released 2011-08-30) 
+## version 2.3.3 (released 2011-08-30) 
 
 This version basically upgrades to use osmdroid 3.0.5.
 
 
-# version 2.3.2 (released 2011-04-26) 
+## version 2.3.2 (released 2011-04-26) 
 
 New features:
   * compass on map view (from osmdroid)
@@ -190,11 +210,11 @@ Fixes:
   * fix for not finding gps compass even if installed
 
 
-# version 2.3.1 (released 2011-03-24 and a bunch of minutes) 
+## version 2.3.1 (released 2011-03-24 and a bunch of minutes) 
 
 Released to fix a very bad typo in one of the menus.
 
-# version 2.3.0 (released 2011-03-24) 
+## version 2.3.0 (released 2011-03-24) 
 
 New features:
   * integration of the osmdroid project (brings multitouch, minimap, scalebar, enhanced rendering, multiple tile sources...)
@@ -216,11 +236,11 @@ Fixes:
   * proper distance calculation in 3d
   * gpx support also for gpx 1.0, not ony 1.1
 
-# version 2.2.0 (the big bad unreleased one) 
+## version 2.2.0 (the big bad unreleased one) 
 
 While preparing the 2.2 release I decided to integrate the osmdroid engine for the mapping part. 2.2 was ready to roll out, but then we decided to stop that and concentrate on a 2.3 containing osmdroid. There is a tag available for the 2.2, so it maes sense to keep the number, even if there is no official release.
 
-# version 2.1.4 (released 2011-03-08) 
+## version 2.1.4 (released 2011-03-08) 
 
 Bugfixes:
   * crashes when trying to search for projects in folders without permission
@@ -229,7 +249,7 @@ Bugfixes:
 Enhancements:
   * possibility to take multiple pictures from the same preview panel
 
-# version 2.1.3 (released 2011-03-07) 
+## version 2.1.3 (released 2011-03-07) 
 
 New features:
   * added 'start new project' and 'load project' functions
@@ -240,7 +260,7 @@ Enhancements:
 Fixes:
   * Crashes on export of large kmz files
 
-# version 2.1.2 (released 2011-02-15) 
+## version 2.1.2 (released 2011-02-15) 
 
 New features:
   * possibility to backup the data and restart with a new project from scratch in one click
@@ -248,7 +268,7 @@ New features:
   * decimation of rendering points are now in the preferences
 
 
-# version 2.1.1 (released 2011-01-31) 
+## version 2.1.1 (released 2011-01-31) 
 
 New features:
   * new support for gpx routes, better support for tracks and waypoints
@@ -256,7 +276,7 @@ New features:
 Fixes:
   * Spanish translation update
 
-# version 2.1.0 (released 2011-01-24) 
+## version 2.1.0 (released 2011-01-24) 
 
 New features:
   * zoom bar on map view to choose the zoomlevel
@@ -266,7 +286,7 @@ Fixes:
   * lots of enhancements on the data decimating and rendering performance, fixing crashes and freezes
   * .nomedia file in the maps cache folder to stop scanner from browsing it
 
-# version 2.0.0 (released 2010-12-28) 
+## version 2.0.0 (released 2010-12-28) 
 
 New features:
   * complete new graphical interface rewrite following the google design guidelines
@@ -282,7 +302,7 @@ Fixes:
   * much better interaction in maps lists
   * logs now have proper end timestamp
 
-# version 1.2.0 (released 2010-11-17) 
+## version 1.2.0 (released 2010-11-17) 
 
 New features:
   * audio recording button
@@ -296,7 +316,7 @@ Fixes:
   * sms catcher was crashing when application not in foreground
 
 
-# version 1.1.1 (released 2010-11-02) 
+## version 1.1.1 (released 2010-11-02) 
 
 New features:
   * SMS catcher for finding surveyor through an sms
@@ -313,7 +333,7 @@ Fixes:
   * gps log list sorted to have most recent on top
 
 
-# version 1.1.0 
+## version 1.1.0 
 
 This version now needs 1.6 (Donut) Android as minimum OS, since that is needed to support multiple screens.
 
