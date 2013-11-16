@@ -16,7 +16,7 @@ Bugs:
   * map screenshot doesn't contain overlay items 
   * webproject authentication sent even if no user and passwd available 
   * add mock locations check to avoid crash in demo mode 
-  * gpx import fails 
+  * gpx import fails if a route is in the file
 
 ## version 3.7.0 (released 2013-10-11) 
 
