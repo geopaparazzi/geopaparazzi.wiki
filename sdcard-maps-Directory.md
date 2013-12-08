@@ -34,5 +34,7 @@ Note: for .mbtiles,.sqlite and .db extensions:
   * for all 3 files types: these files will only show up if the files are considered to be valid
 
 ***
----
-*View [[`.mapurl extension`|.mapurl-parameters]] a general explanation on how .mapurl parameters.* 
+
+*View [[`.mapurl extension`|.mapurl-parameters]] a general explanation about .mapurl parameters.* 
+
+***
