@@ -35,4 +35,4 @@ Note: for .mbtiles,.sqlite and .db extensions:
 
 ***
 ---
-*View [[`.mapurl extension`|MapsDirTreeViewList]] a general explanation on how it works and pictures of how it looks.* 
+*View [[`.mapurl extension`|.mapurl-parameters]] a general explanation on how .mapurl parameters.* 
