@@ -123,12 +123,14 @@ If you do not have a `keystore` allready, you must create one:
 
 *  <pre>
 "Android SDK is compiled for a 32-bit GNU/Linux system, and your system is a 64-bit system. 
-To solve this error, install the 32-bit versions of all the most commonly used libraries, by installing the ia32-libs package </pre>
+To solve this error, install the 32-bit versions of all the most commonly used libraries, 
+by installing the ia32-libs package </pre>
    * `sudo apt-get install ia32-libs`
 
 ***
 
 * Android NDK [**n**ative-**c**ode languages **K**it]
+   * not strictly needed for `geopaparazzi`
 
 Download page can be found here: 
 http://developer.android.com/tools/sdk/ndk/index.html
