@@ -23,7 +23,7 @@ wget command to directly download the ADT-Bundle package:
          * `eclipse/`
          * `sdk/`
 
-* Android NDK
+* Android NDK [**n**ative-**c**ode languages **K**it]
 
 Download page can be found here: 
 http://developer.android.com/tools/sdk/ndk/index.html
