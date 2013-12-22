@@ -119,13 +119,13 @@ If you do not have a `keystore` allready, you must create one:
 * Errors:
    * `libz.so'  missing
       * `aapt: error while loading shared libraries: libz.so`
-      * probably due to missing 'ndk` package
+      * http://stackoverflow.com/questions/17020298/android-sdks-build-tools-17-0-0-aapt-error-while-loading-shared-libraries-libz
 
-*  <pre>
-"Android SDK is compiled for a 32-bit GNU/Linux system, and your system is a 64-bit system. 
+         *  <pre>
+Android SDK is compiled for a 32-bit GNU/Linux system, and your system is a 64-bit system. 
 To solve this error, install the 32-bit versions of all the most commonly used libraries, 
 by installing the ia32-libs package </pre>
-   * `sudo apt-get install ia32-libs`
+            * `sudo apt-get install ia32-libs`
 
 ***
 
