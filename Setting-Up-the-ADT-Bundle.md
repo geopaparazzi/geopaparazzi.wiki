@@ -99,6 +99,19 @@ key.alias.password=...
 
 
 ***
+If you do not have a `keystore` allready, you must create one:
+* Documnetation: `Signing Your Applications`
+   * `http://developer.android.com/tools/publishing/app-signing.html`
+* create a directory in `adt-bundle-linux`
+   * ỳourname_keystore' 
+      * open a terminal in this directory
+        * replacing `yourname` with your user-name and `my_password` with your desired password
+        * execute the following command:
+         * `keytool -genkey -v -keystore ỳourname.keystore -alias ỳourname -keypass my_password -keyalg RSA -keysize 2048 -validity 10000`
+
+***
+
+
 
 * Android NDK [**n**ative-**c**ode languages **K**it]
 
