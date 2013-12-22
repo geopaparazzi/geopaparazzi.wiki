@@ -25,7 +25,7 @@ wget command to directly download the ADT-Bundle package:
 
 
 ***
-To call SDK programs you must add the sdk-path to your PATH
+To call SDK programs you must set the sdk-path to the environment variable: `ANDROID_HOME`
 * open `/home/user/.bashrc' [replace 'user' with your user-name]
    * add the following line using YOUR path to the `sdk/`folder:
       * `export ANDROID_HOME=~/000_links/gnu_source/adt-bundle-linux/sdk`
