@@ -52,7 +52,7 @@ The command to list the `Android targets` that have been installed on your machi
       * after they have been installed, they should then show up with the `android list` command
 
 ***
-`geopaparazzi` needs, as of 2013-12-22, the `android-19` version to compile correctly
+`geopaparazzi` needs, as of `2013-12-22`, the `android-19` version to compile correctly
 
 ***
 Assuming you have `git` installed, you can then download the `geopaparazzi` project:
@@ -128,9 +128,10 @@ If you do not have a `keystore` allready, you must create one:
 Download page can be found here: 
 http://developer.android.com/tools/sdk/ndk/index.html
 
-The latest version (2013-12-22) :
-   * `wget http://dl.google.com/android/ndk/android-ndk-r9c-linux-x86_64.tar.bz2' 
-
+The latest version (`2013-12-22`) from `adt-bundle-linux/archive` directory :
+   * `wget http://dl.google.com/android/ndk/android-ndk-r9c-linux-x86_64.tar.bz2`
+* from `adt-bundle-linux` directory:
+   * `tar xvjf archive/android-ndk-r9c-linux-x86_64.tar.bz2`
 ---
 
 
