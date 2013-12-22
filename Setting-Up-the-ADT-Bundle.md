@@ -1,15 +1,24 @@
-An introduction page for Developers:
+* An introduction page for Developers:
 http://developer.android.com/develop/index.html
 
+* Android SDK
 Original page with many explanations can be found here:
+
 http://developer.android.com/sdk/installing/bundle.html
 
-Download page can be found here: Get the Android SDK
+Download page can be found here: 
+
 http://developer.android.com/sdk/index.html#download
 
 wget command to directly download the package:
+
 `wget http://dl.google.com/android/adt/adt-bundle-linux-x86_64-20131030.zip`
 
+* Android NDK
 
+Download page can be found here: 
+http://developer.android.com/tools/sdk/ndk/index.html
+
+---
 
 
