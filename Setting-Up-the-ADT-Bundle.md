@@ -12,7 +12,7 @@ Download page can be found here:
 
 http://developer.android.com/sdk/index.html#download
 
-wget command to directly download the package:
+wget command to directly download the ADT-Bundle package:
 
 `wget http://dl.google.com/android/adt/adt-bundle-linux-x86_64-20131030.zip`
 
