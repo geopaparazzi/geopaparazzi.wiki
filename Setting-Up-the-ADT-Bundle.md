@@ -122,10 +122,11 @@ If you do not have a `keystore` allready, you must create one:
       * probably due to missing 'ndk` package
 
 *  <pre>
-"Android SDK is compiled for a 32-bit GNU/Linux system, and your system is a 64-bit system. To solve this error, install the 32-bit versions of all the most commonly used libraries, by installing the ia32-libs package 
+"Android SDK is compiled for a 32-bit GNU/Linux system, and your system is a 64-bit system. 
+To solve this error, install the 32-bit versions of all the most commonly used libraries, by installing the ia32-libs package 
  ** sudo apt-get install ia32-libs **
 This will solve the issue."
-
+</pre>
 
 ***
 
