@@ -135,7 +135,7 @@ Ensure that you have installed a JDK (not just a JRE) and
 configured your JAVA_HOME system variable to point to the according directory.
 </pre>
       * `OpenJDK`
-         * `asudo apt-get install openjdk-7-jdk`
+         * `sudo apt-get install openjdk-7-jdk`
 
 ***
 
