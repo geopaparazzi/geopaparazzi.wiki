@@ -137,6 +137,7 @@ configured your JAVA_HOME system variable to point to the according directory.
          * `sudo apt-get install openjdk-7-jdk`
          * add the following line in `.bashrc`
             * `export JAVA_HOME=/usr/lib/jvm/default-java`
+            * or `java-1.7.0-openjdk-amd64` if `default-java` dis not work
 
 **Note**: changes in `.bashrc` are effective only in Terminals (re-) started after the change
 
