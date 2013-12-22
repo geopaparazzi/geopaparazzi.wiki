@@ -84,9 +84,9 @@ settings.gradle
    * `./gradlew assemble `
 * when called the first time, everything that `gradle` needs will be downloaded and installed
    * it will also compile the Application, but will fail to create a `release` version due to a missing
-      * `ant.properties`
+      * `geopaparazzi/geopaparazzi.app/ant.properties` file
 
-To `sign` an android package for installation on a machine, you must store your **private* `keystore` information
+To `sign` an android package for installation on a machine, you must store your **private** `keystore` information
 *  in the `ant.properties` file and must look something like this:
    * replace with your <pre>**personal** settings</pre>
 
