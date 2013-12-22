@@ -61,8 +61,8 @@ Assuming you have `git` installed, you can then download the `geopaparazzi` proj
       * `git clone git@github.com:geopaparazzi/geopaparazzi.git`
 
 Inside the `geopaparazzi` directory, you should now see something like this:
-
-*<pre>
+`ls -1`
+<pre>
 extras
 geopaparazzi.app
 geopaparazzilibrary
@@ -77,6 +77,11 @@ LICENSE
 README.md
 settings.gradle
 </pre>
+
+***
+`geopaparazzi` uses a build system called `gradle`
+* from inside the ``geopaparazzi`  call:
+   * `./gradlew assemble `
 
 ***
 
