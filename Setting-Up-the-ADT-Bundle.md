@@ -116,7 +116,7 @@ If you do not have a `keystore` allready, you must create one:
 
 * Theoretically this will everything you will need
 
-*Errors:
+* Errors:
    * `libz.so'  missing
       * `aapt: error while loading shared libraries: libz.so`
       * probably due to missing 'ndk` package
@@ -155,6 +155,7 @@ Note: changes in `.bashrc` are effective only in Terminals (re-) started after t
    * `./gradlew assemble`
 
 * still does not work on a new installment
+
 ---
 
 
