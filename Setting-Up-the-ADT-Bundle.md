@@ -114,6 +114,10 @@ If you do not have a `keystore` allready, you must create one:
 * from inside the 'geopaparazzi' directory call:
    * `./gradlew assemble `
 
+* Theoretically this will everything you will need
+
+*Errors:
+   * `libz.so'  missing
 
 ***
 
