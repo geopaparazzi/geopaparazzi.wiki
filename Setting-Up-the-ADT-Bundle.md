@@ -38,6 +38,8 @@ Note: changes in `.bashrc` are effective only in Terminals (re-) started after t
 * open a new Terminal:
   * and type in: `android sdk &`
      * `&` : will call the command without blocking the terminal [i.e. leaving the Terminal free for other commands]
+     * this will open the 'Android SDK Manager`
+        * with this program you can install all needed `Android NDK`, SDK-Tools and anything else that may be needed
 
 
 ***
