@@ -91,7 +91,7 @@ To `sign` an android package for installation on a machine, you must store your 
    * replace with your <pre>**personal** settings</pre>
 
 *  <pre>
-key.store=~**/000_links/gnu_source**/adt-bundle-linux/**yourname**_keystore/**yourname**.keystore
+key.store=~**/000_links/gnu_source**/adt-bundle-linux/**yourname_keystore**/**yourname**.keystore
 key.store.password=**my_password**
 key.alias=**yourname**
 key.alias.password=**my_password**
