@@ -133,6 +133,11 @@ The latest version (`2013-12-22`) from `adt-bundle-linux/archive` directory :
 * from `adt-bundle-linux` directory:
    * `tar xvjf archive/android-ndk-r9c-linux-x86_64.tar.bz2`
 
+* you should now have a :
+   * `adt-bundle-linux/android-ndk-r9c` directory
+
+
+
 ---
 
 
