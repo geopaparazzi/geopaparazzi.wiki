@@ -62,7 +62,7 @@ Assuming you have `git` installed, you can then download the `geopaparazzi` proj
 
 Inside the `geopaparazzi` directory, you should now see something like this:
 `ls -1`
-<pre>
+*  <pre>
 extras
 geopaparazzi.app
 geopaparazzilibrary
@@ -80,8 +80,22 @@ settings.gradle
 
 ***
 `geopaparazzi` uses a build system called `gradle`
-* from inside the ``geopaparazzi`  call:
+* from inside the `geopaparazzi`  call:
    * `./gradlew assemble `
+* when called the first time, everything that `gradle` needs will be downloaded and installed
+   * it will also compile the Application, but will fail to create a `release` version due to a missing
+      * `ant.properties`
+
+To `sign` an android package for installation on a machine, you must create a `keystore`
+* this information is stored int the `ant.properties`
+
+*  <pre>
+key.store=your path
+key.store.password=...
+key.alias=...
+key.alias.password=... 
+</pre>  
+
 
 ***
 
