@@ -118,6 +118,7 @@ If you do not have a `keystore` allready, you must create one:
 
 *Errors:
    * `libz.so'  missing
+      * `aapt: error while loading shared libraries: libz.so`
       * probably due to missing 'ndk` package
 
 
