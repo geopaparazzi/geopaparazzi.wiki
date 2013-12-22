@@ -169,11 +169,6 @@ The latest version (`2013-12-22`) from `adt-bundle-linux/archive` directory :
 
 **Note**: changes in `.bashrc` are effective only in Terminals (re-) started after the change
 
-* from inside the 'geopaparazzi' directory call:
-   * `./gradlew assemble`
-
-* still does not work on a new installment
-
 ---
 
 
