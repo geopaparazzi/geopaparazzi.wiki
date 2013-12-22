@@ -6,7 +6,7 @@
 
    * Original page with many explanations can be found here:
 
-http://developer.android.com/sdk/installing/bundle.html
+      * http://developer.android.com/sdk/installing/bundle.html
 
    * Download page can be found here: 
 
