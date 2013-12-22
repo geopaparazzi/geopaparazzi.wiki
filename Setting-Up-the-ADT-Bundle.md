@@ -29,8 +29,8 @@ To call SDK programs you must set the sdk-path to the environment variable: `AND
 * open `/home/user/.bashrc' [replace 'user' with your user-name]
    * add the following line using YOUR path to the `sdk/`folder:
       * `export ANDROID_HOME=~/000_links/gnu_source/adt-bundle-linux/sdk`
-         * replaying my specfic path `/000_links/gnu_source/adt-bundle-linux` with your path
-            * `~` will alway be your home directory
+         * replaying my specific path `/000_links/gnu_source/adt-bundle-linux` with your path
+            * `~` will always be your home directory
 
 ***
 
