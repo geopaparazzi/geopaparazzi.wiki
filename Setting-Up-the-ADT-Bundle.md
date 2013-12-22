@@ -51,6 +51,8 @@ The command to list the `Android targets` that have been installed on your machi
    * if you need other API Versions, the can be installed the the `Android SDK Manager`
       * after they have been installed, they should then show up with the `android list` command
 
+***
+`geopaparazzi` needs, as of 2012-12-22, the `android-19` version to compile correctly
 
 ***
 
