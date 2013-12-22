@@ -115,8 +115,11 @@ If you do not have a `keystore` allready, you must create one:
    * `./gradlew assemble `
 
 * Theoretically this will everything you will need
+   * you should now have in:
+      * `geopaparazzi/geopaparazzi.app/build/apk`
+          * `GeoPaparazzi_3.9.0RC1.apk` (as of 2013-12-22)
 
-* Errors:
+* **Errors**:
    * `libz.so'  missing
       * `aapt: error while loading shared libraries: libz.so`
       * http://stackoverflow.com/questions/17020298/android-sdks-build-tools-17-0-0-aapt-error-while-loading-shared-libraries-libz
