@@ -105,7 +105,7 @@ If you do not have a `keystore` allready, you must create one:
 * create a directory in `adt-bundle-linux`
    * ỳourname_keystore' 
       * open a terminal in this directory
-        * replacing <pre>**yourname** with your user-name and **my_password**</pre> with your desired password
+        * **replacing** <pre>**yourname** with your user-name and **my_password** with your desired password</pre>
         * execute the following command:
            * <pre>keytool -genkey -v -keystore **ỳourname**.keystore -alias **ỳourname** -keypass **my_password** -keyalg RSA -keysize 2048 -validity 10000</pre>
 
