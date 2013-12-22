@@ -46,6 +46,9 @@ Note: changes in `.bashrc` are effective only in Terminals (re-) started after t
 The command to list the `Android targets` that have been installed on your machine, call the following in the Terminal:
 * `android list`
    * no `&` is needed
+   * when newly install, you should have the lasted android API version:
+      * `id: 1 or "android-19"`
+
 
 ***
 
