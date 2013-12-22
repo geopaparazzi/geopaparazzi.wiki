@@ -32,6 +32,11 @@ To call SDK programs you must set the sdk-path to the environment variable: `AND
          * replaying my specific path `/000_links/gnu_source/adt-bundle-linux` with your path
             * `~` will always be your home directory
 
+Note: changes in `.bashrc' are effective only in Terminals started after the change
+* open a new Terminal:
+  * and type in: `android sdk &`
+
+
 ***
 
 * Android NDK [**n**ative-**c**ode languages **K**it]
