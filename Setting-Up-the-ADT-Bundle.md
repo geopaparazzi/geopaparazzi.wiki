@@ -130,6 +130,13 @@ To solve this error, install the 32-bit versions of all the most commonly used l
 by installing the ia32-libs package </pre>
             * `sudo apt-get install ia32-libs`
 
+   * <pre>Cannot find System Java Compiler. 
+Ensure that you have installed a JDK (not just a JRE) and 
+configured your JAVA_HOME system variable to point to the according directory.
+</pre>
+      * `OpenJDK`
+         * `asudo apt-get install openjdk-7-jdk`
+
 ***
 
 * Android NDK [**n**ative-**c**ode languages **K**it]
