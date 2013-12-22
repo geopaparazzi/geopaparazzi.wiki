@@ -135,7 +135,9 @@ The latest version (`2013-12-22`) from `adt-bundle-linux/archive` directory :
 
 * you should now have a :
    * `adt-bundle-linux/android-ndk-r9c` directory
-
+* now we must tell the system which ndk page is to be used:
+   * add the follwong line in `.bashrc`
+      * `export PATH=$PATH:$ANDROID_BASE/android-ndk-r9c`
 
 
 ---
