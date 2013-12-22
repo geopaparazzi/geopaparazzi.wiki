@@ -38,7 +38,7 @@ Note: changes in `.bashrc` are effective only in Terminals (re-) started after t
 * open a new Terminal:
   * and type in: `android sdk &`
      * `&` : will call the command without blocking the terminal [i.e. leaving the Terminal free for other commands]
-     * this will open the 'Android SDK Manager`
+     * this will open the `Android SDK Manager`
         * with this program you can install all needed `Android NDK`, SDK-Tools and anything else that may be needed
 
 ***
@@ -48,6 +48,7 @@ The command to list the `Android targets` that have been installed on your machi
    * no `&` is needed
    * when newly install, you should have the lasted android API version:
       * `id: 1 or "android-19"`
+   * if you need other API Versions, the can be installed the the `Android SDK Manager`
 
 
 ***
