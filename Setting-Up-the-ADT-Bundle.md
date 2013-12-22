@@ -1,20 +1,20 @@
 * An introduction page for Developers:
 
-http://developer.android.com/develop/index.html
+   * http://developer.android.com/develop/index.html
 
 * Android SDK
 
-Original page with many explanations can be found here:
+   * Original page with many explanations can be found here:
 
 http://developer.android.com/sdk/installing/bundle.html
 
-Download page can be found here: 
+   * Download page can be found here: 
 
-http://developer.android.com/sdk/index.html#download
+      * http://developer.android.com/sdk/index.html#download
 
 wget command to directly download the ADT-Bundle package:
 
-`wget http://dl.google.com/android/adt/adt-bundle-linux-x86_64-20131030.zip`
+   * `wget http://dl.google.com/android/adt/adt-bundle-linux-x86_64-20131030.zip`
 
 * download this file and unpack is a directory of your choice:
 * `gnu_source/adt-bundle-linux`
