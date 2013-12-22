@@ -34,7 +34,7 @@ To call SDK programs you must set the sdk-path to the environment variable: `AND
       * `export ANDROID_HOME=$ANDROID_BASE/sdk`
       * `export PATH=$PATH$ANDROID_HOME/platform-tools:$ANDROID_HOME/tools`
 
-Note: changes in `.bashrc` are effective only in Terminals (re-) started after the change
+**Note:** changes in `.bashrc` are effective only in Terminals (re-) started after the change
 * open a new Terminal:
   * and type in: `android sdk &`
      * `&` : will call the command without blocking the terminal [i.e. leaving the Terminal free for other commands]
@@ -136,6 +136,9 @@ configured your JAVA_HOME system variable to point to the according directory.
 </pre>
       * `OpenJDK`
          * `sudo apt-get install openjdk-7-jdk`
+         * add the following line in `.bashrc`
+            * `export JAVA_HOME=/usr/lib/jvm/default-java`
+**Note**: changes in `.bashrc` are effective only in Terminals (re-) started after the change
 
 ***
 
@@ -159,7 +162,7 @@ The latest version (`2013-12-22`) from `adt-bundle-linux/archive` directory :
    * `which ndk-build`should bring:
       * `/home/mj10777/000_links/gnu_source/adt-bundle-linux/android-ndk-r9c/ndk-build`
 
-Note: changes in `.bashrc` are effective only in Terminals (re-) started after the change
+**Note**: changes in `.bashrc` are effective only in Terminals (re-) started after the change
 
 * from inside the 'geopaparazzi' directory call:
    * `./gradlew assemble`
