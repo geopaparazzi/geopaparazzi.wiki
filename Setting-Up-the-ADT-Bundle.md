@@ -60,6 +60,24 @@ Assuming you have `git` installed, you can then download the `geopaparazzi` proj
    * `git` will create a `geopaparazzi` directory inside that directory with the following command:
       * `git clone https://github.com/mj10777/geopaparazzi.git`
 
+Inside the `geopaparazzi` directory, you should now see something like this:
+
+*<pre>
+extras
+geopaparazzi.app
+geopaparazzilibrary
+geopaparazzilibrarytests
+geopaparazzimapsforge
+geopaparazzimarkerslib
+geopaparazzispatialitelibrary
+gradle
+gradlew
+gradlew.bat
+LICENSE
+README.md
+settings.gradle
+</pre>
+
 ***
 
 * Android NDK [**n**ative-**c**ode languages **K**it]
