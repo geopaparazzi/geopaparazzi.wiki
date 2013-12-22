@@ -55,6 +55,12 @@ The command to list the `Android targets` that have been installed on your machi
 `geopaparazzi` needs, as of 2013-12-22, the `android-19` version to compile correctly
 
 ***
+Assuming you have `git` installed, you can then download the `geopaparazzi` project:
+* open a Terminal in the directory where the code should be installed:
+   * `git` will create a `geopaparazzi` directory inside that directory with the following command:
+      * `git clone https://github.com/mj10777/geopaparazzi.git`
+
+***
 
 * Android NDK [**n**ative-**c**ode languages **K**it]
 
