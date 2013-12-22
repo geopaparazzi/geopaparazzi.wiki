@@ -23,6 +23,15 @@ wget command to directly download the ADT-Bundle package:
          * `eclipse/`
          * `sdk/`
 
+
+***
+To call SDK programs you must add the sdk-path to your PATH
+* open `/home/user/.bashrc' [replace 'user' with your user-name]
+   * add the following line using YOUR path to the `sdk/`folder:
+      * `export ANDROID_HOME=~/000_links/gnu_source/adt-bundle-linux/sdk
+
+***
+
 * Android NDK [**n**ative-**c**ode languages **K**it]
 
 Download page can be found here: 
