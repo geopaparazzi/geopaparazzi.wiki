@@ -86,8 +86,8 @@ settings.gradle
    * it will also compile the Application, but will fail to create a `release` version due to a missing
       * `ant.properties`
 
-To `sign` an android package for installation on a machine, you must create a `keystore`
-* this information is stored in the `ant.properties` file and must look like this:
+To `sign` an android package for installation on a machine, you must store your **private* `keystore` information
+*  in the `ant.properties` file and must look something like this:
    * replace with your <pre>**personal*</pre> settings
 
 *  <pre>
