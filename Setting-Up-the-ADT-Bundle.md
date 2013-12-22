@@ -132,6 +132,7 @@ The latest version (`2013-12-22`) from `adt-bundle-linux/archive` directory :
    * `wget http://dl.google.com/android/ndk/android-ndk-r9c-linux-x86_64.tar.bz2`
 * from `adt-bundle-linux` directory:
    * `tar xvjf archive/android-ndk-r9c-linux-x86_64.tar.bz2`
+
 ---
 
 
