@@ -49,6 +49,7 @@ The command to list the `Android targets` that have been installed on your machi
    * when newly install, you should have the lasted android API version:
       * `id: 1 or "android-19"`
    * if you need other API Versions, the can be installed the the `Android SDK Manager`
+      * after they have been installed, they should then show up with the `android list` command
 
 
 ***
