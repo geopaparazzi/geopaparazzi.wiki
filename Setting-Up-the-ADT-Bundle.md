@@ -58,7 +58,7 @@ The command to list the `Android targets` that have been installed on your machi
 Assuming you have `git` installed, you can then download the `geopaparazzi` project:
 * open a Terminal in the directory where the code should be installed:
    * `git` will create a `geopaparazzi` directory inside that directory with the following command:
-      * `git clone https://github.com/mj10777/geopaparazzi.git`
+      * `git clone git@github.com:geopaparazzi/geopaparazzi.git`
 
 Inside the `geopaparazzi` directory, you should now see something like this:
 
