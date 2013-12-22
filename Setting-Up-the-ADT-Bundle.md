@@ -91,10 +91,10 @@ To `sign` an android package for installation on a machine, you must create a `k
    * replace with your `personal` settings
 
 *  <pre>
-key.store=your path
-key.store.password=...
-key.alias=...
-key.alias.password=... 
+key.store=~**/000_links/gnu_source**/adt-bundle-linux/**yourname**_keystore/**yourname**.keystore
+key.store.password=**my_password**
+key.alias=**yourname**
+key.alias.password=**my_password**
 </pre>  
 
 
