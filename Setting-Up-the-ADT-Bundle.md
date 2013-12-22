@@ -34,9 +34,10 @@ To call SDK programs you must set the sdk-path to the environment variable: `AND
       * `export ANDROID_HOME=$ANDROID_BASE/sdk`
       * `export PATH=$PATH$ANDROID_HOME/platform-tools:$ANDROID_HOME/tools`
 
-Note: changes in `.bashrc' are effective only in Terminals started after the change
+Note: changes in `.bashrc` are effective only in Terminals (re-) started after the change
 * open a new Terminal:
   * and type in: `android sdk &`
+     * `&` : will call the command without blocking the terminal [i.e. leaving the Terminal free for other commands]
 
 
 ***
