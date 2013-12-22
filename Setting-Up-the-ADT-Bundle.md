@@ -89,9 +89,10 @@ settings.gradle
 To `sign` an android package for installation on a machine, you must store your **private** `keystore` information
 *  in the `ant.properties` file and must look something like this:
    * <pre>replace with your **personal** settings</pre>
+      * **do not** use `~`, it must a full path
 
 *  <pre>
-key.store=~**/000_links/gnu_source**/adt-bundle-linux/**yourname_keystore**/**yourname**.keystore
+key.store=/home/**yourname**/**/000_links/gnu_source**/adt-bundle-linux/**yourname_keystore**/**yourname**.keystore
 key.store.password=**my_password**
 key.alias=**yourname**
 key.alias.password=**my_password**
@@ -118,6 +119,9 @@ If you do not have a `keystore` allready, you must create one:
    * you should now have in:
       * `geopaparazzi/geopaparazzi.app/build/apk`
           * `GeoPaparazzi_3.9.0RC1.apk` (as of 2013-12-22)
+
+After resolving the Errors below, it worked
+* now it is time to go to `Hobbit 2`. Ciao ...
 
 * **Errors**:
    * `aapt: error while loading shared libraries: libz.so`
