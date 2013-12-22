@@ -88,7 +88,7 @@ settings.gradle
 
 To `sign` an android package for installation on a machine, you must store your **private* `keystore` information
 *  in the `ant.properties` file and must look something like this:
-   * replace with your <pre>**personal*</pre> settings
+   * replace with your <pre>**personal**</pre> settings
 
 *  <pre>
 key.store=~**/000_links/gnu_source**/adt-bundle-linux/**yourname**_keystore/**yourname**.keystore
