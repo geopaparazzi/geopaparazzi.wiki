@@ -139,7 +139,15 @@ The latest version (`2013-12-22`) from `adt-bundle-linux/archive` directory :
    * add the following line in `.bashrc`
       * `export PATH=$PATH:$ANDROID_BASE/android-ndk-r9c`
 
+   * `which ndk-build`should bring:
+      * `/home/mj10777/000_links/gnu_source/adt-bundle-linux/android-ndk-r9c/ndk-build`
 
+Note: changes in `.bashrc` are effective only in Terminals (re-) started after the change
+
+* from inside the 'geopaparazzi' directory call:
+   * `./gradlew assemble`
+
+* still does not work on a new installment
 ---
 
 
