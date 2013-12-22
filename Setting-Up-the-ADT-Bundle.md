@@ -118,15 +118,18 @@ If you do not have a `keystore` allready, you must create one:
 
 *Errors:
    * `libz.so'  missing
+      * probably due to missing 'ndk` package
+
 
 ***
-
-
 
 * Android NDK [**n**ative-**c**ode languages **K**it]
 
 Download page can be found here: 
 http://developer.android.com/tools/sdk/ndk/index.html
+
+The latest version (2013-12-22) :
+   * `wget http://dl.google.com/android/ndk/android-ndk-r9c-linux-x86_64.tar.bz2' 
 
 ---
 
