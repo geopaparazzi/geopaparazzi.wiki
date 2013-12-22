@@ -120,8 +120,7 @@ If you do not have a `keystore` allready, you must create one:
           * `GeoPaparazzi_3.9.0RC1.apk` (as of 2013-12-22)
 
 * **Errors**:
-   * `libz.so'  missing
-      * `aapt: error while loading shared libraries: libz.so`
+   * `aapt: error while loading shared libraries: libz.so`
       * http://stackoverflow.com/questions/17020298/android-sdks-build-tools-17-0-0-aapt-error-while-loading-shared-libraries-libz
 
          *  <pre>
