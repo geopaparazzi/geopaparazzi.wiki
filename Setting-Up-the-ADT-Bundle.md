@@ -41,6 +41,11 @@ Note: changes in `.bashrc` are effective only in Terminals (re-) started after t
      * this will open the 'Android SDK Manager`
         * with this program you can install all needed `Android NDK`, SDK-Tools and anything else that may be needed
 
+***
+
+The command to list the `Android targets` that have been installed on your machine, call the following in the Terminal:
+* `android list`
+   * no `&` is needed
 
 ***
 
