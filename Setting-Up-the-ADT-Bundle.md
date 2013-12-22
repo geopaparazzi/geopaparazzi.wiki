@@ -2,6 +2,7 @@
 http://developer.android.com/develop/index.html
 
 * Android SDK
+
 Original page with many explanations can be found here:
 
 http://developer.android.com/sdk/installing/bundle.html
