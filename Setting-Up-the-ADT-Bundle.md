@@ -135,7 +135,7 @@ If you do not have a `keystore` already, you must create one:
    * <pre>~**/000_links/gnu_source**/adt-bundle-linux/**yourname_keystore**/**yourname**.keystore</pre>
       * I also store my filled out `ant.properties` file in this directory, for quick compiles of other projects
 
-* from inside the 'geopaparazzi' directory call:
+* from inside the `geopaparazzi` directory call:
    * `./gradlew assemble`
 
 * Theoretically this will everything you will need
