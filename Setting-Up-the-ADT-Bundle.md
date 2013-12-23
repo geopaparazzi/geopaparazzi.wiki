@@ -222,7 +222,7 @@ The latest version (`2013-12-22`) from `adt-bundle-linux/archive` directory :
 
 **Note**: changes in `.bashrc` are effective only in Terminals (re-) started after the change
 
-* for `ant` to work properly, it needed a `build.xml`in each portion of the project
+* for `ant` to work properly, it needs a `build.xml`in each portion of the project
    * an Application Directory and/or the included Library’s
       * these are created with the android tool `android`
          * which was installed with the `Android SDK`
@@ -233,7 +233,7 @@ android update project --subprojects --target "android-10" --path geopaparazzi.m
 android update project --subprojects --target "android-10" --path geopaparazzilibrary
 android update project --subprojects --target "android-10" --path geopaparazzispatialitelibrary
 </pre>
-         * please not: DO NOT use this for `geopaparrazi` anymore
+         * please **DO NOT** use this for `geopaparrazi` anymore
    * to compile the project:
       * <pre>
 cd geopaparazzi.app
