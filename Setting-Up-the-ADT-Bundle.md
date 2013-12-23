@@ -186,8 +186,7 @@ configured your JAVA_HOME system variable to point to the according directory.
 * [**n**ative-**c**ode languages **K**it]
    * not strictly needed for `geopaparazzi`
 
-Download page can be found here: 
-http://developer.android.com/tools/sdk/ndk/index.html
+[[Android NDK Download page|http://developer.android.com/tools/sdk/ndk/index.html]]
 
 The latest version (as of `2013-12-22`) from `adt-bundle-linux/archive` directory :
    * `wget http://dl.google.com/android/ndk/android-ndk-r9c-linux-x86_64.tar.bz2`
