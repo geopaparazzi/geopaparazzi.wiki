@@ -14,22 +14,17 @@
    * this is a *64 bit* Machine, which needed the 32 bit Library’s [see Errors - 01](#Errors)
    * Java JDK was installed on this machine but the `JAVA_HOME` was not properly set [see Errors - 02](#Errors)
 
+**Updates**:
+* We will attempt to keep this up to date, so the page will change from time to time
+   * we will gladly add other experiences (Errors and their Solution) 
+
 ***
 # <a name="OriginalDOC"/> Original Documentation Links
 
-* An introduction page for Developers:
-
-   * http://developer.android.com/develop/index.html
-
-* Android SDK
-
-   * Original page with many explanations can be found here:
-
-      * http://developer.android.com/sdk/installing/bundle.html
-
-   * Download page can be found here: 
-
-      * http://developer.android.com/sdk/index.html#download
+* [[An introduction page for Developers|http://developer.android.com/develop/index.html ]]
+* [[Android SDK Original page Installing Bundle| http://developer.android.com/sdk/installing/bundle.html]] 
+* [[Android SDK Download page|http://developer.android.com/sdk/index.html#download]]
+* [[Android NDK Download page|http://developer.android.com/tools/sdk/ndk/index.html]]
 
 ***
 # <a name="AndroidSDK"/> Android SDK / ADT-Bundle
