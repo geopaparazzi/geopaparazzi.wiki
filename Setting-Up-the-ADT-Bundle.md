@@ -217,6 +217,7 @@ wget command to directly download the Ant package:
             * `export PATH=$PATH:$ANT_HOME/bin`
          * `ant -version` should bring:
             * `Apache Ant(TM) version 1.9.2 compiled on July 8 2013`
+
 **Note**: changes in `.bashrc` are effective only in Terminals (re-) started after the change
  
 ***
