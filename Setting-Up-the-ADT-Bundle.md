@@ -50,8 +50,8 @@
 To call SDK programs you must set the sdk-path to the environment variable: `ANDROID_HOME`
 * open `/home/user/.bashrc` [replace '**user**' with your user-name]
    * add the following 2 lines using YOUR path to the `sdk/`folder:
-      * `export ANDROID_BASE=~/000_links/gnu_source/adt-bundle-linux`
-         * replacing my specific path `~/000_links/gnu_source/adt-bundle-linux` with your path
+      * `export ANDROID_BASE=~/gnu_source/adt-bundle-linux`
+         * replacing my specific path `~/gnu_source/adt-bundle-linux` with your path
             * `~` will always be your home directory
       * `export ANDROID_HOME=$ANDROID_BASE/sdk`
       * `export PATH=$PATH$ANDROID_HOME/platform-tools:$ANDROID_HOME/tools`
@@ -133,7 +133,7 @@ If you do not have a `keystore` already, you must create one:
         * execute the following command:
            * <pre>keytool -genkey -v -keystore **ỳourname**.keystore -alias **ỳourname** -keypass **your_password** -keyalg RSA -keysize 2048 -validity 10000</pre>
 * After answering a lot of questions, you should now have a new file in:
-   * <pre>~**/000_links/gnu_source**/adt-bundle-linux/**yourname_keystore**/**yourname**.keystore</pre>
+   * <pre>~**/gnu_source**/adt-bundle-linux/**yourname_keystore**/**yourname**.keystore</pre>
       * I also store my filled out `ant.properties` file in this directory, for quick compiles of other projects
 
 * from inside the `geopaparazzi` directory call:
@@ -199,7 +199,7 @@ The latest version (as of `2013-12-22`) from `adt-bundle-linux/archive` director
    * add the following line in `.bashrc`
       * `export PATH=$PATH:$ANDROID_BASE/android-ndk-r9c`
    * `which ndk-build` should bring:
-      * `/home/mj10777/000_links/gnu_source/adt-bundle-linux/android-ndk-r9c/ndk-build`
+      * `/home/mj10777/gnu_source/adt-bundle-linux/android-ndk-r9c/ndk-build`
 
 **Note**: changes in `.bashrc` are effective only in Terminals (re-) started after the change has been made
 
@@ -282,7 +282,7 @@ please use the --subprojects parameter.
 * This is how the `.bashrc` looks after all of the above additions have been made:
    * I place these at the end of the file:
       * <pre>
-export ANDROID_BASE=~/000_links/gnu_source/adt-bundle-linux
+export ANDROID_BASE=~/gnu_source/adt-bundle-linux
 export ANDROID_HOME=$ANDROID_BASE/sdk
 export PATH=$PATH$ANDROID_HOME/platform-tools:$ANDROID_HOME/tools
 export PATH=$PATH:$ANDROID_BASE/android-ndk-r9c
