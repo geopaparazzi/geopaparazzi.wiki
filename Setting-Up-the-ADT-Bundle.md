@@ -235,7 +235,7 @@ android update project --subprojects --target "android-10" --path geopaparazzi.m
 android update project --subprojects --target "android-10" --path geopaparazzilibrary
 android update project --subprojects --target "android-10" --path geopaparazzispatialitelibrary
 </pre>
-         * please **DO NOT** use this for `geopaparrazi` anymore
+         * please **DO NOT** use &uArr; this &uArr; for `geopaparrazi` anymore
    * to compile the project:
       * since this a project with an Application *AND* Library's, the compile action must be done in the Application Directory 
       * <pre>
