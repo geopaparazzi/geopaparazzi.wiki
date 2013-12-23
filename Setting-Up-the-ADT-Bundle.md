@@ -54,7 +54,7 @@ To call SDK programs you must set the sdk-path to the environment variable: `AND
          * replacing my specific path `~/gnu_source/adt-bundle-linux` with your path
             * `~` will always be your home directory
       * `export ANDROID_HOME=$ANDROID_BASE/sdk`
-      * `export PATH=$PATH$ANDROID_HOME/platform-tools:$ANDROID_HOME/tools`
+      * `export PATH=$PATH:$ANDROID_HOME/platform-tools:$ANDROID_HOME/tools`
 
 **Note:** changes in `.bashrc` are effective only in Terminals (re-) started after the change has been made
 * open a new Terminal:
@@ -283,7 +283,7 @@ It seems that there are sub-projects. If you want to update them please use the 
       * <pre>
 export ANDROID_BASE=~/gnu_source/adt-bundle-linux
 export ANDROID_HOME=$ANDROID_BASE/sdk
-export PATH=$PATH$ANDROID_HOME/platform-tools:$ANDROID_HOME/tools
+export PATH=$PATH:$ANDROID_HOME/platform-tools:$ANDROID_HOME/tools
 export PATH=$PATH:$ANDROID_BASE/android-ndk-r9c
 export JAVA_HOME=/usr/lib/jvm/default-java
 export ANT_HOME=$ANDROID_BASE/apache-ant
