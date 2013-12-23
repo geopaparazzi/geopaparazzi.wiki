@@ -138,7 +138,7 @@ If you do not have a `keystore` already, you must create one:
 * from inside the `geopaparazzi` directory call:
    * `./gradlew assemble`
 
-* Theoretically this will everything you will need
+* Theoretically this will be everything you will need to do
    * you should now have in:
       * `geopaparazzi/geopaparazzi.app/build/apk`
           * `GeoPaparazzi_3.9.0RC1.apk` (as of 2013-12-22)
