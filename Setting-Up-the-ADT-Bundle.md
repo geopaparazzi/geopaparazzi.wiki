@@ -2,14 +2,16 @@
 * [How to install a development environment for Android] (#AndroidSDK)
 * [Creation of a `keystore` to install a `release` version] (#Keystore)
 * [Download and compile the `geopaparazzi` application] (#Geopaparazzi)
-* [List of some of the errors received beforve everything worked](#Errors)
+   * some `gradle` usage samples and the format of the `ant.properties' file
+* [List of some of the errors received before everything worked](#Errors)
 * [Installation of the Android NDK, to compile c/c++ librarys](#AndroidNDK)
    * not strictly needed for `geopaparazzi` 
 
 **Assumptions**:
 * these instruction are based on a installation on a **Ubuntu** machine (2013-12-22)
    * that before had no Android development environment
-   * this is a *64 bit* Machine, which needed the 32 bit Library’s
+   * this is a *64 bit* Machine, which needed the 32 bit Library’s [see Errors - 01](#Errors)
+   * Java JDK was installed on this machine but the `JAVA_HOME` was not properly set [see Errors - 01](#Errors)
 
 ***
 
@@ -132,7 +134,7 @@ If you do not have a `keystore` already, you must create one:
    * <pre>~**/000_links/gnu_source**/adt-bundle-linux/**yourname_keystore**/**yourname**.keystore</pre>
 
 * from inside the 'geopaparazzi' directory call:
-   * `./gradlew assemble `
+   * `./gradlew assemble`
 
 * Theoretically this will everything you will need
    * you should now have in:
@@ -142,6 +144,11 @@ If you do not have a `keystore` already, you must create one:
 **Note:** Android supports only one version of an Application
    * if you already have `geopaparazzi` installed (i.e. `signed` by someone else)
       * then you must de-install that version before attempting to install the created `.apk`
+
+**Note:** Gradle errors after switching from one branch to another
+   * `git` will replace known source when switching branches, but not the created object code
+         * `./gradlew clean`
+            * will remove these, after-which `./gradlew assemble` should run correctly
 
 After resolving the Errors below, it worked
 * now it is time to go to `Hobbit 2`. Ciao ...
