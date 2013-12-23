@@ -240,12 +240,13 @@ ant release
       * you then should have a `.apk` file in
          * `geopaparazzi/geopaparazzi.app/bin`
 
-**Sample:**
+**Practical Sample:**
 * [[Ringdroid project | https://code.google.com/p/ringdroid/]] 
    * Ringdroid is an Android application for recording and editing sounds, and creating ringtones, directly on the handset.
       * this is nice little Application
-         * I use it to extract ring-tones from music that I liked, so then when mail arrives - it sounds different from everyone else
-         * I also studied it and used there gui logic for the MapsDirManager TreeView
+         * I use it to extract and install ring-tones from music that I like, so then when mail arrives
+            * it sounds different from everyone elses
+         * I also studied it and used their gui logic for the MapsDirManager-TreeView-Items
 
    * download with `svn` 
       * `svn checkout http://ringdroid.googlecode.com/svn/trunk/ ringdroid-read-only` 
@@ -258,13 +259,13 @@ ant release
                * `Error: Target id 'android-17' is not valid. Use 'android list targets' to get the target ids.`
                   * use `android list` to see what you have
                      * use `android sdk &` : to install 'android-17' **or**
-                     * use "android-19" instead of "android-17"
+                     * use `android-19` instead of `android-17`
             * you should now have a `build.xml` file (and a `proguard-project.txt`, what ever that may be)
          * `ant release`
             * `acker ... acker ... acker ...` : BUILD SUCCESSFUL - Total time: 12 seconds
             * `ringdroid-release.apk` should now be in `ringdroid-read-only/bin`
 
-* When playing around (i.e. change the ape with update) you may get something like this:
+* When playing around (i.e. change the api with update) you may get something like this:
    * <pre>
 It seems that there are sub-projects. If you want to update them
 please use the --subprojects parameter.
