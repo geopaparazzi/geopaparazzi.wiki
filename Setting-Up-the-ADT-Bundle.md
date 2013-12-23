@@ -235,6 +235,7 @@ android update project --subprojects --target "android-10" --path geopaparazzisp
 </pre>
          * please **DO NOT** use this for `geopaparrazi` anymore
    * to compile the project:
+      * since this a project with an Application *AND* Library's, the compile action must be done in the Application Directory 
       * <pre>
 cd geopaparazzi.app
 ant release
