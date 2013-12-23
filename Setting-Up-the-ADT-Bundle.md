@@ -225,14 +225,35 @@ wget command to directly download the Ant package:
       * these are created with the android tool `android`
          * which was installed with the `Android SDK`
       * <pre>
-copy 'ant.properties' into geopaparazzi/geopaparazzi.app
-from geopaparazzi:
+copy 'ant.properties' into geopaparazzi/geopaparazzi.app from geopaparazzi:
 android update project --subprojects --name "GeoPaparazzi" --target "android-10" --path geopaparazzi.app
 android update project --subprojects --target "android-10" --path geopaparazzi.mapdirmanager
 android update project --subprojects --target "android-10" --path geopaparazzilibrary
 android update project --subprojects --target "android-10" --path geopaparazzispatialitelibrary
 </pre>
- 
+         * please not: DO NOT use this for `geopaparrazi` anymore
+   * to compile the project:
+      * <pre>
+cd geopaparazzi.app
+ant release
+</pre>
+      * you then should have a `.apk` file in
+         * `geopaparazzi/geopaparazzi.app/bin`
+
+**Sample:**
+* [[Ringdroid project | https://code.google.com/p/ringdroid/]] - Ringdroid is an Android application for recording and editing sounds, and creating ringtones, directly on the handset.
+   * download with `svn` 
+      * `svn checkout http://ringdroid.googlecode.com/svn/trunk/ ringdroid-read-only` 
+      * you should now have a `ringdroid-read-only` directory
+      * copy a `ant.properties` file into the `ringdroid-read-only` directory
+         * you can use the same one as used in the `geopaparazzi` project
+      * open a Terminal in the `ringdroid-read-only` directory
+         * `android update project --name ringdroid  --target "android-17" --path .` 
+            * you should now have a `build.xml` file (and a `proguard-project.txt`, what ever that may be)
+         * `ant release`
+            * `acker ... acker ... acker ...' : BUILD SUCCESSFUL - Total time: 12 seconds
+            * `ringdroid-release.apk` should now be in `ringdroid-read-only/bin`
+
 ***
 2013-12-23
 
