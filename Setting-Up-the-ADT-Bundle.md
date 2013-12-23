@@ -33,7 +33,7 @@
 ***
 # <a name="AndroidSDK"/> Android SDK / ADT-Bundle
 
-wget command to directly download the ADT-Bundle package:
+`wget` command to directly download the ADT-Bundle package:
 
    * `wget http://dl.google.com/android/adt/adt-bundle-linux-x86_64-20131030.zip`
 
@@ -133,6 +133,7 @@ If you do not have a `keystore` already, you must create one:
            * <pre>keytool -genkey -v -keystore **ỳourname**.keystore -alias **ỳourname** -keypass **my_password** -keyalg RSA -keysize 2048 -validity 10000</pre>
 * After answering a lot of questions, you should now have a new file in:
    * <pre>~**/000_links/gnu_source**/adt-bundle-linux/**yourname_keystore**/**yourname**.keystore</pre>
+   * I also store my filled out `ant.properties` file in this directory
 
 * from inside the 'geopaparazzi' directory call:
    * `./gradlew assemble`
