@@ -154,7 +154,7 @@ If you do not have a `keystore` already, you must create one:
       * `./gradlew clean`
          * will remove these, after-which `./gradlew assemble` should run correctly
 
-After resolving the Errors below, it worked
+After resolving the **Errors** below, it worked
 * now it is time to go to `Hobbit 2`. Ciao ...
 
 ***
