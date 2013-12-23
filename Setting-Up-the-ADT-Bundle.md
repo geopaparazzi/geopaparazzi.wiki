@@ -227,7 +227,7 @@ The latest version (as of `2013-12-22`) from `adt-bundle-linux/archive` director
       * these are created with the android tool `android`
          * which was installed with the `Android SDK`
       * <pre>
-# copy 'ant.properties' into geopaparazzi/geopaparazzi.app from geopaparazzi:
+# copy 'ant.properties' into geopaparazzi/geopaparazzi.app ; from the geopaparazzi directory:
 android update project --subprojects --name "GeoPaparazzi" --target "android-10" --path geopaparazzi.app
 android update project --subprojects --target "android-10" --path geopaparazzi.mapdirmanager
 android update project --subprojects --target "android-10" --path geopaparazzilibrary
