@@ -133,7 +133,7 @@ If you do not have a `keystore` already, you must create one:
            * <pre>keytool -genkey -v -keystore **ỳourname**.keystore -alias **ỳourname** -keypass **my_password** -keyalg RSA -keysize 2048 -validity 10000</pre>
 * After answering a lot of questions, you should now have a new file in:
    * <pre>~**/000_links/gnu_source**/adt-bundle-linux/**yourname_keystore**/**yourname**.keystore</pre>
-   * I also store my filled out `ant.properties` file in this directory
+   * I also store my filled out `ant.properties` file in this directory, for quick compiles of other projects
 
 * from inside the 'geopaparazzi' directory call:
    * `./gradlew assemble`
@@ -146,11 +146,12 @@ If you do not have a `keystore` already, you must create one:
 **Note:** Android supports only one version of an Application
    * if you already have `geopaparazzi` installed (i.e. `signed` by someone else)
       * then you must de-install that version before attempting to install the created `.apk`
+         * the user data should not be effected by this
 
 **Note:** Gradle errors after switching from one branch to another
    * `git` will replace known source when switching branches, but not the created object code
-         * `./gradlew clean`
-            * will remove these, after-which `./gradlew assemble` should run correctly
+      * `./gradlew clean`
+         * will remove these, after-which `./gradlew assemble` should run correctly
 
 After resolving the Errors below, it worked
 * now it is time to go to `Hobbit 2`. Ciao ...
