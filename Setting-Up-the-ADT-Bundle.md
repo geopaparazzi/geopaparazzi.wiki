@@ -272,8 +272,7 @@ ant release
 
 * When playing around (i.e. changing the api with update) you may get something like this:
    * <pre>
-It seems that there are sub-projects. If you want to update them
-please use the --subprojects parameter.
+It seems that there are sub-projects. If you want to update them please use the --subprojects parameter.
 </pre>
       * `ant clean`
          * this will clean up the project, then `ant release` should run correctly
