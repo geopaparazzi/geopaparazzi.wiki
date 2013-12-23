@@ -116,7 +116,7 @@ To `sign` an android package for installation on a machine, you must store your 
       * **do not** use `~`, it must be a full path (`/home/user/`)
 
 *  <pre>
-key.store=/home/**yourname**/**/000_links/gnu_source**/adt-bundle-linux/**yourname_keystore**/**yourname**.keystore
+key.store=/home/**yourname**/**000_links/gnu_source**/adt-bundle-linux/**yourname_keystore**/**yourname**.keystore
 key.store.password=**your_password**
 key.alias=**yourname**
 key.alias.password=**your_password**
