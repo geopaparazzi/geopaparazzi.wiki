@@ -273,11 +273,11 @@ ant release
 It seems that there are sub-projects. If you want to update them
 please use the --subprojects parameter.
 </pre>
-   * `ant clean`
-      * this will clean up the project, then `ant release` should run correctly
+      * `ant clean`
+         * this will clean up the project, then `ant release` should run correctly
 
 ***
-That should then be the of my `bag of tricks` on how these things are done.
+That should then be everything in my `bag of tricks` on how these things are done.
 
 ***
 2013-12-23
