@@ -1,3 +1,16 @@
+**Goals**:
+* An Howto to install a development environment for Android
+* Creation of a `keystore` to install a `release` version 
+* Download and compile the `geopaparazzi` application
+* Installation of the Android NDK, to compile c/c++ librarys
+   * not strictly needed for `geopaparazzi` 
+
+**Assumptions**:
+* these instruction are based on a installation on a Ubuntu machine
+   * that before had no Android development environment
+
+***
+
 * An introduction page for Developers:
 
    * http://developer.android.com/develop/index.html
