@@ -1,4 +1,5 @@
 **Goals**:
+* [General Android Documentation links] (#OriginalDOC)
 * [How to install a development environment for Android] (#AndroidSDK)
 * [Creation of a `keystore` to install a `release` version] (#Keystore)
 * [Download and compile the `geopaparazzi` application] (#Geopaparazzi)
@@ -11,9 +12,10 @@
 * these instruction are based on a installation on a **Ubuntu** machine (2013-12-22)
    * that before had no Android development environment
    * this is a *64 bit* Machine, which needed the 32 bit Library’s [see Errors - 01](#Errors)
-   * Java JDK was installed on this machine but the `JAVA_HOME` was not properly set [see Errors - 01](#Errors)
+   * Java JDK was installed on this machine but the `JAVA_HOME` was not properly set [see Errors - 02](#Errors)
 
 ***
+# <a name="OriginalDOC"/> Original Documentation Links
 
 * An introduction page for Developers:
 
