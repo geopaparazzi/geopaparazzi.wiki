@@ -219,6 +219,19 @@ wget command to directly download the Ant package:
             * `Apache Ant(TM) version 1.9.2 compiled on July 8 2013`
 
 **Note**: changes in `.bashrc` are effective only in Terminals (re-) started after the change
+
+* for `ant` to work properly, it needed a `build.xml`in each portion of the project
+   * an Application Directory and/or the included Library’s
+      * these are created with the android tool `android`
+         * which was installed with the `Android SDK`
+      * <pre>
+copy 'ant.properties' into geopaparazzi/geopaparazzi.app
+from geopaparazzi:
+android update project --subprojects --name "GeoPaparazzi" --target "android-10" --path geopaparazzi.app
+android update project --subprojects --target "android-10" --path geopaparazzi.mapdirmanager
+android update project --subprojects --target "android-10" --path geopaparazzilibrary
+android update project --subprojects --target "android-10" --path geopaparazzispatialitelibrary
+</pre>
  
 ***
 2013-12-23
