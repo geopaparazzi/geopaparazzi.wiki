@@ -127,7 +127,7 @@ key.alias.password=**my_password**
 If you do not have a `keystore` already, you must create one:
 * Documentation: [[ Signing Your Applications | http://developer.android.com/tools/publishing/app-signing.html]]
 * create a directory in `adt-bundle-linux`
-   * ỳourname_keystore' 
+   * '**ỳourname**_keystore' 
       * open a terminal in this directory
         * **replacing** <pre>**yourname** with your user-name and **my_password** with your desired password</pre>
         * execute the following command:
