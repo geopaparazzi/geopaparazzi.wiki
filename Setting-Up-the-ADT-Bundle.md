@@ -125,6 +125,8 @@ If you do not have a `keystore` already, you must create one:
 After resolving the Errors below, it worked
 * now it is time to go to `Hobbit 2`. Ciao ...
 
+***
+
 * **Errors**:
    * `aapt: error while loading shared libraries: libz.so`
       * http://stackoverflow.com/questions/17020298/android-sdks-build-tools-17-0-0-aapt-error-while-loading-shared-libraries-libz
@@ -171,6 +173,9 @@ The latest version (`2013-12-22`) from `adt-bundle-linux/archive` directory :
 
 **Note**: changes in `.bashrc` are effective only in Terminals (re-) started after the change
 
----
+***
+2013-12-23
+
+***
 
 
