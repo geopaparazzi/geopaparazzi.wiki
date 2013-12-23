@@ -2,7 +2,7 @@
 * [How to install a development environment for Android] (#AndroidSDK)
 * [Creation of a `keystore` to install a `release` version] (#Keystore)
 * [Download and compile the `geopaparazzi` application] (#Geopaparazzi)
-   * some `gradle` usage samples and the format of the `ant.properties' file
+   * some `gradle` usage samples and the format of the `ant.properties` file
 * [List of some of the errors received before everything worked](#Errors)
 * [Installation of the Android NDK, to compile c/c++ librarys](#AndroidNDK)
    * not strictly needed for `geopaparazzi` 
