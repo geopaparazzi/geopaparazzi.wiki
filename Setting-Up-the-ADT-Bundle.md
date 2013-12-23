@@ -23,7 +23,6 @@ wget command to directly download the ADT-Bundle package:
          * `eclipse/`
          * `sdk/`
 
-
 ***
 To call SDK programs you must set the sdk-path to the environment variable: `ANDROID_HOME`
 * open `/home/user/.bashrc' [replace 'user' with your user-name]
@@ -98,9 +97,8 @@ key.alias=**yourname**
 key.alias.password=**my_password**
 </pre>  
 
-
 ***
-If you do not have a `keystore` allready, you must create one:
+If you do not have a `keystore` already, you must create one:
 * Documentation: `Signing Your Applications`
    * `http://developer.android.com/tools/publishing/app-signing.html`
 * create a directory in `adt-bundle-linux`
@@ -119,6 +117,10 @@ If you do not have a `keystore` allready, you must create one:
    * you should now have in:
       * `geopaparazzi/geopaparazzi.app/build/apk`
           * `GeoPaparazzi_3.9.0RC1.apk` (as of 2013-12-22)
+
+**Note:** Android supports only one version of an Application
+   * if you already have `geopaparazzi` installed (i.e. `signed` by someone else)
+      * then you must de-install that version before attempting to install the created `.apk`
 
 After resolving the Errors below, it worked
 * now it is time to go to `Hobbit 2`. Ciao ...
