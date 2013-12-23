@@ -214,7 +214,7 @@ The latest version (as of `2013-12-22`) from `adt-bundle-linux/archive` director
    * from `adt-bundle-linux` directory: (assuming you have have stored this in `adt-bundle-linux/archive/`)
       * `tar xvjf archive/apache-ant-1.9.2-bin.tar.bz2`
        * whereby I renamed the original directory to `apache-ant` (was: `apache-ant-1.9.2`)
-         * add the following line in `.bashrc`
+         * add the following lines in `.bashrc`
             * `export ANT_HOME=$ANDROID_BASE/apache-ant`
             * `export PATH=$PATH:$ANT_HOME/bin`
          * `ant -version` should bring:
