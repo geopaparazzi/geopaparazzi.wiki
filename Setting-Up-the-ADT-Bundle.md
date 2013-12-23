@@ -1,14 +1,15 @@
 **Goals**:
-* An Howto to install a development environment for Android
+* [How to install a development environment for Android] (#AndroidSDK)
 * [Creation of a `keystore` to install a `release` version] (#Keystore)
-* Download and compile the `geopaparazzi` application
-* Installation of the Android NDK, to compile c/c++ librarys
+* [Download and compile the `geopaparazzi` application] (#Geopaparazzi)
+* [List of some of the errors received beforve everything worked](#Errors)
+* [Installation of the Android NDK, to compile c/c++ librarys](#AndroidNDK)
    * not strictly needed for `geopaparazzi` 
 
 **Assumptions**:
 * these instruction are based on a installation on a **Ubuntu** machine (2013-12-22)
    * that before had no Android development environment
-   * this is a *64 bit* Machine, which needed the 32 bit Librarys
+   * this is a *64 bit* Machine, which needed the 32 bit Library’s
 
 ***
 
@@ -25,6 +26,9 @@
    * Download page can be found here: 
 
       * http://developer.android.com/sdk/index.html#download
+
+***
+# <a name="AndroidSDK"/> Android SDK / ADT-Bundle
 
 wget command to directly download the ADT-Bundle package:
 
@@ -65,6 +69,8 @@ The command to list the `Android targets` that have been installed on your machi
       * after they have been installed, they should then show up with the `android list` command
 
 ***
+# <a name="Geopaparazzi"/> Geopaparazzi
+
 `geopaparazzi` needs, as of `2013-12-22`, the `android-19` version to compile correctly
 
 ***
@@ -112,7 +118,6 @@ key.alias.password=**my_password**
 </pre>  
 
 ***
-
 # <a name="Keystore"/> Keystore
 If you do not have a `keystore` already, you must create one:
 * Documentation: `Signing Your Applications`
@@ -142,8 +147,7 @@ After resolving the Errors below, it worked
 * now it is time to go to `Hobbit 2`. Ciao ...
 
 ***
-
-* **Errors**:
+# <a name="Errors"/> Errors
    * `aapt: error while loading shared libraries: libz.so`
       * http://stackoverflow.com/questions/17020298/android-sdks-build-tools-17-0-0-aapt-error-while-loading-shared-libraries-libz
 
@@ -166,8 +170,8 @@ configured your JAVA_HOME system variable to point to the according directory.
 **Note**: changes in `.bashrc` are effective only in Terminals (re-) started after the change
 
 ***
-
-* Android NDK [**n**ative-**c**ode languages **K**it]
+# <a name="AndroidNDK"/> Android NDK
+* [**n**ative-**c**ode languages **K**it]
    * not strictly needed for `geopaparazzi`
 
 Download page can be found here: 
