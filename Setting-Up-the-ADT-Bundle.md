@@ -242,7 +242,7 @@ android update project --subprojects --target "android-10" --path geopaparazzisp
 cd geopaparazzi.app
 ant release
 </pre>
-      * you then should have a `.apk` file in
+      * after-which you then should have a `.apk` file in
          * `geopaparazzi/geopaparazzi.app/bin`
 
 **Practical Sample:**
