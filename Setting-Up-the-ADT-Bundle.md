@@ -117,9 +117,9 @@ To `sign` an android package for installation on a machine, you must store your 
 
 *  <pre>
 key.store=/home/**yourname**/**/000_links/gnu_source**/adt-bundle-linux/**yourname_keystore**/**yourname**.keystore
-key.store.password=**my_password**
+key.store.password=**your_password**
 key.alias=**yourname**
-key.alias.password=**my_password**
+key.alias.password=**your_password**
 </pre>  
 
 ***
@@ -129,9 +129,9 @@ If you do not have a `keystore` already, you must create one:
 * create a directory in `adt-bundle-linux`
    * '**ỳourname**_keystore' 
       * open a terminal in this directory
-        * **replacing** <pre>**yourname** with your user-name and **my_password** with your desired password</pre>
+        * **replacing** <pre>**yourname** with your user-name and **your_password** with your desired password</pre>
         * execute the following command:
-           * <pre>keytool -genkey -v -keystore **ỳourname**.keystore -alias **ỳourname** -keypass **my_password** -keyalg RSA -keysize 2048 -validity 10000</pre>
+           * <pre>keytool -genkey -v -keystore **ỳourname**.keystore -alias **ỳourname** -keypass **your_password** -keyalg RSA -keysize 2048 -validity 10000</pre>
 * After answering a lot of questions, you should now have a new file in:
    * <pre>~**/000_links/gnu_source**/adt-bundle-linux/**yourname_keystore**/**yourname**.keystore</pre>
       * I also store my filled out `ant.properties` file in this directory, for quick compiles of other projects
