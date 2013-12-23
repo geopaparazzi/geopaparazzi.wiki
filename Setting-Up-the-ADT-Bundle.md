@@ -295,8 +295,7 @@ export PATH=$PATH:$ANT_HOME/bin
 That should then be everything in my `bag of tricks` on how these things are done.
 
 ***
-2013-12-23
-Mark Johnson, Berlin Germany
+* 2013-12-23: Mark Johnson, Berlin Germany
 ***
 
 
