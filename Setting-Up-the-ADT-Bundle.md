@@ -104,7 +104,7 @@ settings.gradle
 
 ***
 `geopaparazzi` uses a build system called `gradle`
-* from inside the `geopaparazzi`  call:
+* from inside the `geopaparazzi` directory call:
    * `./gradlew assemble `
 * when called the first time, everything that `gradle` needs will be downloaded and installed
    * it will also compile the Application, but will fail to create a `release` version due to a missing
