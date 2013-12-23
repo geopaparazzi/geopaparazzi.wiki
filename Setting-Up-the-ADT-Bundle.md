@@ -279,7 +279,7 @@ please use the --subprojects parameter.
 ***
 * This is how the `.bashrc` looks after all of the above additions have been made:
    * I place these at the end of the file:
-      *<pre>
+      * <pre>
 export ANDROID_BASE=~/000_links/gnu_source/adt-bundle-linux
 export ANDROID_HOME=$ANDROID_BASE/sdk
 export PATH=$PATH$ANDROID_HOME/platform-tools:$ANDROID_HOME/tools
