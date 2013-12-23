@@ -277,6 +277,21 @@ please use the --subprojects parameter.
          * this will clean up the project, then `ant release` should run correctly
 
 ***
+* This is how the `.bashrc` looks after all of the above additions have been made:
+   * I place these at the end of the file:
+
+      *<pre>
+export ANDROID_BASE=~/000_links/gnu_source/adt-bundle-linux
+export ANDROID_HOME=$ANDROID_BASE/sdk
+export PATH=$PATH$ANDROID_HOME/platform-tools:$ANDROID_HOME/tools
+export PATH=$PATH:$ANDROID_BASE/android-ndk-r9c
+export JAVA_HOME=/usr/lib/jvm/default-java
+export ANT_HOME=$ANDROID_BASE/apache-ant
+export PATH=$PATH:$ANT_HOME/bin
+</pre>
+
+
+***
 That should then be everything in my `bag of tricks` on how these things are done.
 
 ***
