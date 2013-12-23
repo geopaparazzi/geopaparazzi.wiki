@@ -1,6 +1,7 @@
 **Goals**:
 * [General Android Documentation links] (#OriginalDOC)
 * [How to install a development environment for Android] (#AndroidSDK)
+   * samples of setting environment variables in `.bashrc` 
 * [Creation of a `keystore` to install a `release` version] (#Keystore)
 * [Download and compile the `geopaparazzi` application] (#Geopaparazzi)
    * some `gradle` usage samples and the format of the `ant.properties` file
@@ -36,7 +37,7 @@ wget command to directly download the ADT-Bundle package:
 * download this file and unpack in a directory of your choice:
 * `gnu_source/adt-bundle-linux`
    * whereby I renamed the original directory to `adt-bundle-linux` (was: `adt-bundle-linux-x86_64-20131030`)
-      * inside the `adt-bundle-linux` (or whatever you renamed to) you should find the following.
+      * inside the `adt-bundle-linux` (or whatever you renamed it to) you should find the following.
          * `eclipse/`
          * `sdk/`
 
