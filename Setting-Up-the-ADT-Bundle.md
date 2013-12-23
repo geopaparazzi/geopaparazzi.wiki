@@ -56,7 +56,7 @@ To call SDK programs you must set the sdk-path to the environment variable: `AND
       * `export ANDROID_HOME=$ANDROID_BASE/sdk`
       * `export PATH=$PATH$ANDROID_HOME/platform-tools:$ANDROID_HOME/tools`
 
-**Note:** changes in `.bashrc` are effective only in Terminals (re-) started after the change
+**Note:** changes in `.bashrc` are effective only in Terminals (re-) started after the change has been made
 * open a new Terminal:
   * and type in: `android sdk &`
      * `&` : will call the command without blocking the terminal [i.e. leaving the Terminal free for other commands]
@@ -179,7 +179,7 @@ configured your JAVA_HOME system variable to point to the according directory.
             * `export JAVA_HOME=/usr/lib/jvm/default-java`
             * or `java-1.7.0-openjdk-amd64` if `default-java` does not work
 
-**Note**: changes in `.bashrc` are effective only in Terminals (re-) started after the change
+**Note**: changes in `.bashrc` are effective only in Terminals (re-) started after the change has been made
 
 ***
 # <a name="AndroidNDK"/> Android NDK
@@ -202,7 +202,7 @@ The latest version (as of `2013-12-22`) from `adt-bundle-linux/archive` director
    * `which ndk-build` should bring:
       * `/home/mj10777/000_links/gnu_source/adt-bundle-linux/android-ndk-r9c/ndk-build`
 
-**Note**: changes in `.bashrc` are effective only in Terminals (re-) started after the change
+**Note**: changes in `.bashrc` are effective only in Terminals (re-) started after the change has been made
 
 ***
 # <a name="Ant"/> Ant
@@ -221,7 +221,7 @@ The latest version (as of `2013-12-22`) from `adt-bundle-linux/archive` director
          * `ant -version` should bring:
             * `Apache Ant(TM) version 1.9.2 compiled on July 8 2013`
 
-**Note**: changes in `.bashrc` are effective only in Terminals (re-) started after the change
+**Note**: changes in `.bashrc` are effective only in Terminals (re-) started after the change has been made
 
 * for `ant` to work properly, it needs a `build.xml`in each portion of the project
    * an Application Directory and/or the included Library’s
