@@ -268,7 +268,7 @@ ant release
             * `acker ... acker ... acker ...` : BUILD SUCCESSFUL - Total time: 12 seconds
             * `ringdroid-release.apk` should now be in `ringdroid-read-only/bin`
 
-* When playing around (i.e. change the api with update) you may get something like this:
+* When playing around (i.e. changing the api with update) you may get something like this:
    * <pre>
 It seems that there are sub-projects. If you want to update them
 please use the --subprojects parameter.
@@ -277,11 +277,11 @@ please use the --subprojects parameter.
       * this will clean up the project, then `ant release` should run correctly
 
 ***
-That should then be the of my `bag of tricks`
+That should then be the of my `bag of tricks` on how these things are done.
 
 ***
 2013-12-23
-
+Mark Johnson, Berlin Germany
 ***
 
 
