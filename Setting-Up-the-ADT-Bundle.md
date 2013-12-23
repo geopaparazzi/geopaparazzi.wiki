@@ -241,7 +241,12 @@ ant release
          * `geopaparazzi/geopaparazzi.app/bin`
 
 **Sample:**
-* [[Ringdroid project | https://code.google.com/p/ringdroid/]] - Ringdroid is an Android application for recording and editing sounds, and creating ringtones, directly on the handset.
+* [[Ringdroid project | https://code.google.com/p/ringdroid/]] 
+   * Ringdroid is an Android application for recording and editing sounds, and creating ringtones, directly on the handset.
+      * this is nice little Application
+         * I use it to extract ring-tones from music that I liked, so then when mail arrives - it sounds different from everyone else
+         * I also studied it and used there gui logic for the MapsDirManager TreeView
+
    * download with `svn` 
       * `svn checkout http://ringdroid.googlecode.com/svn/trunk/ ringdroid-read-only` 
       * you should now have a `ringdroid-read-only` directory
@@ -249,10 +254,26 @@ ant release
          * you can use the same one as used in the `geopaparazzi` project
       * open a Terminal in the `ringdroid-read-only` directory
          * `android update project --name ringdroid  --target "android-17" --path .` 
+            * if you get something like this:
+               * `Error: Target id 'android-17' is not valid. Use 'android list targets' to get the target ids.`
+                  * use `android list` to see what you have
+                     * use `android sdk &` : to install 'android-17' **or**
+                     * use "android-19" instead of "android-17"
             * you should now have a `build.xml` file (and a `proguard-project.txt`, what ever that may be)
          * `ant release`
-            * `acker ... acker ... acker ...' : BUILD SUCCESSFUL - Total time: 12 seconds
+            * `acker ... acker ... acker ...` : BUILD SUCCESSFUL - Total time: 12 seconds
             * `ringdroid-release.apk` should now be in `ringdroid-read-only/bin`
+
+* When playing around (i.e. change the ape with update) you may get something like this:
+   * <pre>
+It seems that there are sub-projects. If you want to update them
+please use the --subprojects parameter.
+</pre>
+   * `ant clean`
+      * this will clean up the project, then `ant release` should run correctly
+
+***
+That should then be the of my `bag of tricks`
 
 ***
 2013-12-23
