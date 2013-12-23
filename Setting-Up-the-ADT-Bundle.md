@@ -211,7 +211,7 @@ The latest version (as of `2013-12-22`) from `adt-bundle-linux/archive` director
 
 `wget` command to directly download the Ant package:
    * `wget http://apache.lehtivihrea.org//ant/binaries/apache-ant-1.9.2-bin.tar.bz2`
-   * from `adt-bundle-linux` directory: (assuming of have stored this in `adt-bundle-linux/archive/`)
+   * from `adt-bundle-linux` directory: (assuming you have have stored this in `adt-bundle-linux/archive/`)
       * `tar xvjf archive/apache-ant-1.9.2-bin.tar.bz2`
        * whereby I renamed the original directory to `apache-ant` (was: `apache-ant-1.9.2`)
          * add the following line in `.bashrc`
