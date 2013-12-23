@@ -150,7 +150,7 @@ If you do not have a `keystore` already, you must create one:
          * the user data should not be effected by this
 
 **Note:** Gradle errors after switching from one branch to another
-   * `git` will replace known source when switching branches, but not the created object code
+   * `git` will replace known source files when switching branches, but not the created object code
       * `./gradlew clean`
          * will remove these, after-which `./gradlew assemble` should run correctly
 
