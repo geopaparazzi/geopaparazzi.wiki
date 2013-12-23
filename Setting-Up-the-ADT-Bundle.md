@@ -28,6 +28,7 @@
 * [[Android SDK Original page Installing Bundle| http://developer.android.com/sdk/installing/bundle.html]] 
 * [[Android SDK Download page|http://developer.android.com/sdk/index.html#download]]
 * [[Android NDK Download page|http://developer.android.com/tools/sdk/ndk/index.html]]
+* [[ Signing Your Applications | http://developer.android.com/tools/publishing/app-signing.html]]
 * [[Using Ant to Automate Building Android Applications | http://www.androidengineer.com/2010/06/using-ant-to-automate-building-android.html]]
 
 ***
@@ -49,7 +50,7 @@ To call SDK programs you must set the sdk-path to the environment variable: `AND
 * open `/home/user/.bashrc` [replace '**user**' with your user-name]
    * add the following 2 lines using YOUR path to the `sdk/`folder:
       * `export ANDROID_BASE=~/000_links/gnu_source/adt-bundle-linux`
-         * replacing my specific path `/000_links/gnu_source/adt-bundle-linux` with your path
+         * replacing my specific path `~/000_links/gnu_source/adt-bundle-linux` with your path
             * `~` will always be your home directory
       * `export ANDROID_HOME=$ANDROID_BASE/sdk`
       * `export PATH=$PATH$ANDROID_HOME/platform-tools:$ANDROID_HOME/tools`
@@ -111,7 +112,7 @@ settings.gradle
 To `sign` an android package for installation on a machine, you must store your **private** `keystore` information
 *  in the `ant.properties` file and must look something like this:
    * <pre>replace with your **personal** settings</pre>
-      * **do not** use `~`, it must be a full path
+      * **do not** use `~`, it must be a full path (`/home/user/`)
 
 *  <pre>
 key.store=/home/**yourname**/**/000_links/gnu_source**/adt-bundle-linux/**yourname_keystore**/**yourname**.keystore
@@ -123,8 +124,7 @@ key.alias.password=**my_password**
 ***
 # <a name="Keystore"/> Keystore
 If you do not have a `keystore` already, you must create one:
-* Documentation: `Signing Your Applications`
-   * `http://developer.android.com/tools/publishing/app-signing.html`
+* Documentation: [[ Signing Your Applications | http://developer.android.com/tools/publishing/app-signing.html]]
 * create a directory in `adt-bundle-linux`
    * ỳourname_keystore' 
       * open a terminal in this directory
@@ -133,7 +133,7 @@ If you do not have a `keystore` already, you must create one:
            * <pre>keytool -genkey -v -keystore **ỳourname**.keystore -alias **ỳourname** -keypass **my_password** -keyalg RSA -keysize 2048 -validity 10000</pre>
 * After answering a lot of questions, you should now have a new file in:
    * <pre>~**/000_links/gnu_source**/adt-bundle-linux/**yourname_keystore**/**yourname**.keystore</pre>
-   * I also store my filled out `ant.properties` file in this directory, for quick compiles of other projects
+      * I also store my filled out `ant.properties` file in this directory, for quick compiles of other projects
 
 * from inside the 'geopaparazzi' directory call:
    * `./gradlew assemble`
@@ -206,10 +206,10 @@ The latest version (`2013-12-22`) from `adt-bundle-linux/archive` directory :
 ***
 # <a name="Ant"/> Ant
 * Ant can be used to compile many Android projects, if you (as I) don't want to use Eclipse
-   * no longer practical for `geopaparazzi`, since `Gradle` is used to automate many tasks that formelly had to be done manually
+   * no longer practical for `geopaparazzi`, since `Gradle` is used to automate many tasks that formerly had to be done manually
 * [[Ant Download page|http://ant.apache.org/bindownload.cgi]]
 
-wget command to directly download the Ant package:
+`wget` command to directly download the Ant package:
    * `wget http://apache.lehtivihrea.org//ant/binaries/apache-ant-1.9.2-bin.tar.bz2`
    * from `adt-bundle-linux` directory: (assuming of have stored this in `adt-bundle-linux/archive/`)
       * `tar xvjf archive/apache-ant-1.9.2-bin.tar.bz2`
