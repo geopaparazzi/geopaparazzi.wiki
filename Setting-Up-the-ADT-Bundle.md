@@ -1,6 +1,6 @@
 **Goals**:
 * An Howto to install a development environment for Android
-* [[Creation of a `keystore` to install a `release` version|#Keystore]]
+* [Creation of a `keystore` to install a `release` version] (#Keystore)
 * Download and compile the `geopaparazzi` application
 * Installation of the Android NDK, to compile c/c++ librarys
    * not strictly needed for `geopaparazzi` 
@@ -113,7 +113,7 @@ key.alias.password=**my_password**
 
 ***
 
-# Keystore
+# <a name="Keystore"/> Keystore
 If you do not have a `keystore` already, you must create one:
 * Documentation: `Signing Your Applications`
    * `http://developer.android.com/tools/publishing/app-signing.html`
