@@ -2,6 +2,7 @@
 * [General Android Documentation links] (#OriginalDOC)
 * [How to install a development environment for Android] (#AndroidSDK)
    * samples of setting environment variables in `.bashrc` 
+      * at the end of the page is a complete summery of the added commands
 * [Creation of a `keystore` to install a `release` version] (#Keystore)
 * [Download and compile the `geopaparazzi` application] (#Geopaparazzi)
    * some `gradle` usage samples and the format of the `ant.properties` file
