@@ -12,7 +12,7 @@
    * no longer practical for `geopaparazzi` 
 
 **Assumptions**:
-* these instruction are based on a installation on a **Ubuntu** machine (2013-12-22)
+* these instruction are based on a installation on a **Ubuntu** machine (as of `2013-12-22`)
    * that before had no Android development environment
    * this is a *64 bit* Machine, which needed the 32 bit Library’s [see Errors - 01](#Errors)
    * Java JDK was installed on this machine but the `JAVA_HOME` was not properly set [see Errors - 02](#Errors)
@@ -141,7 +141,7 @@ If you do not have a `keystore` already, you must create one:
 * Theoretically this will be everything you will need to do
    * you should now have in:
       * `geopaparazzi/geopaparazzi.app/build/apk`
-          * `GeoPaparazzi_3.9.0RC1.apk` (as of 2013-12-22)
+          * `GeoPaparazzi_3.9.0RC1.apk` (as of `2013-12-22`)
 
 **Note:** Android supports only one version of an Application
    * if you already have `geopaparazzi` installed (i.e. `signed` by someone else)
@@ -188,7 +188,7 @@ configured your JAVA_HOME system variable to point to the according directory.
 Download page can be found here: 
 http://developer.android.com/tools/sdk/ndk/index.html
 
-The latest version (`2013-12-22`) from `adt-bundle-linux/archive` directory :
+The latest version (as of `2013-12-22`) from `adt-bundle-linux/archive` directory :
    * `wget http://dl.google.com/android/ndk/android-ndk-r9c-linux-x86_64.tar.bz2`
 * from `adt-bundle-linux` directory:
    * `tar xvjf archive/android-ndk-r9c-linux-x86_64.tar.bz2`
