@@ -203,6 +203,8 @@ The latest version (as of `2013-12-22`) from `adt-bundle-linux/archive` director
 
 **Note**: changes in `.bashrc` are effective only in Terminals (re-) started after the change has been made
 
+* `ndk-build` is used when compiling the [[libjsqlite-spatialite-android | https://github.com/geopaparazzi/libjsqlite-spatialite-android]] project
+
 ***
 # <a name="Ant"/> Ant
 * Ant can be used to compile many Android projects, if you (as I) don't want to use Eclipse
