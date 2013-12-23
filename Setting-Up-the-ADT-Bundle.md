@@ -8,6 +8,8 @@
 * [List of some of the errors received before everything worked](#Errors)
 * [Installation of the Android NDK, to compile c/c++ librarys](#AndroidNDK)
    * not strictly needed for `geopaparazzi` 
+* [Usage of Ant for Android Projects](#Ant)
+   * no longer practical for `geopaparazzi` 
 
 **Assumptions**:
 * these instruction are based on a installation on a **Ubuntu** machine (2013-12-22)
@@ -26,6 +28,7 @@
 * [[Android SDK Original page Installing Bundle| http://developer.android.com/sdk/installing/bundle.html]] 
 * [[Android SDK Download page|http://developer.android.com/sdk/index.html#download]]
 * [[Android NDK Download page|http://developer.android.com/tools/sdk/ndk/index.html]]
+* [[Using Ant to Automate Building Android Applications | http://www.androidengineer.com/2010/06/using-ant-to-automate-building-android.html]]
 
 ***
 # <a name="AndroidSDK"/> Android SDK / ADT-Bundle
@@ -161,6 +164,7 @@ Android SDK is compiled for a 32-bit GNU/Linux system, and your system is a 64-b
 To solve this error, install the 32-bit versions of all the most commonly used libraries, 
 by installing the ia32-libs package </pre>
             * `sudo apt-get install ia32-libs`
+               * this is a very big package, since a lot of 32 bit librarys are being installed
 
    * <pre>Cannot find System Java Compiler. 
 Ensure that you have installed a JDK (not just a JRE) and 
@@ -192,12 +196,29 @@ The latest version (`2013-12-22`) from `adt-bundle-linux/archive` directory :
 * now we must tell the system which ndk page is to be used:
    * add the following line in `.bashrc`
       * `export PATH=$PATH:$ANDROID_BASE/android-ndk-r9c`
-
-   * `which ndk-build`should bring:
+   * `which ndk-build` should bring:
       * `/home/mj10777/000_links/gnu_source/adt-bundle-linux/android-ndk-r9c/ndk-build`
 
 **Note**: changes in `.bashrc` are effective only in Terminals (re-) started after the change
 
+***
+# <a name="Ant"/> Ant
+* Ant can be used to compile many Android projects, if you (as I) don't want to use Eclipse
+   * no longer practical for `geopaparazzi`, since `Gradle` is used to automate many tasks that formelly had to be done manually
+* [[Ant Download page|http://ant.apache.org/bindownload.cgi]]
+
+wget command to directly download the Ant package:
+   * `wget http://apache.lehtivihrea.org//ant/binaries/apache-ant-1.9.2-bin.tar.bz2`
+   * from `adt-bundle-linux` directory: (assuming of have stored this in `adt-bundle-linux/archive/`)
+      * `tar xvjf archive/apache-ant-1.9.2-bin.tar.bz2`
+       * whereby I renamed the original directory to `apache-ant` (was: `apache-ant-1.9.2`)
+         * add the following line in `.bashrc`
+            * `export ANT_HOME=$ANDROID_BASE/apache-ant`
+            * `export PATH=$PATH:$ANT_HOME/bin`
+         * `ant -version` should bring:
+            * `Apache Ant(TM) version 1.9.2 compiled on July 8 2013`
+**Note**: changes in `.bashrc` are effective only in Terminals (re-) started after the change
+ 
 ***
 2013-12-23
 
