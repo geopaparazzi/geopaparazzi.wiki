@@ -269,6 +269,7 @@ ant release
          * `ant release`
             * `acker ... acker ... acker ...` : BUILD SUCCESSFUL - Total time: 12 seconds
             * `ringdroid-release.apk` should now be in `ringdroid-read-only/bin`
+               * try to install this on your machine to make sure that the `keystore` works correctly
 
 * When playing around (i.e. changing the api with update) you may get something like this:
    * <pre>
