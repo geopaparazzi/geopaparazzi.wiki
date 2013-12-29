@@ -68,7 +68,7 @@ To call SDK programs you must set the sdk-path to the environment variable: `AND
 The command to list the `Android targets` that have been installed on your machine, call the following in the Terminal:
 * `android list`
    * no `&` is needed
-   * when newly install, you should have the lasted android API version:
+   * when newly install, you should have the latest android API version:
       * `id: 1 or "android-19"`
    * if you need other API Versions, the can be installed the the `Android SDK Manager`
       * after they have been installed, they should then show up with the `android list` command
