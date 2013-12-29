@@ -83,6 +83,7 @@ Assuming you have `git` installed, you can then download the `geopaparazzi` proj
 * open a Terminal in the directory where the code should be installed:
    * `git` will create a `geopaparazzi` directory inside that directory with the following command:
       * `git clone git@github.com:geopaparazzi/geopaparazzi.git`
+      * [alternate command structure: `git clone git://github.com/geopaparazzi/geopaparazzi`]
 
 Inside the `geopaparazzi` directory, you should now see something like this:
 `ls -1`
