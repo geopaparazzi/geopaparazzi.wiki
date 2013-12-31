@@ -182,6 +182,25 @@ configured your JAVA_HOME system variable to point to the according directory.
 
 **Note**: changes in `.bashrc` are effective only in Terminals (re-) started after the change has been made
 
+   * <pre>Execution failed for task ':geopaparazzi.app:mergeDebugResources'. 
+Error: Failed to run command: ***bla_bla_bla***/adt-bundle-linux-x86-20131030/sdk/build-tools/android-4.4/aapt s -i /home/***bla_bla_bla***/geopaparazzi.app/build/exploded-bundles/Geopaparazzi_git_manualGeopaparazzimarkerslibUnspecified.aar/res/drawable-xhdpi/overflow.png 
+-o /home/***bla_bla_bla***/geopaparazzi.app/build/res/all/debug/drawable-xhdpi/overflow.png 
+Error Code: 132</pre>
+      * ***possible*** cause: `data-transfer error while downloading the project`
+         * `pngcheck -vtf image.png`
+            * this command ***could** shows the cause:
+               * `:  EOF while reading chunk type`
+               * size of image: ' File: hdpi.image_error.png (3944 bytes)`
+               * `  chunk IEND at offset 0x00f5c, length 0` = 3932 decimal
+               * ` additional data after IEND chunk`:  2 bytes extra
+               * `:  EOF while reading chunk type` : chunk-type is 4 bytes
+                  * **Note**: this error does ***not*** cause this error and will be replaced by one that does
+         * When such errors occur, then a `Download Zip` should be done
+            * from `https://github.com/geopaparazzi/geopaparazzi`
+            * replacing the offending image with the version inside the zip
+
+**Note**: we have not yet determined if this will really ***resolve*** the problem
+
 ***
 # <a name="AndroidNDK"/> Android NDK
 * [**n**ative-**c**ode languages **K**it]
