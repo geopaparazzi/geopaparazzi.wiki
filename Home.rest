@@ -46,9 +46,21 @@ All the features that need to be quickly accessed, such as toggling gps on and o
 creating a note or taking a picture, as well as visualizing the current position 
 on a map, are accessible from the main view of geopaparazzi.
 
-.. tip:: do tips work?
+.. figure:: images/01_dashboard.png
+   :align: center
 
-.. note:: This is a admonition of type `note`.
+From the dashboard the main functions can be accessed:
+
+   * Take notes
+   * Remove last note
+   * Take Gps Track
+   * Map View
+   * Import Data
+   * Export Data
+
+.. figure:: images/02_dashboard_hor.png
+   :align: center
+
 
 `Text of the link <http://example.com>`_
 
