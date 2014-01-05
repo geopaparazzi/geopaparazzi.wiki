@@ -695,9 +695,9 @@ An example for a remote tiles source is::
 The necessary information is:
 
 * the url of the tile server, having:
-- *ZZZ* instead of the zoom level
-- *XXX* instead of the tile column number
-- *YYY* instead of the tile row number
+  - *ZZZ* instead of the zoom level
+  - *XXX* instead of the tile column number
+  - *YYY* instead of the tile row number
   One good example to understand what that means it once again Openstreetmap, where 
   http://a.tile.openstreetmap.org/9/271/182.png has ZZZ=9, XXX=271 and YYY=182.
 * the minimum zoom level that is supported
