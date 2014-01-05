@@ -383,3 +383,102 @@ From here it is possible to:
 * zoom to the first point of the log in the map view
 * remove the track
 
+Go to
+~~~~~~~
+
+The go to function has two possibilities:
+
+ * go to coordinate
+ * use geocoding and/or routing
+
+.. figure:: wiki/images/29_goto.png
+   :align: center
+
+
+In the **go to coordinate** panel it is possible to insert lat/long 
+coordinates and navigate to the inserted point on the map view:
+
+.. figure:: wiki/images/29_goto_coordinate.png
+   :align: center
+
+Through geocoding it is possible to insert some address and find 
+its location (uses google maps geocoding).
+
+.. figure:: wiki/images/29_goto_geocache.png
+   :align: center
+
+From the same panel it is possible to create a route from the 
+current position to the inserted location. This uses the 
+amazing http://openrouteservice.org 
+
+The user can choose the type of route. After that a route 
+is created and placed in the gps logs tracks.
+
+.. figure:: wiki/images/29_goto_routing.png
+   :align: center
+
+
+Import Data
+--------------
+
+.. figure:: wiki/images/33_import_data.png
+   :align: center
+
+
+Geopaparazzi supports the import of:
+
+* gpx datasets
+* geopaparazzi cloud projects
+* bookmarks
+
+GPX
++++++
+
+By tabbing on the *import gpx* icon, you are taken to a simple file browser. 
+
+.. figure:: wiki/images/15_import_gpx_browse.png
+   :align: center
+
+The browser only shows folders and files with gpx extensions. Find the 
+gpx you want to import and select it. 
+
+The file will then be imported. This might take a while for large files, 
+so wait patiently until the process monitor stops.
+
+.. figure:: wiki/images/import_gpx_progress.png
+   :align: center
+
+
+When I have to travel and obviously use geopaparazzi as limited navigation 
+tool, I love to find my track on the `Open Route Service <http://openrouteservice.org/>`_,
+which then has an option to download the track as gpx file.
+
+Geopaparazzi cloud projects
+++++++++++++++++++++++++++++++
+
+Find more about geopaparazzi web project protocol in the GeopapBrowser page.
+
+Bookmarks
+++++++++++++
+
+Bookmarks can be imported from csv files that *must be placed in the root of the sdcard*
+and the name of which has to start with the part **bookmarks** and to end with the 
+extension **.csv**.
+
+Geopaparazzi will let the user select the files to import if more than one are available
+and load the bookmarks from there and import only those that do not exist already.
+
+The format of the csv is: **NAME, LATITUDE, LONGITUDE**
+as for example::
+
+    Uscita Vicenza Est, 45.514237, 11.593432
+    Le Bistrot, 46.070037, 11.220296
+    Ciolda, 46.024756, 11.230184
+    Hotel Trieste, 45.642043,13.780791
+    Grassday Trieste,45.65844,13.79320
+
+
+
+Export Data
+--------------
+
