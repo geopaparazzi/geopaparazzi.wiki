@@ -51,15 +51,69 @@ on a map, are accessible from the main view of geopaparazzi.
 
 From the dashboard the main functions can be accessed:
 
-   * Take notes
-   * Remove last note
-   * Take Gps Track
-   * Map View
-   * Import Data
-   * Export Data
+* Take notes
+* Remove last note
+* Take Gps Track
+* Map View
+* Import Data
+* Export Data
 
-.. figure:: images/02_dashboard_hor.png
+.. figure:: wiki/images/02_dashboard_hor.png
    :align: center
+
+
+Take Notes
+----------------
+
+Geopaparazzi supports 3 different types of notes:
+
+ * text notes
+ * picture notes
+ * sketch notes
+
+To access them you can tap on the first icon of the dashboard,
+the *take notes* icon. Once you tap on it, the *take notes* dialog 
+appears:
+
+.. figure:: wiki/images/03_notes.png
+   :align: center
+
+The uppermost button gives the possibility to choose if the note
+will be inserted in the **current gps position** (in case gps is on)
+or in the the **center of the map** (aka, the crossfade).
+
+Below the button, three quick note buttons are presented:
+
+* The Quick text note button, which opens a simple dialog, 
+  inside which the text note can be written. Want to save the note? 
+  Tap on the *ok* button. Want to trash it? Tap on the *cancel* button.
+
+  Remember that the position of the note is taken when the note view is 
+  opened, not closed, so you have all the time you need to insert the text. 
+
+.. figure:: wiki/images/04_textnotes.png
+   :align: center
+
+* The Quick picture note button, which will launch the camera application 
+  that comes with your android system. We decided to switch from our custom 
+  camera application to the default one, because it gives many more 
+  possibilities of customization of the images size, focus and so on. 
+  This has one drawback, which is the fact that we are not able to pick 
+  the azimuth of the camera shot at the exact moment it is taken. 
+  The azimuth is therefore recorded at the moment the camera application is closed.
+  That meansd that to have a realistic azimuth, you need to take the picture 
+  and stay with the device in the same position of the snapshot until 
+  you have closed the camera app.
+
+* The Quick sketch note button, which allows you to draw on a small panel and 
+  save your sketch. One can change stroke style, color, and width. 
+  Other buttons such as undo, clear, save, and share are also available.
+  
+  Once the note has been saved, it can't be changed.
+
+.. figure:: wiki/images/06a_sketchnotes.png
+   :align: center
+
 
 
 `Text of the link <http://example.com>`_
