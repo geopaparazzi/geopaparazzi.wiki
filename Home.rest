@@ -482,3 +482,79 @@ as for example::
 Export Data
 --------------
 
+Geopaparazzi supports the export to the following formats:
+
+ * gpx
+ * kmz
+ * geopaparazzi cloud projects
+ * bookmarks
+
+GPX
++++++
+
+The lines and notes data are exported to gpx, creating tracks and waypoints.
+
+KMZ
++++++
+
+It is possible to export all collected data to kmz format.
+KMZ is well known as it can be visualized in the 3D viewer `Google Earth <http://earth.google.com/>`_.
+
+In the export:
+
+* the notes are placed as red pins having the first letters of the text content as label
+* the images are placed as yellow pins
+* the gps logs are visualized as tracks
+
+Geopaparazzi cloud projects
+++++++++++++++++++++++++++++++++
+
+Find more about geopaparazzi web project protocol in the dedicated page. 
+
+Bookmarks
++++++++++++++++
+
+Bookmarks can be exported to a csv file that has to be called *bookmarks.csv* and 
+must be placed in the root of the sdcard.
+
+Geopaparazzi will write to the file only those bookmarks that do not exist already in the csv. 
+
+The Action Bar
+-----------------
+
+The action bar allows to access quickly some infromation:
+
+* the gps state
+* the compass application
+* general project and gps information
+* the context menu
+
+Starting from right to left, the first icon opens up the main geopaparazzi menu.
+
+.. figure:: wiki/images/07_gpsinfo.png
+   :align: center
+
+the second icon pops up a dialog containing information about the gps status.
+It also reports whether the gps is logging or not and if it is switched on or off.
+
+The third icon takes the user to the compass view, which since version 2.1.0 is 
+no longer maintained in Geopaparazzi. The compass view is borrowed from the 
+very nice `Gps Status <http://eclipsim.com/gpsstatus/>`_ project.
+
+Obviously you need to have that application installed, so if it is not already 
+installed in your system, Geopaparazzi will ask you if you want to do so and 
+if you accept, it will take you to the market page of the Gps Status application. 
+
+The last icon is the GPS status icon.
+
+It is:
+
+* *RED*: if the gps is not switched on
+* *ORANGE*: if the gps is on but no fix was acquired
+* *GREEN*: if the gps is on, has fix, but is not logging
+* *BLUE*: if the gps is logging
+
+.. figure:: wiki/images/38_gpsstates.png
+   :align: center
+
+
