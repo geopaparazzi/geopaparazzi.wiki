@@ -754,6 +754,99 @@ Nothing changes against the description for the remote source apart of
 the url. The url in this case represents the relative path of the tiles 
 folder starting from the *"maps"* folder.
 
+Preferences
+----------------
+
+The preferences page supplies some main categories: 
+
+
+.. figure:: wiki/images/18_preferences.png
+   :align: center
+
+
+Gps Preferences
++++++++++++++++++++
+
+In the gps preferences it is possible to 
+
+ * define the time interval for taking a point when in logging mode
+ * define the minimum distance in meters, within the taken gps point 
+   is not added to the gps log. This is useful for example in the 
+   case in which the user stops during logging and the gps continues to 
+   supply points (due to the inaccuracy), while instead the user 
+   stands still in a point.
+ * have the mapview recentered on the gps position when the position 
+   reaces the screen border (usefull while driving)
+ * use network based position instead of GPS position. This can be useful 
+  for testing purposes. The network based position is by no means precise!
+
+.. figure:: wiki/images/19_preferences_gps.png
+   :align: center
+
+
+Sms Preferences
+++++++++++++++++++
+
+.. figure:: wiki/images/20_preferences_sms.png
+   :align: center
+
+It is possible to activate an SMS catcher. If that is activated, the phone listens
+to incoming short messages containing the word::
+
+    GEOPAP
+
+If such a message comes in, the phone answers with an SMS to the incoming
+number by sending the last known position.
+
+From here it is also possible to insert the panic numbers(s), i.e. the
+numbers to which a status update is sent when the panic button is tabbed.
+
+.. figure:: wiki/images/21_preferences_panicnum.png
+   :align: center
+
+Screen Preferences
++++++++++++++++++++
+
+In the screen preferences it is possible to 
+
+ * change the map center cross properties (size, color, stroke width)
+ * change the OSM map text size factor (normal is 1. To make text bigger, increase the value)
+ * enable the always screen on mode
+
+.. figure:: wiki/images/22_preferences_screen.png
+   :align: center
+
+Custom sdcard path
+++++++++++++++++++++++
+
+This can be used for those devices that have more than one external storage recognized by the device.
+Use it at your own risk. We use it regularly, but it needs to be done properly.
+
+OSM Preferences
++++++++++++++++++++++++
+
+To be able to use the OpenStreetMap tools you need to enable them in this settings page.
+
+To upload collected data, a server and OSM account has to be specified. A default server
+to process the collected data to OSM has been kindly made available by
+`Luca Delucchi <http://gis.cri.fmach.it/delucchi/>`_ and will be precompiled. If you do 
+not know what to insert, leave the existing one.
+
+.. figure:: wiki/images/22_preferences_osm.png
+   :align: center
+
+Geopap-cloud Preferences
+++++++++++++++++++++++++++
+
+To use the cloud service, a server and account need to be specified. 
+
+A tutorial on how to connect and interact with the geopap-cloud service can be found in the advanced section.
+
+.. figure:: wiki/images/22_preferences_cloud.png
+   :align: center
+
+
+
 
 Advanced Section
 =====================
@@ -856,6 +949,163 @@ Historical maps:
 
 .. figure:: wiki/images/52_historic.png
    :align: center
+
+Cloud shared projects
+--------------------------
+
+This part will be better filled as soon as we will find a server that 
+will host the web project browsing application.
+
+Until that point this will stay a *work in progress*.
+
+`A description of how that looks like can be found here <http://jgrasstechtips.blogspot.it/2012/03/geopap-browser-si-on-its-way.html>`_
+
+POST and GET specs
+++++++++++++++++++
+
+The geopapcloud idea is to make it very simple to upload and download 
+projects from the web. So the specs are really thin.
+
+Upload
+~~~~~~~~~~
+
+One can set in *Geopap-Cloud Preferences* a server to which to connect to.
+
+To this server url the relative path *upload* is attached and the 
+compressed (zipped) project is sent to that url via a http POST.
+
+So if your server url is http://mydomain.com, the url for the POST 
+of the zipped project file is: http://mydomain.com/upload
+
+Download the list of projects
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+To get the list of projects from a server, Geopaparazzi makes a GET request to http://mydomain.com/download.
+
+The server should return a json of the type::
+
+
+    [
+        {
+            "status": "1",
+            "error": {
+                "errcode": "0",
+                "errortype": "http... sys...",
+                "errmsg": "",
+                "errdata": []
+            }
+        },
+        {
+            "projects": [
+                {
+                    "id": "1",
+                    "title": "progetto 1",
+                    "date": "2012-02-12 00:00",
+                    "author": "Andrea",
+                    "name": "geopaparazzi_2011_01",
+                    "size": "12384"
+                },
+                {
+                    "id": "2",
+                    "title": "progetto val di qua",
+                    "date": "2012-01-12 00:00",
+                    "author": "Luca",
+                    "name": "geopaparazzi_test",
+                    "size": "3456"
+                },
+                {
+                    "id": "4",
+                    "title": "progetto val di la",
+                    "date": "2012-03-12 00:00",
+                    "author": "Silvia",
+                    "name": "geopaparazzi",
+                    "size": "8764"
+                }
+            ]
+        }
+    ]
+
+
+Geopaparazzi will then present the content as a list of available projects to download.
+
+Download a project
+~~~~~~~~~~~~~~~~~~~~~~~
+
+To download a project from the ones picked from the list, a GET request for
+a zipped files it made to the url: http://mydomain.com/download/id
+where *id* is the id of the project contained in the json of the list of projects.
+
+The file is then unzipped and loaded into Geopaparazzi as project.
+
+Spatialite Support
+----------------------
+
+As the `homepage states <https://www.gaia-gis.it/fossil/libspatialite/index>`_: 
+*SpatiaLite is an open source library intended to extend the SQLite core to support 
+fully fledged Spatial SQL capabilities.*
+
+Geopaparazzi supports the visualization of geometries and attributes from vector 
+data layers of Spatialite databases. 
+
+This is achieved through the `spatialite-android <https://www.gaia-gis.it/fossil/libspatialite/wiki?name=splite-android>`_
+project.
+
+Prepare your data
+++++++++++++++++++++
+
+Most users usually hold vector data in `shapefile format <http://en.wikipedia.org/wiki/Shapefile>`_. 
+
+The best way to prepare a spatialite database from shapefiles is without any doubt the 
+`spatialite gui <https://www.gaia-gis.it/fossil/spatialite_gui/index>`_. A very simple guide 
+about how to create spatialite databases from shapefiles 
+`can be found here <http://www.gaia-gis.it/spatialite-3.0.0-BETA/spatialite-cookbook/html/impexp.html>`_.
+
+Important:
+
+  * *Please remember to create spatial indexes when importing the shapfiles.*
+  * The latest version of spatialite-gui that is reported to work properly, is the *1.7*.
+
+
+Use your databases
++++++++++++++++++++++++
+
+Once the database is ready to be used, simply upload it into the */sdcard/maps* folder
+on your device. That is the same folder in which the openstreetmap vector maps reside.
+
+*Make sure that your database files have the .sqlite extention. It is the marker used by 
+Geopaparazzi to identify spatialite databases.*
+
+Once the database is in place, open Geopaparazzi and enter the map view. A new *data* 
+menu will be available:
+
+.. figure:: wiki/images/spatialite_01_datamenu.png
+   :align: center
+
+
+From there you enter the spatialite layer panel:
+
+.. figure:: wiki/images/spatialite_02_layerview.png
+   :align: center
+
+All the spatial tables contained in all the spatialite databases found in the
+maps folder are listed here.
+
+From here you can 
+
+* change the style of the layer
+* change the layers order (the lowest in the panel is the last drawn on the map and therefore the one on the top)
+* zoom to a particular layer
+
+The style editor is very simple and permits for a bunch of colors and line widths:
+
+.. figure:: wiki/images/spatialite_03_styleproperties.png
+   :align: center
+
+Once the layers are enabled, they will be loaded in the map view:
+
+.. figure:: wiki/images/spatialite_04_mapview.png
+   :align: center
+
 
 
 
