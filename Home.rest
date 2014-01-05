@@ -851,6 +851,21 @@ A tutorial on how to connect and interact with the geopap-cloud service can be f
 Advanced Section
 =====================
 
+Import data into a GIS
+---------------------------
+
+uDig
++++++
+
+Since versione 1.3.2 the GIS `uDig <http://udig.refractions.net/>`_ imports 
+Geopaparazzi data directly as shapefiles and image references.
+
+A howto can be found `here <http://udig.refractions.net/confluence/display/EN/Geopaparazzi+Import+Wizard>`_.
+
+.. figure:: wiki/images/import_in_udig.png
+   :align: center
+
+
 Tiles preparation
 ---------------------
 
