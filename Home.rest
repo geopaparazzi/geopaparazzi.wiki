@@ -705,8 +705,8 @@ The necessary information is:
 * the center of the tile source
 * the type fo tile server. Currently both [http://en.wikipedia.org/wiki/Tile_Map_Service standard TMS] and google based numbering of the tiles is supported by the line:
 
- * type=tms
- * type=google
+  * type=tms
+  * type=google
 
 Also WMS works as remote source, as long as it can be accessed through an **EPSG:4326** projection. 
 
