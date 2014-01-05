@@ -19,9 +19,14 @@ The main aim of Geopaparazzi is to have a tool that:
 * fits in any pocket and can be always at hand, when needed
 * gives the possibility to take georeferenced and possibly orientated pictures 
   during the survey, with further possibility to import them into 
-  GIS applications like `uDig<http://udig.refractions.net>`_ or `QGis<http://qgis.org/>`_
+  GIS applications like `uDig <http://udig.refractions.net>`_ or `QGis <http://qgis.org/>`_
 * is able to exploit easily internet connection, if available
 * is extremely easy to use and intuitive, providing just few important functionalities
+
+.. figure:: images/ic_launcher.png
+   :align: center
+
+   **Geopaparazzi logo.**
 
 The main features available in Geopaparazzi are:
 
