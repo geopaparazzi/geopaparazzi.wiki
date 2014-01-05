@@ -149,7 +149,7 @@ The Map View
 The map view visualises:
 
 * `OpenStreetMap <http://www.openstreetmap.org/>`_ maps both when online (downloading new tiles) 
-   and offline (visualizing those that were cached during online mode)
+  and offline (visualizing those that were cached during online mode)
 * `mbtiles databases <http://www.mapbox.com/developers/mbtiles/>`_
 * local and remote `TMS <http://wiki.osgeo.org/wiki/Tile_Map_Service_Specification>`_ tiles
 * mapsforge vector files. Look at the vectormaps section to download maps.
