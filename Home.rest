@@ -846,7 +846,7 @@ A tutorial on how to connect and interact with the geopap-cloud service can be f
    :align: center
 
 
-.. import:: wiki/using_forms.rest
+.. include:: wiki/using_forms.rest
 
 Advanced Section
 =====================
