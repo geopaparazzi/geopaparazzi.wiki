@@ -67,9 +67,9 @@ Take Notes
 
 Geopaparazzi supports 3 different types of notes:
 
- * text notes
- * picture notes
- * sketch notes
+* text notes
+* picture notes
+* sketch notes
 
 To access them you can tap on the first icon of the dashboard,
 the *take notes* icon. Once you tap on it, the *take notes* dialog 
@@ -112,6 +112,137 @@ Below the button, three quick note buttons are presented:
   Once the note has been saved, it can't be changed.
 
 .. figure:: wiki/images/06a_sketchnotes.png
+   :align: center
+
+Remove last note
+--------------------
+
+The remove last note action removes the last inserted *TEXT* note.
+
+Before removing the note it will prompt the user once more.
+
+Take Gps Track
+----------------
+
+The logging functions are hidden behind the *logging* button. Once tapped, it pops up one of two options:
+
+The "Start GPS logging" icon shows when the gps is not logging a track:
+
+.. figure:: wiki/images/11_gps_start_logging.png
+   :align: center
+
+The "Stop GPS logging" icon shows when the gps is currently logging a track:
+ 
+.. figure:: wiki/images/13_gps_stop_logging.png
+   :align: center
+
+When starting to log, you are asked to name the new log. The default is
+based on the current time ("log_YYYYMMDD_HHMMSS") and can be edited or 
+used as-is by pressing OK.
+
+.. figure:: wiki/images/12_gps_name_logging.png
+   :align: center
+
+The Map View 
+---------------
+
+The map view visualises:
+
+* `OpenStreetMap <http://www.openstreetmap.org/>`_ maps both when online (downloading new tiles) 
+   and offline (visualizing those that were cached during online mode)
+* `mbtiles databases <http://www.mapbox.com/developers/mbtiles/>`_
+* local and remote `TMS <http://wiki.osgeo.org/wiki/Tile_Map_Service_Specification>`_ tiles
+* mapsforge vector files. Look at the vectormaps section to download maps.
+
+The map engine comes from the `mapsforge <http://code.google.com/p/mapsforge/>`_ project.
+
+.. figure:: wiki/images/14_map_view.png
+   :align: center
+
+Map view tools
+++++++++++++++++++++++
+
+The map view has a set of tools that can be exploited to interact with the map. 
+They can be accessed by pulling the handle in the lower part of the map.
+
+.. figure:: wiki/images/14_map_view_tools.png
+   :align: center
+
+Available tools are:
+
+* Left screen side
+
+ - add note (the same that is accessed from the dashboard)
+ - notes list
+ - add bookmark
+ - bookmarks list
+ - measure tool
+
+* Right screen side
+
+ - the context menu button
+ - the zoom in and out buttons
+
+* Lower center
+
+ - battery status
+ - center screen on gps position button
+ - vector layer query tool
+
+Notes list
+~~~~~~~~~~~~~
+
+The notes list shows all the available notes.
+
+Simple images notes are all marked as *image notes*.
+
+In the upper part there is a textbox that helps to filter out a particular note based on its name.
+
+You have 3 options:
+
+* go to the note location
+* open or edit the note. Image notes are opened and complex notes can be edited.
+* delete the note
+
+.. figure:: wiki/images/36_notes_list.png
+   :align: center
+
+
+Add bookmark
+~~~~~~~~~~~~~~
+
+The Bookmarks are a layer on its own, that contains saved settings of the viewport.
+
+When you add a bookmark, a small star is added on the map in the center of the screen.
+With the boomark, apart of the position and a title that one can give:
+
+.. figure:: wiki/images/34_add_bookmark.png
+   :align: center
+
+Also the map bounds and zoom are saved. That way one can return to the scenario 
+that the bookmark represents in any moment.
+
+.. figure:: wiki/images/35_added_bookmark.png
+   :align: center
+
+It is possible to tap on the bookmark to read its label.
+
+See the bookmarks list section to see how to retrieve an old bookmark.
+
+Bookmarks list
+~~~~~~~~~~~~~~~
+
+The bookmarks list shows all the saved bookmarks.
+
+In the upper part there is a textbox that helps to filter out a particular bookmark based on its name.
+
+You have 4 options:
+ * go to the bookmark location
+ * add a proximity alert. In that case a dialog opens and asks for a radius in meters to define the proximity area. Once the gps enters that area, the user will be notified
+ * rename the bookmark
+ * delete the bookmark
+
+.. figure:: wiki/images/36_bookmarks_list.png
    :align: center
 
 
