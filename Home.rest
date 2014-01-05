@@ -23,7 +23,7 @@ The main aim of Geopaparazzi is to have a tool that:
 * is able to exploit easily internet connection, if available
 * is extremely easy to use and intuitive, providing just few important functionalities
 
-.. figure:: images/ic_launcher.png
+.. figure:: wiki/images/ic_launcher.png
    :align: center
 
    **Geopaparazzi logo.**
@@ -46,7 +46,7 @@ All the features that need to be quickly accessed, such as toggling gps on and o
 creating a note or taking a picture, as well as visualizing the current position 
 on a map, are accessible from the main view of geopaparazzi.
 
-.. figure:: images/01_dashboard.png
+.. figure:: wiki/images/01_dashboard.png
    :align: center
 
 From the dashboard the main functions can be accessed:
