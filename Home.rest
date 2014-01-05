@@ -259,8 +259,127 @@ When active, the measure tool has a red colored icon, when inactive the icon is 
 .. figure:: wiki/images/27_measure_mode.png
    :align: center
 
+Openstreetmaps tools
+~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Geopaparazzi is able to create and upload to an OSM account collected points of interest. 
+
+The first step to follow is to activate the OSM support in the preferences.
+
+Once done, next time geopaparazzi is restarted, the user will be asked if he wants 
+to download the OSM tags definitions. These is actually the library of simbols and 
+tags descriptions for the different OSM point types.
+
+.. figure:: wiki/images/39_osm_tagsdownload.png
+   :align: center
+
+From that point on in the map view you will see a small OSM icon that can 
+be dragged to the left and shows all available OSM categories:
+
+.. figure:: wiki/images/40_osm_categories.png
+   :align: center
+
+Once a category is selected, the tags of the category are shown:
+
+.. figure:: wiki/images/41_osm_accomodation.png
+   :align: center
+
+The selection of a specific tag then finally opens the form with the properties
+to be defined by the user:
+
+.. figure:: wiki/images/42_osm_motel.png
+   :align: center
+
+Once populated the form, it is possible to syncronize the collected POIs with
+an online OSM account. The user will be prompted to insert a description
+for the changeset he is uploading:
+
+.. figure:: wiki/images/43_osm_sync.png
+   :align: center
+
+If user and password were properly supplied, geopaparazzi will connect to a
+WPS server that will take care of interacting with the OSM servers and do 
+everything necessary to upload the data. Kudos go to `Luca Delucchi <http://gis.cri.fmach.it/delucchi/>`_, 
+which has been of stretegic help in understanding what was necessary to make this 
+work. He also is the author and host of the WPS service and the iconset and tags definitions.
 
 
-`Text of the link <http://example.com>`_
+The Map View Menu
++++++++++++++++++++++
 
-Nothing here, go to: http://moovida.github.io/geopaparazzi/
+The map menu gives the possibility to access some additional map tools:
+
+* access the gps data list
+* access the spatialite data list. This is explained in the Spatialite section.
+* toggle the scalebar
+* open the compass
+* center the view on the current map
+* go to a location
+* send data: sends the *currently visible text notes and bookmarks* via sms. 
+  If there are too many data, they are split over multiple sms.
+* view the data visible in the viewport in `Mixare <http://www.mixare.org/>`_
+
+
+.. figure:: wiki/images/23_map_menu.png
+   :align: center
+
+Gps data list
+~~~~~~~~~~~~~~~~
+
+The gps data list shows the data surveyed, both points and tracks.
+
+The notes are all kept inside a single layer and therefore have an own
+panel in the upper part. From there you can change visibility, size and color.
+
+Below the notes panel, there is the list of recorded tracks. 
+
+.. figure:: wiki/images/24_gpsdata_list.png
+   :align: center
+
+Image notes can be toggled between visible and non visible.
+
+Notes can be visualized as icons or as shapes. The size, color and opacity can be customized by
+the user. This can be usefull in those cases in which many notes have to coexist in a small space
+for better readability.
+
+.. figure:: wiki/images/25a_notes_properties.png
+   :align: center
+
+It is also possible to show the label for the note and customize its size and halo.
+
+.. figure:: wiki/images/25b_notes_properties.png
+   :align: center
+
+
+In the case of complex notes notes the labelling is a bit tricky, because any of the 
+textfields inside the forms could be a label.
+
+For that reason it is necessary to add a particular tag to the field that is meant 
+to be the label: *islabel*.
+
+Once that tag is added, the marked textfield will be used as a label. Look at the
+form based notes section to understand complex forms.
+
+An here is how it all loks like with customized notes and labels:
+
+* simple notes show the complete text
+* complex form notes show the label of the marked textfield
+* the icons are now small blue circles
+
+.. figure:: wiki/images/25c_notes_properties.png
+   :align: center
+
+It is possible to change the visibility of the single track from here, but also enter (by tapping on it) a properties panel.
+
+.. figure:: wiki/images/25_gpsdata_properties.png
+   :align: center
+
+From here it is possible to:
+
+* change the name of the track
+* change track width
+* change track color
+* chart the track 
+* zoom to the first point of the log in the map view
+* remove the track
+
