@@ -1,3 +1,20 @@
+## version 3.9.0 (released 2014-01-05) 
+
+* user interface enhancements
+* option to insert note both in gps or mapcenter position
+* added min/max visualization zooms for spatialite
+* added dash pattern for vector styles
+* import of different bookmarks files
+* enhanced support for setting sdcard path
+* interactive comboboxes in forms
+* integer numbers in forms
+* context menu now on actionbar for compatibility
+* mapview slider remembers last status
+* gpx export fix for time
+* fixes in map centering and zooming
+* fix for spatialite data queries
+* moved build system to gradle
+
 ## version 3.8.0 (released 2013-11-16) 
 
 New languages:
