@@ -703,7 +703,8 @@ The necessary information is:
 * the minimum zoom level that is supported
 * the maximum zoom level that is supported
 * the center of the tile source
-* the type fo tile server. Currently both [http://en.wikipedia.org/wiki/Tile_Map_Service standard TMS] and google based numbering of the tiles is supported by the line:
+* the type fo tile server. Currently both `standard TMS <http://en.wikipedia.org/wiki/Tile_Map_Service>`_
+  and google based numbering of the tiles is supported by the line:
 
   * type=tms
   * type=google
