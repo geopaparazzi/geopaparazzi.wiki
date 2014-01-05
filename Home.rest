@@ -484,10 +484,10 @@ Export Data
 
 Geopaparazzi supports the export to the following formats:
 
- * gpx
- * kmz
- * geopaparazzi cloud projects
- * bookmarks
+* gpx
+* kmz
+* geopaparazzi cloud projects
+* bookmarks
 
 GPX
 +++++
@@ -695,22 +695,17 @@ An example for a remote tiles source is::
 The necessary information is:
 
 * the url of the tile server, having:
-
- * *ZZZ* instead of the zoom level
- * *XXX* instead of the tile column number
- * *YYY* instead of the tile row number
+ - *ZZZ* instead of the zoom level
+ - *XXX* instead of the tile column number
+ - *YYY* instead of the tile row number
  One good example to understand what that means it once again Openstreetmap, where 
- {{{
-   http://a.tile.openstreetmap.org/9/271/182.png
- }}} 
- has ZZZ=9, XXX=271 and YYY=182.
+ http://a.tile.openstreetmap.org/9/271/182.png has ZZZ=9, XXX=271 and YYY=182.
 * the minimum zoom level that is supported
 * the maximum zoom level that is supported
 * the center of the tile source
 * the type fo tile server. Currently both [http://en.wikipedia.org/wiki/Tile_Map_Service standard TMS] and google based numbering of the tiles is supported by the line:
-
- * type=tms
- * type=google
+ - type=tms
+ - type=google
 
 Also WMS works as remote source, as long as it can be accessed through an **EPSG:4326** projection. 
 
