@@ -10,17 +10,16 @@ Introduction
 Geopaparazzi is a tool developed to do very fast qualitative engineering/geologic surveys. 
 
 Even if the main aim is in the field of surveying, it contains tools that can be of 
-great use also to `OpenStreetMappers <http://www.openstreetmap.org/>`_ as well as tourists that want to keep a 
-geo-diary. Geopaparazzi is now available on the Android Market. Search for geopaparazzi 
+great use also to `OpenStreetMappers <http://www.openstreetmap.org/>`_ as well as tourists that want to keep a geo-diary. Geopaparazzi is now available on the Android Market. Search for geopaparazzi 
 on your phone or get it from the `online android market <http://market.android.com/details?id=eu.hydrologis.geopaparazzi>`_.
 
 The main aim of Geopaparazzi is to have a tool that:
 
 * fits in any pocket and can be always at hand, when needed
 * gives the possibility to take georeferenced and possibly orientated pictures 
-  during the survey, with further possibility to import them into 
+  during a survey, with further possibility to import them into 
   GIS applications like `uDig <http://udig.refractions.net>`_ or `QGis <http://qgis.org/>`_
-* is able to exploit easily internet connection, if available
+* is able to easily exploit an internet connection, if available
 * is extremely easy to use and intuitive, providing just few important functionalities
 
 .. figure:: wiki/images/ic_launcher.png
@@ -31,30 +30,30 @@ The main aim of Geopaparazzi is to have a tool that:
 The main features available in Geopaparazzi are:
 
 * georeferenced notes
-* georeferenced and orientated pictures
-* gps tracks logging
-* form based data surveys
+* georeferenced and oriented pictures
+* gps track logging
+* form-based data surveys
 * easy export of collected data
-* a map view for the navigation of the environment with support for raster tiles and spatialite vector data
+* a map view for navigation with support for raster tiles and spatialite vector data
 
 The Dashboard
 ===============
 
-Once you launch Geopaparazzi, the dashboard is visualized.
+Once you launch Geopaparazzi, the dashboard appears.
 
-All the features that need to be quickly accessed, such as toggling gps on and off, 
+All the features that need to be quickly accessed, such as toggling GPS on and off, 
 creating a note or taking a picture, as well as visualizing the current position 
-on a map, are accessible from the main view of geopaparazzi.
+on a map, are accessible from the dashboard.
 
 .. figure:: wiki/images/01_dashboard.png
    :align: center
 
-From the dashboard the main functions can be accessed:
+From the dashboard these primary functions can be accessed:
 
 * Take notes
-* Remove last note
-* Take Gps Track
-* Map View
+* Remove the last note
+* Take a GPS Track
+* Switch to Map View
 * Import Data
 * Export Data
 
@@ -70,7 +69,7 @@ Geopaparazzi supports 4 different types of notes:
 * text notes
 * picture notes
 * sketch notes
-* form based notes
+* form-based notes
 
 To access them you can tap on the first icon of the dashboard,
 the *take notes* icon. Once you tap on it, the *take notes* dialog 
@@ -102,7 +101,7 @@ Below the button, three quick note buttons are presented:
   This has one drawback, which is the fact that we are not able to pick 
   the azimuth of the camera shot at the exact moment it is taken. 
   The azimuth is therefore recorded at the moment the camera application is closed.
-  That meansd that to have a realistic azimuth, you need to take the picture 
+  That means that to have a realistic azimuth, you need to take the picture 
   and stay with the device in the same position of the snapshot until 
   you have closed the camera app.
 
@@ -163,7 +162,7 @@ used as-is by pressing OK.
 The Map View 
 ---------------
 
-The map view visualises:
+The map view can display, as base maps:
 
 * `OpenStreetMap <http://www.openstreetmap.org/>`_ maps both when online (downloading new tiles) 
   and offline (visualizing those that were cached during online mode)
@@ -190,10 +189,10 @@ Available tools are:
 * Left screen side
 
   - add note (the same that is accessed from the dashboard)
-  - notes list
+  - list all notes
   - add bookmark
-  - bookmarks list
-  - measure tool
+  - list all bookmarks
+  - activate the measure tool
 
 * Right screen side
 
@@ -203,10 +202,10 @@ Available tools are:
 * Lower center
 
   - battery status
-  - center screen on gps position button
+  - center screen on GPS position button
   - vector layer query tool
 
-Notes list
+The Notes List
 ~~~~~~~~~~~~~
 
 The notes list shows all the available notes.
@@ -225,13 +224,13 @@ You have 3 options:
    :align: center
 
 
-Add bookmark
+Add Bookmark
 ~~~~~~~~~~~~~~
 
-The Bookmarks are a layer on its own, that contains saved settings of the viewport.
+Bookmarks are in a layer on their own, that contains saved settings of the current map view.
 
 When you add a bookmark, a small star is added on the map in the center of the screen.
-With the boomark, apart of the position and a title that one can give:
+With the bookmark, apart of the position and a title that one can give:
 
 .. figure:: wiki/images/34_add_bookmark.png
    :align: center
@@ -246,7 +245,7 @@ It is possible to tap on the bookmark to read its label.
 
 See the bookmarks list section to see how to retrieve an old bookmark.
 
-Bookmarks list
+The Bookmarks List
 ~~~~~~~~~~~~~~~
 
 The bookmarks list shows all the saved bookmarks.
@@ -267,9 +266,10 @@ You have 4 options:
 Measure tool
 ~~~~~~~~~~~~~~
 
-The measure mode disables the ability to pan the map, while it enables
-the possibility to draw a line on the map and measure it while dragging
-to draw. The *approximate* (the distance is calculated without considering
+Activating the measure tool places you in measure mode. This mode disables 
+the ability to pan the map while enabling
+the possibility to draw a line on the map and measure the line drawn. 
+The *approximate* (the distance is calculated without considering
 elevation deltas and with the coordinate picking precision of a finger 
 on a screen) distance is shown in the upper part of the map view.
 
