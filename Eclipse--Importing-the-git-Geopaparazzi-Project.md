@@ -66,6 +66,8 @@ You can use the Import Wizard to import an existing project into workspace.
                     * `select all`
                     * ***do not*** select `Copy projects into workspace` [which is `off` by default]
                        * since any changes made must ***remain*** in the `git` repository area
+                          * it is not known if the `git` command will still work
+                          * in my case I desire that the only copy ***remain*** where I placed them
                     * Click Finish to start the import.
 </pre>
 
