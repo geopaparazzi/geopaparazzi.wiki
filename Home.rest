@@ -785,28 +785,35 @@ Special commands for mbtiles support:
 
     mbtiles=stadt-berlin.de/berlin_postleitzahlen.mbtiles
 
-      * optional parameter
-      * starting with version 3.7.0, a mbtiles file can be used to store the retrieved tiles
-      * the given directory must be inside the `/sdcard/maps/` directory
-         * if the directory does not exist, it will be created
-         * if the mbtiles file does not exist, it will be created
-           * all the needed tables and views (also for, the not-used, grid-tables) will be created
-           * the metadata-table default values will be set, many from those used in the .mapurl file
-      * Note: when images are being retrieved by the application, it will first look in the given mbtiles file
-         * if found: the image will be returned
-         * if not found: the normal request to the wms or tile-server will be done
-             * when the image has been retrieved, it will be stored into the mbtiles file
-    :: `name=Berliner Postleitzahlen ; 1:5000 ;1:10000`
+* optional parameter
+* starting with version 3.7.0, a mbtiles file can be used to store the retrieved tiles
+* the given directory must be inside the `/sdcard/maps/` directory
+* if the directory does not exist, it will be created
+* if the mbtiles file does not exist, it will be created
+* all the needed tables and views (also for, the not-used, grid-tables) will be created
+* the metadata-table default values will be set, many from those used in the .mapurl file
+* Note: when images are being retrieved by the application, it will first look in the given mbtiles file
+   * if found: the image will be returned
+   * if not found: the normal request to the wms or tile-server will be done
+      * when the image has been retrieved, it will be stored into the mbtiles file
+
+    :: name=Berliner Postleitzahlen ; 1:5000 ;1:10000
+
+* optional parameter, mandatory for mbtiles metadata
+
+    :: description=Darstellung der Postleitzahlengebiete und deren Postleitzahlen.
+
       * optional parameter, mandatory for mbtiles metadata
-    :: `description=Darstellung der Postleitzahlengebiete und deren Postleitzahlen.`
-      * optional parameter, mandatory for mbtiles metadata
-    :: `defaultzoom=17`
+
+    :: defaultzoom=17
       * optional parameter
       * Note: together with the `center=` parameter, the mbtiles.metadata field will be created
          * `center=13.37771496361961,52.51628011262304,17`
          * this is a 'tillmill' specific parameter and NOT part of the mbtiles specification
              * useful when you have many files of the same area and want to use a common starting point
-    :: `format=jpg`
+
+    :: format=jpg
+
       * optional parameter
       * which image format should the tiles be stored in [jpg,png]
       * Note: jpg is the default. 
