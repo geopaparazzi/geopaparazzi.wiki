@@ -59,7 +59,9 @@ You can use the Import Wizard to import an existing project into workspace.
                  * ![Eclipse_Import_Existing_Projects_02](images/eclipse/Eclipse_Import_Existing_Projects_02.png)
                  * Under Projects select the project or projects which you would like to import.
                     * `select all`
-                       * Click Finish to start the import.
+                    * ***do not*** select `Copy projects into workspace` [which is `off` by default]
+                       * since any changes made must ***remain*** in the `git` repository area
+                    * Click Finish to start the import.
 </pre>
 
 After-which you should see this:
