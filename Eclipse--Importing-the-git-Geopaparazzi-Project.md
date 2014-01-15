@@ -13,7 +13,8 @@ On a Ubuntu Gnome System it can also be found at : `Software Development/Eclipse
 
 ---
 ***Note:*** I have never used `Eclipse` before, so really have no idea what I am doing here
-* this may, however, be the best to document these steps assuming that others also have now idea where to start
+* this may, however, be the best way to document these steps
+   * assuming that others also have now idea where to start
 
 ---
 
