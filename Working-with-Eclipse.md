@@ -45,7 +45,8 @@ This links opens the same help file (again for `eagles eyes only`)
 You can use the Import Wizard to import an existing project into workspace.
 * From the main menu bar, select File > Import.... 
    * The Import wizard opens.
-      * Select General > Existing Project into Workspace and click Next.
+      * Select General > Existing Project into Workspace ***and click Next***.
+
         * Choose either Select root directory ***or*** Select archive file and 
            * click the associated Browse to locate the directory or file containing the projects.
            * Under Projects select the project or projects which you would like to import.
