@@ -697,6 +697,8 @@ source is found in the *maps* folder.
 Tile Sources definitions are simple text files that need to have the 
 extention *.mapurl* to be recognised by geopaparazzi.
 
+* View [[`A (hopefully complete) `|.mapurl-parameters]]  .mapurl parameter list
+
 Let's see two different tile source definitions, one bound to a remote service 
 and one bound to a local.
 
