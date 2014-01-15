@@ -29,7 +29,7 @@ When first starting, `Eclipse` asks for a `workspace`
 `Welcome to Eclipse` 
 * screen turns up
   * go to `Overview/Workbench basics`
-     * the window used ***VERY*** small icons
+     * the window uses ***VERY*** small icons
         * the text on the help pages ***ignores*** the Font/Size settings
            * in `Window/Preferences/General/Appearance/Colours and Fonts/`
               * all Fonts set to `Use System Font'
