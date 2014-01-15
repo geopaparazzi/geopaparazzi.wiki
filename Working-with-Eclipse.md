@@ -40,15 +40,16 @@ See: http://help.eclipse.org/helios/index.jsp?topic=%2Forg.eclipse.platform.doc.
 </pre>
 
 This links opens the same help file (again for `eagles eyes only`)
+* look for `Importing` at the end of the list
 <pre>Importing existing projects
 
 You can use the Import Wizard to import an existing project into workspace.
-
-    From the main menu bar, select File > Import.... The Import wizard opens.
-    Select General > Existing Project into Workspace and click Next.
-    Choose either Select root directory or Select archive file and click the associated Browse to locate the directory or file containing the projects.
-    Under Projects select the project or projects which you would like to import.
-    Click Finish to start the import.
-
+* From the main menu bar, select File > Import.... 
+   * The Import wizard opens.
+      * Select General > Existing Project into Workspace and click Next.
+        * Choose either Select root directory ***or*** Select archive file and 
+           * click the associated Browse to locate the directory or file containing the projects.
+           * Under Projects select the project or projects which you would like to import.
+              * Click Finish to start the import.
 </pre>
 ---
