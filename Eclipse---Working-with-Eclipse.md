@@ -1,57 +1,6 @@
-----
 
-At some point `Eclipse` was install on my machine, so how this was done cannot be described
-* `which eclipse` shows: `/usr/bin/eclipse`
+***
 
-On a Ubuntu Gnome System it can also be found at : `Software Development/Eclipse`
-* original `Software-Entwicklung`
+*View [[`.mapurl parameters`|.mapurl-parameters]] a list of .mapurl parameters * 
 
----
-
-When first starting, it ask for a `workspace`
-* as default it suggest my home directory with a directory called `workspace`
-   * this extremely non-descriptive name was changed to
-      * the directory where I store the geopaparazzi projects 
-         * `geopaparazzi.eu/eclipse`
-
----
-
-`Welcome to Eclipse` 
-* screen turns up
-  * go to `Overview/Workbench basics`
-     * the window used ***VERY*** small icons
-        * the text on the help pages ***ignores*** the Font/Size settings
-           * in `Window/Preferences/General/Appearance/Colours and Fonts/`
-              * all Fonts set to `Use System Font'
-                 * with `Edit` the size can be changed
-           * since the page design was designed for an eagle reading from a 1000 meters distance and
-              * ***CANNOT***  be changed
-                 * for me to big a strain on the eyes to be used often
-        * `Workbench`, `Perspectives`and `Views` seem to be important
-           * after coping the text to an editor, where I can read the text
-              * not much smarter as to how to open an Project 
-
----
-`Google is your friend:` search for: `android java Eclipse open a project`
-* `http://stackoverflow.com/questions/11619790/how-to-open-existing-project-in-eclipse`
-   * under the comment: `Unintuitive doesn't even begin to describe the Android/Eclipse SDK farce.` is:
-      * <pre> It's the "Import existing project into workspace" option under Import->General.
-See: http://help.eclipse.org/helios/index.jsp?topic=%2Forg.eclipse.platform.doc.user%2Ftasks%2Ftasks-importproject.htm
-</pre>
-
-This links opens the same help file (again for `eagles eyes only`)
-* look for `Importing` at the end of the list
-<pre> Importing existing projects
-You can use the Import Wizard to import an existing project into workspace.
-* From the main menu bar, select File > Import.... 
-   * The Import wizard opens.
-      * Select General > Existing Project into Workspace 
-        * Choose either ***Select root directory*** **or** Select archive file and 
-           * click the associated Browse to locate the directory or file containing the projects.
-              * `geopaparazzi.eu/geopaparazzi`
-                 * ***and click Next***.
-           * Under Projects select the project or projects which you would like to import.
-              * `select all`
-              * Click Finish to start the import.
-</pre>
----
+***
