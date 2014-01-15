@@ -3,6 +3,7 @@
 In javadoc the first line should be a short description of not more than one line (used in summarizing parts of the javadoc).
 * After that one empty line would be good.
 * And for the lists you would need something a bit more verbose, that comes from html:
+
 <pre>
     /**
       * Constructor MbtilesDatabaseHandler
