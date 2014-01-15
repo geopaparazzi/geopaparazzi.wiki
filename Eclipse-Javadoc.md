@@ -38,8 +38,10 @@ Menu: `project/Generate Javadoc`
          * `geopaparazzi.eu/javadoc`
    * ![Eclipse_Generate_Javadoc_01](images/eclipse/Eclipse_Generate_Javadoc_01.png)
    * Click Finish 
-      *  not sure what to do here, since this may effect the `git` settings
-         * pressed `Yes To All`
+      * the `Do you want to update the Javadoc location for 'GeoPaparazzi' .... popped up here
+         * `No idea whatsoever` is of course not an offered option ...
+         *  not sure what to do here, since this may effect the `git` settings
+            * pressed `Yes To All` after first try `Yes`, which then asked for the next project portion
    * after receiving `100 errors 6 warnings`
       * none of which make any sense to me, I am left on my own with no results in `geopaparazzi.eu/javadoc`
       * ![Eclipse_Generate_Javadoc_02](images/eclipse/Eclipse_Generate_Javadoc_02.png)
