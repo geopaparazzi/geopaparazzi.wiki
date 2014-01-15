@@ -27,6 +27,19 @@ When first starting, it ask for a `workspace`
            * since the page design was designed for an eagle reading from a 1000 meters distance and
               * ***CANNOT***  be changed
                  * for me to big a strain on the eyes to be used often
+        * `Workbench`, `Perspectives`and `Views` seem to be important
+           * after coping the text to an editor, where I can read the text
+              * not much smarter as to how to open an Project 
 
 ---
- 
+`Google is your friend:` search for: `android java Eclipse open a project`
+* `http://stackoverflow.com/questions/11619790/how-to-open-existing-project-in-eclipse`
+   * under the comment: `Unintuitive doesn't even begin to describe the Android/Eclipse SDK farce.` is:
+      * <pre>
+
+
+It's the "Import existing project into workspace" option under Import->General.
+
+See: http://help.eclipse.org/helios/index.jsp?topic=%2Forg.eclipse.platform.doc.user%2Ftasks%2Ftasks-importproject.htm
+</pre>
+---
