@@ -839,6 +839,7 @@ folder and it will then automatically appear in the available vector maps list.
    :align: center
 
 This is a collection of high scaled maps of the area of Berlin between 1870 and 1920
+
 * this mbtiles file is just under 2 gb - which is the maximum supported by most sdcard with android
    * http://www.mj10777.de/public/download/mbtiles/1870.Berlin_Umgebung.2_gb.mbtiles
    * dispute the size, it renders very quickly
