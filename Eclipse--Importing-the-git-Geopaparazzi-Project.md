@@ -76,7 +76,7 @@ After-which you should see this:
 * ![Eclipse_Import_Existing_Projects_03](images/eclipse/Eclipse_Import_Existing_Projects_03.png)
 
 ---
-*** Conclusions:***
+**Conclusions:**
 * `Eclipse` has not `Project Files` as such 
    * which many other systems mostly have and therefore expected by many
 * if the `Get ZIP` function of `git` is used:
