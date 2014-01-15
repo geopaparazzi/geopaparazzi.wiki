@@ -29,6 +29,7 @@ I always have the javadoc view open in eclipse, which then shows me:
       * From that moment on, you just place the cursor on a method and it will show the javadoc for it.
          * ![Eclipse_Generate_Javadoc_04](images/eclipse/Eclipse_Generate_Javadoc_04.png)
    * ***or*** do they have to be created, because the final version has not been added to the project yet
+         * it seems this is ***not*** the case
 
 ---
 
