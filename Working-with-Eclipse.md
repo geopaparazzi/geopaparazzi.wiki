@@ -1,5 +1,4 @@
 
-
 ----
 
 At some point `Eclipse` was install on my machine, so how this was done cannot be described
@@ -15,4 +14,19 @@ When first starting, it ask for a `workspace`
    * this extremely non-descriptive name was changed to
       * the directory where I store the geopaparazzi projects 
          * `geopaparazzi.eu/eclipse`
+
+---
+
+`Welcome to Eclipse` 
+* screen turns up
+  * go to `Overview/Workbench basics`
+     * the window used ***VERY*** small icons
+        * the text on the help pages ***ignores*** the Font/Size settings
+           * in `Window/Preferences/General/Appearance/Colours and Fonts/`
+              * all Fonts set to `Use System Font'
+                 * with `Edit` the size can be changed
+           * since the page design was designed for an eagle reading from a 1000 meters distance an ***CANNOT*** be change
+              * for to big a strain on the eyes to use often
+
+---
  
