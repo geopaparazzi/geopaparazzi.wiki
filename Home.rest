@@ -780,10 +780,10 @@ Adding `mbtiles` to Tile sources
 
 Special commands for mbtiles support:
 
-  it is possible, while the application is running, to store the requested tiles to a mbtiles-database
-    once stored, that tile will be read from the mbtiles database and no longer requested from the tile-server
+* it is possible, while the application is running, to store the requested tiles to a mbtiles-database
+* once stored, that tile will be read from the mbtiles database and no longer requested from the tile-server::
 
-    :: `mbtiles=stadt-berlin.de/berlin_postleitzahlen.mbtiles`
+    mbtiles=stadt-berlin.de/berlin_postleitzahlen.mbtiles
       * optional parameter
       * starting with version 3.7.0, a mbtiles file can be used to store the retrieved tiles
       * the given directory must be inside the `/sdcard/maps/` directory
