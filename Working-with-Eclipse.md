@@ -35,9 +35,7 @@ When first starting, it ask for a `workspace`
 `Google is your friend:` search for: `android java Eclipse open a project`
 * `http://stackoverflow.com/questions/11619790/how-to-open-existing-project-in-eclipse`
    * under the comment: `Unintuitive doesn't even begin to describe the Android/Eclipse SDK farce.` is:
-      * <pre>
-
-
+      * <pre> 
 It's the "Import existing project into workspace" option under Import->General.
 
 See: http://help.eclipse.org/helios/index.jsp?topic=%2Forg.eclipse.platform.doc.user%2Ftasks%2Ftasks-importproject.htm
