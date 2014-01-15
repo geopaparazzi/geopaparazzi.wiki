@@ -19,6 +19,8 @@ In javadoc the first line should be a short description of not more than one lin
 </pre>
 
 I always have the javadoc view open in eclipse, which then shows me:
+* Question: how to show the `javadoc` Tab under the source
+   * or `adding Tabs` in general 
 
 ---
 2014-01-15
