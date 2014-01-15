@@ -23,6 +23,19 @@ I always have the javadoc view open in eclipse, which then shows me:
    * or `adding Tabs` in general 
 
 ---
+
+Generate Javadoc
+
+Menu: `project/Generate Javadoc`
+* a Wizard opens up
+   * select all projects
+   * `Use standard doclet` - whatever a `doclet` may be
+      * since I have no idea of what this will do I have selected a new directory outside the `git` project
+         * `geopaparazzi.eu/javadoc`
+   * after receiving `100 errors 6 warnings`
+      * none of which make any since to me, I am left on my own with no results in `geopaparazzi.eu/javadoc`
+
+---
 2014-01-15
 
 ---
