@@ -22,4 +22,5 @@ I always have the javadoc view open in eclipse, which then shows me:
 
 ---
 2014-01-15
+
 ---
