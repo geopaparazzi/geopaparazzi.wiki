@@ -36,7 +36,7 @@ When first starting, `Eclipse` asks for a `workspace`
                  * with `Edit` the size can be changed
            * since the page design was designed for an eagle reading from a 1000 meters distance and
               * ***CANNOT***  be changed
-                 * for me to big a strain on the eyes to be used often
+                 * for me it is a to big of a strain on the eyes to be used often
         * `Workbench`, `Perspectives`and `Views` seem to be important
            * after coping the text to an editor, where I can read the text
               * not much smarter as to how to open an Project 
