@@ -37,6 +37,9 @@ Menu: `project/Generate Javadoc`
       * since I have no idea of what this will do I have selected a new directory outside the `git` project
          * `geopaparazzi.eu/javadoc`
    * ![Eclipse_Generate_Javadoc_01](images/eclipse/Eclipse_Generate_Javadoc_01.png)
+   * Click Finish 
+      *  not sure what to do here, since this may effect the `git` settings
+         * pressed `Yes To All`
    * after receiving `100 errors 6 warnings`
       * none of which make any sense to me, I am left on my own with no results in `geopaparazzi.eu/javadoc`
       * ![Eclipse_Generate_Javadoc_02](images/eclipse/Eclipse_Generate_Javadoc_02.png)
