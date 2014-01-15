@@ -833,14 +833,14 @@ mbtiles based maps
 
 * To have maps showing up in this submenu you will need to store these on the sdcard.
    * it will then automatically appear in the available maps list.
-   * avoid files greater than 2.147.483.648 bytes (2 Gb)
+   * avoid files greater than 2.147.483.648 bytes (2 Gigabyte)
 
 .. figure:: wiki/images/mbtiles/mbtiles.01.zoom_13.png
    :align: center
 
 This is a collection of high scaled maps of the area of Berlin between 1870 and 1920
 
-* this mbtiles file is just under 2 gb - which is the maximum supported by most sdcard with android
+* this mbtiles file is just under 2 Gb - which is the maximum supported by most sdcard with android
    * http://www.mj10777.de/public/download/mbtiles/1870.Berlin_Umgebung.2_gb.mbtiles
    * dispute the size, it renders very quickly
 
