@@ -59,5 +59,8 @@ You can use the Import Wizard to import an existing project into workspace.
               * `select all`
               * Click Finish to start the import.
 </pre>
+
 ---
+2014-01-15
+
 ---
