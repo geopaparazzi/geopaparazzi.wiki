@@ -4,7 +4,6 @@ This assumes that you have used `git`to download the geopaparazzi project
       * `git clone https://github.com/geopaparazzi/geopaparazzi.git geopaparazzi-git`
 
 ---
-----
 
 At some point `Eclipse` was install on my machine, so how this was done cannot be described
 * `which eclipse` shows: `/usr/bin/eclipse`
