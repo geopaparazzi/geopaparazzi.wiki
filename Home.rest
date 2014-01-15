@@ -1798,7 +1798,7 @@ Once the layers are enabled, they will be loaded in the map view:
    :align: center
 
 Min / Max Zoom levels for geometries
-+++++++++++++++++++++++
+~~~~~~~~~~~~~~~~~~~~~~~
 
 You can also restrict the zoom-levels where geometries should be shown:
 
