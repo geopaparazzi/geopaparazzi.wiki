@@ -835,7 +835,7 @@ To have maps showing up in this submenu you will need to download some vector ma
 Once the `*`.mbtiles file has been downloaded, it just needs to be placed in the *maps* 
 folder and it will then automatically appear in the available vector maps list.
 
-.. figure:: wiki/images/mbtiles.01.zoom_13
+.. figure:: wiki/images/mbtiles/mbtiles.01.zoom_13
    :align: center
 
 This is a collection of high scaled maps of the area of Berlin between 1870 and 1920
