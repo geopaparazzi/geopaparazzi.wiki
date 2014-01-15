@@ -77,8 +77,8 @@ After-which you should see this:
 
 ---
 **Conclusions:**
-* `Eclipse` has not `Project Files` as such 
-   * which many other systems mostly have and therefore expected by many
+* `Eclipse` has no `Project Files` as such 
+   * which many other systems mostly have and therefore is expected by many
 * if the `Get ZIP` function of `git` is used:
    * the `file containing the projects` portion of `Import existing Projects` may work with this file
       * if anybody tries this, we would be interested
