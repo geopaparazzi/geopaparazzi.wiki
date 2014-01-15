@@ -1,6 +1,5 @@
-
 ***
 
-*View [[`.mapurl parameters`|.mapurl-parameters]] a list of .mapurl parameters * 
+*View [[`Step 01 - Importing `|Eclipse--Importing-the-git-Geopaparazzi-Project]] the git Geopaparazzi Project * 
 
 ***
