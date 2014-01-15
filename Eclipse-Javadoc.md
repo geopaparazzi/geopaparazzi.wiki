@@ -47,6 +47,6 @@ Menu: `project/Generate Javadoc`
       * ![Eclipse_Generate_Javadoc_02](images/eclipse/Eclipse_Generate_Javadoc_02.png)
 
 ---
-2014-01-15
+2014-01-15: Mark Johnson, Berlin Germany
 
 ---
