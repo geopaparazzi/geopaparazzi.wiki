@@ -1815,8 +1815,13 @@ This is a collection of high scaled maps of the area of Berlin between 1870 and 
 .. figure:: wiki/images/mbtiles/mbtiles.03.zoom_17.png
    :align: center
 
+
 Sample Cluttered Min / Max Zoom level
-~~~~~~~~~~~~~~~~~~~~~~~
+#######################
+
+If the Streets and Houses where shown at a lower level
+* there would not be much to see
+* and the application would crawl
 
 .. figure:: wiki/images/mbtiles/mbtiles.02.zoom_14.png
    :align: center
