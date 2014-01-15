@@ -1,4 +1,3 @@
-
 ----
 
 At some point `Eclipse` was install on my machine, so how this was done cannot be described
@@ -25,7 +24,7 @@ When first starting, it ask for a `workspace`
            * in `Window/Preferences/General/Appearance/Colours and Fonts/`
               * all Fonts set to `Use System Font'
                  * with `Edit` the size can be changed
-           * since the page design was designed for an eagle reading from a 1000 meters distance an ***CANNOT*** be change
+           * since the page design was designed for an eagle reading from a 1000 meters distance an ***CANNOT***  be change
               * for to big a strain on the eyes to use often
 
 ---
