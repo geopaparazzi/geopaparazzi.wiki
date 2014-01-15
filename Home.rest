@@ -828,6 +828,23 @@ Special commands for mbtiles support:
    * Note: `jpg` is the default. 
      * in my experience mbtiles files with jpg are about 70% smaller that those with png.
 
+mbtiles based maps 
++++++++++++++++++++++++++++++++++++++++++++++++++
+
+To have maps showing up in this submenu you will need to download some vector maps.
+Once the `*`.mbtiles file has been downloaded, it just needs to be placed in the *maps* 
+folder and it will then automatically appear in the available vector maps list.
+
+.. figure:: wiki/images/mbtiles.01.zoom_13
+   :align: center
+
+This is a collection of high scaled maps of the area of Berlin between 1870 and 1920
+* shown at Zoom 13
+* with today’s political district borders as a spatialite geometry
+   * there are other geometries active, but cannot be seen due to the minimal zoom-level (to avoid cluttering)
+      * Postal Borders (shown after zoom-level 14
+      * Streets (shown after zoom-level 16)
+      * Houses (shown after zoom-level 17)
 
 Preferences
 ----------------
