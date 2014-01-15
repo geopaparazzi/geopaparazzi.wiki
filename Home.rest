@@ -1797,6 +1797,14 @@ Once the layers are enabled, they will be loaded in the map view:
 .. figure:: wiki/images/spatialite_04_mapview.png
    :align: center
 
+Min / Max Zoom levels for geometries
++++++++++++++++++++++++
+
+You can also restrict the zoom-levels where geometries should be shown:
+
+.. figure:: wiki/images/spatialite_03b_styleproperties.png
+   :align: center
+
 
 Database tables described
 ----------------------------
