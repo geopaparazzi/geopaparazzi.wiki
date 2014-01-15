@@ -24,8 +24,9 @@ When first starting, it ask for a `workspace`
            * in `Window/Preferences/General/Appearance/Colours and Fonts/`
               * all Fonts set to `Use System Font'
                  * with `Edit` the size can be changed
-           * since the page design was designed for an eagle reading from a 1000 meters distance an ***CANNOT***  be change
-              * for to big a strain on the eyes to use often
+           * since the page design was designed for an eagle reading from a 1000 meters distance and
+              * ***CANNOT***   be change
+                 * for me to big a strain on the eyes to be used often
 
 ---
  
