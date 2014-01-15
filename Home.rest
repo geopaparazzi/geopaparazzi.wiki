@@ -1819,8 +1819,8 @@ This is a collection of high scaled maps of the area of Berlin between 1870 and 
 Sample Cluttered Min / Max Zoom level
 #######################
 
-If the Streets and Houses where shown at a lower level
-* there would not be much to see
+If the Streets and Houses above were shown at a lower level (15-17)
+* there would not be much to see (11.471 Streets and  579.909.000 Houses)
 * and the application would crawl
 
 .. figure:: wiki/images/mbtiles/mbtiles.02.zoom_14.png
