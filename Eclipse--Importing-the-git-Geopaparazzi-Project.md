@@ -54,11 +54,17 @@ You can use the Import Wizard to import an existing project into workspace.
         * Choose either ***Select root directory*** **or** Select archive file and 
            * click the associated Browse to locate the directory or file containing the projects.
               * `geopaparazzi.eu/geopaparazzi`
+                 * ![Eclipse_Import_Existing_Projects_01](images/eclipse/Eclipse_Import_Existing_Projects_01.png)
                  * ***and click Next***.
            * Under Projects select the project or projects which you would like to import.
               * `select all`
+                 * ![Eclipse_Import_Existing_Projects_02](images/eclipse/Eclipse_Import_Existing_Projects_02.png)
               * Click Finish to start the import.
 </pre>
+
+Afterwhich you should see this:
+
+* ![Eclipse_Import_Existing_Projects_03](images/eclipse/Eclipse_Import_Existing_Projects_03.png)
 
 ---
 2014-01-15
