@@ -24,6 +24,10 @@ I always have the javadoc view open in eclipse, which then shows me:
 * ![20140114.Andrea_Javadoc](images/eclipse/20140114.Andrea_Javadoc.png)
 * Question: how to show the `javadoc` Tab under the source
    * ***or*** `adding Tabs` in general 
+      *  to see the javadoc view, you just need to go in window->show view->Javadoc, it will open the javadoc view. 
+         * ![Eclipse_Generate_Javadoc_03](images/eclipse/Eclipse_Generate_Javadoc_03.png)
+      * From that moment on, you just place the cursor on a method and it will show the javadoc for it.
+         * ![Eclipse_Generate_Javadoc_04](images/eclipse/Eclipse_Generate_Javadoc_04.png)
    * ***or*** do they have to be created, because the final version has not been added to the project yet
 
 ---
@@ -45,6 +49,7 @@ Menu: `project/Generate Javadoc`
    * after receiving `100 errors 6 warnings`
       * none of which make any sense to me, I am left on my own with no results in `geopaparazzi.eu/javadoc`
       * ![Eclipse_Generate_Javadoc_02](images/eclipse/Eclipse_Generate_Javadoc_02.png)
+      * the `fix_sqlite_ids branch` should have syntax errors in eclipse due to the rules I am applying. I will definitely make them more relaxed to make life easier, but for now I am using them to cleanup everything.
 
 ---
 2014-01-15: Mark Johnson, Berlin Germany
