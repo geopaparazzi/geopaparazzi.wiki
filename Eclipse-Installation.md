@@ -4,7 +4,7 @@
          * `eclipse-standard-kepler-SR1-linux-gtk-x86_64.tar.gz`
             * unpack archive and rename `eclipse` to `eclipse.4.3.1`
             * create an `eclipse.desktop` file
-               * <pre> [Desktop Entry]
+               * <pre>[Desktop Entry]
 Name=Eclipse 
 Type=Application
 Exec=eclipse
