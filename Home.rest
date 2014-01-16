@@ -831,22 +831,26 @@ Special commands for mbtiles support:
 mbtiles based maps 
 +++++++++++++++++++++++++++++++++++++++++++++++++
 
-To have maps showing up in this submenu you will need to download some vector maps.
-Once the `*`.mbtiles file has been downloaded, it just needs to be placed in the *maps* 
-folder and it will then automatically appear in the available vector maps list.
+* To have maps showing up in this submenu you will need to store these on the sdcard.
+   * it will then automatically appear in the available maps list.
+   * avoid files greater than 2.147.483.648 bytes (2 Gigabyte)
 
 .. figure:: wiki/images/mbtiles/mbtiles.01.zoom_13.png
    :align: center
 
 This is a collection of high scaled maps of the area of Berlin between 1870 and 1920
 
+* this mbtiles file is just under 2 Gb - which is the maximum supported by most sdcard with android
+   * http://www.mj10777.de/public/download/mbtiles/1870.Berlin_Umgebung.2_gb.mbtiles
+   * dispute the size, it renders very quickly
+
 * shown at Zoom 13
 * with today’s political district borders as a spatialite geometry
 
    * there are other geometries active, but cannot be seen due to the minimal zoom-level (to avoid cluttering)
-      * Postal Borders (shown after zoom-level 14
-      * Streets (shown after zoom-level 16)
-      * Houses (shown after zoom-level 17)
+      * Postal Borders (starting at zoom-level 15)
+      * Streets (starting at zoom-level 16)
+      * Houses (starting at zoom-level 17)
 
 Preferences
 ----------------
@@ -1805,6 +1809,30 @@ You can also restrict the zoom-levels where geometries should be shown:
 .. figure:: wiki/images/spatialite_03b_styleproperties.png
    :align: center
 
+This is a collection of high scaled maps of the area of Berlin between 1870 and 1920
+
+* shown at Zoom 17
+   * District Borders (starting at zoom-level 13)
+   * Postal Borders (starting at zoom-level 15)
+   * Streets (starting at zoom-level 16)
+   * Houses (starting at zoom-level 17)
+
+.. figure:: wiki/images/mbtiles/mbtiles.03.zoom_17.png
+   :align: center
+
+
+Sample Cluttered Min / Max Zoom level
+#######################
+
+* If the Streets and Houses above were shown at a lower level (15-17)
+   * there would not be much to see (11.471 Streets and  579.909.000 Houses)
+   * and the application would crawl
+
+.. figure:: wiki/images/mbtiles/mbtiles.02.zoom_14.png
+   :align: center
+
+* shown at Zoom 14 - Conflicts at this level, since the polygons are rather small
+   * Postal Borders (shown normaly at zoom-level 15)
 
 Database tables described
 ----------------------------
