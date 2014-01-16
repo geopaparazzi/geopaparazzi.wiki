@@ -9,18 +9,18 @@
       * `Eclipse Standard 4.3.1, 197 MB`
          * `eclipse-standard-kepler-SR1-linux-gtk-x86_64.tar.gz`
             * unpack archive and rename `eclipse` to `eclipse.4.3.1`
-              * I am doing this in my `adt-bundle-linux` directory
+              * I am doing this in the `/opt/eclipse.4.3.1` directory
             * create an `eclipse.desktop` file
                * <pre>[Desktop Entry]
-Name=Eclipse 
-Type=Application
+Encoding=UTF-8
+Name=Eclipse
+Comment=Eclipse IDE
 Exec=eclipse
+Icon=/opt/eclipse/icon.xpm
 Terminal=false
-Icon=eclipse
-Comment=Integrated Development Environment
-NoDisplay=false
-Categories=Development;IDE;
-Name[en]=Eclipse
+Type=Application
+Categories=GNOME;Application;Development;
+StartupNotify=true
 </pre>
             * install the `eclipse.desktop` file
                * `sudo desktop-file-install eclipse.desktop`
