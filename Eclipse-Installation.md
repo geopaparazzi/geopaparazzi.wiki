@@ -1,5 +1,5 @@
 * remove possible older versions:
-   * Ubuntu 3.7.2-1
+   * Ubuntu Eclipce Version 3.7.2-1
       * `apt-get autoremove eclipse`
 
 --- 
