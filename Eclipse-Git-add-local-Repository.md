@@ -1,5 +1,4 @@
 
-
 * `Window/Open Perspective/Other/Git Repository Exploring`
    * select `Add an Existing local Git Repository`
       * `search critia` ***Directory***
@@ -14,3 +13,8 @@
 * Tab with `Git Repositories`
    * show all 4 main Repositories of `geopaparazzi.eu` ***plus***
       * `geopaparazzi.wiki`
+
+---
+2014-01-16: Mark Johnson, Berlin Germany
+
+---
