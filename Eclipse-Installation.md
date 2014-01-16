@@ -19,9 +19,11 @@ Exec=eclipse
 Icon=/opt/eclipse/icon.xpm
 Terminal=false
 Type=Application
-Categories=GNOME;Application;Development;
+Categories=Application;Development;
 StartupNotify=true
 </pre>
             * install the `eclipse.desktop` file
                * `sudo desktop-file-install eclipse.desktop`
 
+            * move the director to its final directory:
+               * `sudo mv eclipse.4.3.1 /opt/`
