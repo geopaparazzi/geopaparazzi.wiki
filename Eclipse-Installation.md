@@ -27,3 +27,9 @@ StartupNotify=true
 
             * move the director to its final directory:
                * `sudo mv eclipse.4.3.1 /opt/`
+            * create a e
+               * `sudo gedit /usr/bin/eclipse`
+                  * <pre>#!/bin/sh    
+export ECLIPSE_HOME="/opt/eclipse.4.3.1"
+$ECLIPSE_HOME/eclipse $*
+</pre>
