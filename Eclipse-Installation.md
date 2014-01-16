@@ -24,12 +24,12 @@ StartupNotify=true
 </pre>
             * install the `eclipse.desktop` file
                * `sudo desktop-file-install eclipse.desktop`
-
             * move the director to its final directory:
                * `sudo mv eclipse.4.3.1 /opt/`
             * create a calling script [there may be an old one from the previous installation]
                * `sudo gedit /usr/bin/eclipse`
-                  * <pre>#!/bin/sh   
+                  * <pre>
+#!/bin/sh   
 export ECLIPSE_HOME="/opt/eclipse.4.3.1"
 $ECLIPSE_HOME/eclipse $*
 </pre>
