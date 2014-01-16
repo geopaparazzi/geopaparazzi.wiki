@@ -31,5 +31,5 @@ StartupNotify=true
                   * <pre>
 #!/bin/sh 
 export ECLIPSE_HOME="/opt/eclipse.4.3.1"
-$ECLIPSE_HOME/eclipse $*
+$ECLIPSE_HOME/eclipse $@
 </pre>
