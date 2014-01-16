@@ -1,5 +1,6 @@
 This is for a manually instalment of `Eclipse`
 * which may ***not*** advisable for everyone
+   * an automatic instalment of the newest version was not possible on my machine
 
 --- 
 
@@ -41,6 +42,12 @@ $ECLIPSE_HOME/eclipse $@
 </pre>
 
 ---
+* call Eclipse using the menu: `Development/Eclipse`
+   * you will again be asked about a `workspace`
+      * I supplied mine from yesterday
+         * everything was taken over
 
 ---
+2014-01-16: Mark Johnson, Berlin Germany
 
+---
