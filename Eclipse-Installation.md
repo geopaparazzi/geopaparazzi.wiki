@@ -1,3 +1,8 @@
+This is for a manually instalment of `Eclipse`
+* which may ***not*** advisable for everyone
+
+--- 
+
 * remove possible older versions:
    * Ubuntu Eclipse Version 3.7.2-1
       * `apt-get autoremove eclipse`
@@ -24,7 +29,8 @@ StartupNotify=true
 </pre>
             * install the `eclipse.desktop` file
                * `sudo desktop-file-install eclipse.desktop`
-            * move the director to its final directory:
+                  * you should now have an icon in the menu: `Development/`
+            * move the directory to its final directory:
                * `sudo mv eclipse.4.3.1 /opt/`
             * create a calling script [there may be an old one from the previous installation]
                * `sudo gedit /usr/bin/eclipse`
@@ -33,3 +39,8 @@ StartupNotify=true
 export ECLIPSE_HOME="/opt/eclipse.4.3.1"
 $ECLIPSE_HOME/eclipse $@
 </pre>
+
+---
+
+---
+
