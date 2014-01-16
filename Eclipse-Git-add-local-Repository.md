@@ -21,6 +21,21 @@
          * ???
 
 ---
+* `Import/Git/Projects from Git`
+   * ![Eclipse_Import_Existing_Projects_04](images/eclipse/Eclipse_Import_Existing_Projects_04.png)
+   * `Next`
+      * `Existing local repository`  
+         * `Next`
+            * `geopaparazzi' 
+               * `Next`
+               * ![Eclipse_Import_Existing_Projects_05](images/eclipse/Eclipse_Import_Existing_Projects_05.png)
+                  * `Import existing projects`
+                  * select offered `Working Directory`
+                     * `Next`
+                        * ![Eclipse_Import_Existing_Projects_06](images/eclipse/Eclipse_Import_Existing_Projects_06.png)
+                        * this brings an error because the project are allready in the workspace
+
+---
 2014-01-16: Mark Johnson, Berlin Germany
 
 ---
