@@ -1599,9 +1599,11 @@ using as input your Google Web Mercator projected raster file::
 
 It generates directory with TMS tiles, that you can use in Geopaparazzi. In the 
 root of the this directory you will find "tilemapresource.xml" file; 
-* please note: the `BoundingBox` and `Origin` values created by `gdal2tiles` is incorrect:
+
+* please note: the `BoundingBox` and `Origin` values created by `gdal2tiles` are incorrect:
    * you must switch the `x` and `y` values
      * x="11.28858223249814" y="46.39742402665929"
+
 it contains all the informations (see below) to build the .mapurl file requested from Geopaparazzi::
 
     <?xml version="1.0" encoding="utf-8"?>
