@@ -1602,6 +1602,9 @@ root of the this directory you will find "tilemapresource.xml" file;
 
 * please note: the `BoundingBox` and `Origin` values created by `gdal2tiles` are incorrect:
    * you must switch the `x` and `y` values
+
+     * minx="11.28858223249814" miny="46.39742402665929" maxx="11.37616698902041" maxy="46.45081836101696"
+
      * x="11.28858223249814" y="46.39742402665929"
 
 it contains all the informations (see below) to build the .mapurl file requested from Geopaparazzi::
