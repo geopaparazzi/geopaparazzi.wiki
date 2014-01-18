@@ -1,5 +1,4 @@
-#summary List of devices on which geopaparazzi has been tested and used
-
+### summary List of devices on which geopaparazzi has been tested and used
 
 The following is a list of devices we (or other users) have used Geopaparazzi on.
 
