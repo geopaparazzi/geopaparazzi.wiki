@@ -48,7 +48,9 @@ In general you should follow the Sun conventions for writing documentation comme
 In code comments
 +++++++++++++++++++++
 
-Use ```// single line``` for single line comments, but use 
+Use 
+```// single line``` 
+for single line comments, but use 
 ```
 /*
  * multi
