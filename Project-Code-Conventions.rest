@@ -49,8 +49,13 @@ In code comments
 +++++++++++++++++++++
 
 Use 
-```// single line``` 
+
+```
+// single line
+``` 
+
 for single line comments, but use 
+
 ```
 /*
  * multi
