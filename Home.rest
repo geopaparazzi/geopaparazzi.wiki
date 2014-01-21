@@ -1775,7 +1775,7 @@ Use your databases
 Once the database is ready to be used, simply upload it into the */sdcard/maps* folder
 on your device. That is the same folder in which the openstreetmap vector maps reside.
 
-*Make sure that your database files have the .sqlite *or* .db extention. It is the marker used by 
+*Make sure that your database files have the .sqlite or .db extention. It is the marker used by 
 Geopaparazzi to identify spatialite databases.*
 
 Once the database is in place, open Geopaparazzi and enter the map view. A new *data* 
