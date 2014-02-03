@@ -1,3 +1,12 @@
+## version 3.9.1 (released 2014-02-03) 
+
+* language updates
+* fix for gpx export time bug
+* fix for image notes problem
+* fix zoom "jumping" 
+* fix for spatialite info tool
+* several enhancements
+
 ## version 3.9.0 (released 2014-01-05) 
 
 * user interface enhancements
