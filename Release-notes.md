@@ -1,3 +1,9 @@
+## version 3.9.2 (released 2014-02-06) 
+
+Fix for two nasty bugs:
+* TMS tile map source not working
+* form text resets on rotation 
+
 ## version 3.9.1 (released 2014-02-03) 
 
 * language updates
