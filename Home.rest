@@ -16,7 +16,7 @@ on your phone or get it from the `online android market <http://market.android.c
 The main aim of Geopaparazzi is to have a tool that:
 
 * fits in any pocket and can be always at hand, when needed
-* gives the possibility to take georeferenced and possibly oriented pictures 
+* gives the possibility to take georeferenced and possibly orientated pictures 
   during a survey, with further possibility to import them into 
   GIS applications like `uDig <http://udig.refractions.net>`_ or `QGis <http://qgis.org/>`_
 * is able to easily exploit an internet connection, if available
@@ -39,7 +39,7 @@ The main features available in Geopaparazzi are:
 The Dashboard
 ===============
 
-When you launch Geopaparazzi, the dashboard appears.
+Once you launch Geopaparazzi, the dashboard appears.
 
 All the features that need to be quickly accessed, such as toggling GPS on and off, 
 creating a note or taking a picture, as well as visualizing the current position 
@@ -64,7 +64,7 @@ From the dashboard these primary functions can be accessed:
 Take Notes
 ----------------
 
-Geopaparazzi supports four different types of notes:
+Geopaparazzi supports 4 different types of notes:
 
 * text notes
 * picture notes
@@ -114,10 +114,10 @@ Below the button, three quick note buttons are presented:
 .. figure:: wiki/images/06a_sketchnotes.png
    :align: center
 
-Form-based notes
+Form based notes
 +++++++++++++++++++++
 
-Form-based notes are complex notes that allow for better surveys.
+Form based notes are complex notes that allow for better surveys.
 Some examples are available in the base installation of geopaparazzi.
 
 The **example** button in particular shows all the possible form widgets available:
@@ -137,7 +137,7 @@ The remove last note action removes the last inserted *TEXT* note.
 
 Before removing the note it will prompt the user once more.
 
-Take GPS Track
+Take Gps Track
 ----------------
 
 The logging functions are hidden behind the *logging* button. Once tapped, it pops up one of two options:
