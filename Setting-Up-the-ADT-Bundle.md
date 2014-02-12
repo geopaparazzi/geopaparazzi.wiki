@@ -38,11 +38,11 @@
 `wget` command to directly download the ADT-Bundle package:
 
    * `wget http://dl.google.com/android/adt/adt-bundle-linux-x86_64-20131030.zip`
-   * for other versions, see [[Android download site | http://developer.android.com/sdk/index.html]]
+   * for other versions, see the [[ADT download site | http://developer.android.com/sdk/index.html]]
 
-* download this file and unpack in a directory of your choice:
+* download this file and unpack it in a directory of your choice, here I will use:
 * `gnu_source/adt-bundle-linux`
-   * whereby I renamed the original directory to `adt-bundle-linux` (was: `adt-bundle-linux-x86_64-20131030`)
+   * for simplicity renaming the original directory that was extracted to `adt-bundle-linux` (was: `adt-bundle-linux-x86_64-20131030`)
       * inside the `adt-bundle-linux` (or whatever you renamed it to) you should find the following.
          * `eclipse/`
          * `sdk/`
