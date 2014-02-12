@@ -61,6 +61,7 @@ To call SDK programs you must set the sdk-path to the environment variable: `AND
 * open a new Terminal:
   * and type in: `android sdk &`
      * `&` : will call the command without blocking the terminal [i.e. leaving the Terminal free for other commands]
+     * if this call fails, re-check the paths you set in .bashrc and make sure you have java runtime installed (see error help, below).
      * this will open the `Android SDK Manager`
         * with this program you can install all needed `Android NDK`, SDK-Tools and anything else that may be needed
 
