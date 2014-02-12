@@ -38,7 +38,7 @@
 `wget` command to directly download the ADT-Bundle package:
 
    * `wget http://dl.google.com/android/adt/adt-bundle-linux-x86_64-20131030.zip`
-   * for other versions, see download site: `http://developer.android.com/sdk/index.html`
+   * for other versions, see [[Android download site | http://developer.android.com/sdk/index.html]]
 
 * download this file and unpack in a directory of your choice:
 * `gnu_source/adt-bundle-linux`
