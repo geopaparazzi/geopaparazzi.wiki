@@ -72,7 +72,8 @@ The command to list the `Android targets` that have been installed on your machi
    * no `&` is needed
    * when newly install, you should have the latest android API version:
       * `id: 1 or "android-19"`
-   * if you need other API Versions, the can be installed the the `Android SDK Manager`
+   * if you need other API Versions, the can be installed with the `Android SDK Manager`
+      * (Geopaparazzi works more seamlessly with Eclipse when android-10 and android-16 are installed)
       * after they have been installed, they should then show up with the `android list` command
 
 ***
