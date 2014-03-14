@@ -13,6 +13,10 @@ The following Geometries are being used:
          * Min-Zoom 15 - Max-Zoom 22
       * Postal-Code: Blue Lines - 457 Polygons
          * Min-Zoom 16 - Max-Zoom 22
+         * this table will cause problems, since records have been provide for the historical geometries
+            * this when shown the labels will `overwrite` each other
+               * this would be a good sample to develop a logic that would avoid this
+               * it will also be a good sample for the use of spatial-views
 *  `Linestrings`
    * Street Intersections
       * Light-Green Lines - 40970 Linestrings
@@ -27,6 +31,9 @@ The following Geometries are being used:
 * Each table has a field-name called `name`
   * The font size used is 20
 
+* this database can be downloaded from here:
+   * [ berlin_geometries.db - 335 MB | http://www.mj10777.de/public/download/geodb_berlin/berlin_geometries.db  ]
+
 ---
 
 The following Maps are being used:
@@ -34,12 +41,15 @@ The following Maps are being used:
    * this is the first major detailed Map of Berlin and surrounding area
    * it was create 5 years after the `Hobrecht-Plan` was developed
       * which was the first major Street-Planing developed for the Berlin area
+   * [ 1867.Berlin_Liebenow.mbtiles - 385 MB | http://www.mj10777.de/public/download/mbtiles/1867.Berlin_Liebenow.mbtiles  ]
 * `1910 Straube` - 'Julius Straubes Übersichtsplan von Berlin (1910)'
    * this is the first high detailed (1:4000) Map of the, then city, of Berlin
       * this was the base of the 1:4000, later 1:5000 used today
+   * [ 1870.Berlin_Umgebung.2_gb.mbtiles - 2.1 GB | http://www.mj10777.de/public/download/mbtiles/1870.Berlin_Umgebung.2_gb.mbtiles  ]
 * `2011 Aerial Pictures of Berlin` - 'Digitale Orthophotos für das gesamte Berliner Stadtgebiet mit einer Bodenauflösung von 0,20 m im Blattschnitt 2 km x 2 km.'
    * 20 cm resolution
       * no street names
+   * [ berlin_luftbilder_2011.mbtiles - 981 MB | http://www.mj10777.de/public/download/mbtiles/berlin_luftbilder_2011.mbtiles  ]
 
 ---
 The intention is the following:
@@ -63,13 +73,28 @@ This is the 1910 Straube Plan
 
 This is the 1867 Liebenow Plan
 * `Tiergarten / Schöneberg (North)`
-   * Zoom 15 (Strees and Numbers are off)
+   * Zoom 15 (Streets and Numbers are off)
    * to the top/right is the Brandenburg Gate
       * there are Sub-District/Postal Code Boundaries
-      * ![1910 Straube Borders, Streets and Housenumbers](images/geometry_labels_version_01/20140314.1867.Streets.Borders.png)
+         * here the Postal-Codes Labels overwrite each other
+      * ![1867 Liebenow Borders only](images/geometry_labels_version_01/20140314.1867.Streets.Borders.png)
 
+---
 
+This is the 1867 Liebenow Plan
+* `Tiergarten / Schöneberg (North)`
+   * Zoom 17 (Streets and Numbers are on)
+   * to the top/right is the Brandenburg Gate
+      * there are Sub-District/Postal Code Boundaries
+      * ![1867 Liebenow Borders, Streets and Housenumbers](images/geometry_labels_version_01/20140314.1867.Borders.Streets.Housenumbers.png)
 
+---
+This is the 2011 Aerial Pictures of Berlin
+* `Motzstraße / Nollendorf Platz - Schöneberg`
+   * Zoom 17 (Streets and Numbers are on)
+   * to the top/right is the Brandenburg Gate
+      * there are Sub-District/Postal Code Boundaries
+      * ![2011 Aerial Pictures of Berlin Borders, Streets and Housenumbers](images/geometry_labels_version_01/20140314.2011.Borders.Streets.Housenumbers.png)
 ---
 2014-03-14 - mj10777
 ---
