@@ -64,7 +64,8 @@ The intention is the following:
 
 This is the 1910 Straube Plan
 * `Brandenburg Gate - Pariser Platz`
-   * the Street Numbering then is often different than now
+   * Zoom 18 (Streets and Numbers are on)
+      * the Street Numbering then is often different than now
    * west / left of the Brandenburg Gate
       * there are Sub-District/Postal Code Boundaries
       * ![1910 Straube Borders, Streets and Housenumbers](images/geometry_labels_version_01/20140314.1910.Borders.Streets.Housenumbers.png)
@@ -83,7 +84,7 @@ This is the 1867 Liebenow Plan
 
 This is the 1867 Liebenow Plan
 * `Tiergarten / Schöneberg (North)`
-   * Zoom 17 (Streets and Numbers are on)
+   * Zoom 18 (Streets and Numbers are on)
    * to the top/right is the Brandenburg Gate
       * there are Sub-District/Postal Code Boundaries
       * ![1867 Liebenow Borders, Streets and Housenumbers](images/geometry_labels_version_01/20140314.1867.Borders.Streets.Housenumbers.png)
@@ -91,7 +92,7 @@ This is the 1867 Liebenow Plan
 ---
 This is the 2011 Aerial Pictures of Berlin
 * `Motzstraße / Nollendorf Platz - Schöneberg`
-   * Zoom 17 (Streets and Numbers are on)
+   * Zoom 18 (Streets and Numbers are on)
    * to the top/right is the Brandenburg Gate
       * there are Sub-District/Postal Code Boundaries
       * ![2011 Aerial Pictures of Berlin Borders, Streets and Housenumbers](images/geometry_labels_version_01/20140314.2011.Borders.Streets.Housenumbers.png)
