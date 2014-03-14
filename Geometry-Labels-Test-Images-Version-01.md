@@ -32,7 +32,7 @@ The following Geometries are being used:
   * The font size used is 20
 
 * this database can be downloaded from here:
-   * [ berlin_geometries.db - 335 MB | http://www.mj10777.de/public/download/geodb_berlin/berlin_geometries.db  ]
+   * [ berlin_geometries.db - 335 MB || http://www.mj10777.de/public/download/geodb_berlin/berlin_geometries.db  ]
 
 ---
 
