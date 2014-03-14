@@ -28,7 +28,7 @@ The following Geometries are being used:
       * Red Stars - 579909 Points
       * Min-Zoom 18 - Max-Zoom 22
 
-* Each table has a field-name called `name`
+* Each table has a field-name called `name`, which are the firt `TEXT` field of the tables.
   * The font size used is 20
 
 * this database can be downloaded from here:
@@ -55,10 +55,10 @@ The following Maps are being used:
 The intention is the following:
    * assuming the User has knowledge about local Boundaries / Street names and numbers
       * to be able to orientate themselves using
-         * historical map where present day known object are missing
+         * historical maps where present day known objects are missing
          * where the map has no Street names etc. 
-   * the use of so may Geometries is intentional
-      * so that a `worst case scenario` can be used during further development and fine tuning
+   * the use of so many Geometries is intentional
+      * the idea being that a `worst case scenario` can be used during further development and fine tuning
 
 ---
 
@@ -112,6 +112,22 @@ This is the 2011 Aerial Pictures of Berlin
       * Labels do not show up
    * vertical/horizontal overwriting of Street-names and numbers (Left-side of Gps-Signal)
  ![2011 Aerial Pictures of Berlin Borders, Streets and Housenumbers](images/geometry_labels_version_01/20140314.2011.Borders.Streets.Housenumbers.png)
+
+
+---
+Label-Configuration:
+* Default Label-Field
+   * in `SpatialVectorTable`.`setFieldsList`
+      * the first `TEXT` field of the table is determine and saved in `labelField`
+         * in these sample `name`
+      * if no `TEXT` is present, the first field is set
+   * in `SpatialVectorTable`.`setStyle`
+      * the existing (when new default) is made known to the class
+         * this happens after `setFieldsList`
+            * here `getStyle().labelfield` should be set with the value of `labelField`
+               * if `getStyle().labelfield` is empty
+                  * in this way the first `TEXT` field will already be pre-selected 
+                     * which I believe is a realistic default value
 
 ---
 2014-03-14 - mj10777
