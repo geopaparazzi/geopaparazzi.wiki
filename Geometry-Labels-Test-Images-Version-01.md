@@ -98,6 +98,9 @@ This is the 1867 Liebenow Plan
    * to the top/right is the Brandenburg Gate
       * there are Sub-District/Postal-Code Boundaries
          * none of the Sub-District/Postal-Code labels are showing
+      * some of the Linestring Labels are cut off `ollendorf` would be `Nollendorfplatz`
+      * some of the Linestring Labels are upside down `Nollendorfplatz` and `Kleiststraße`
+         * both in the top/left of Gps-Signal area
       * ![1867 Liebenow Borders, Streets and Housenumbers](images/geometry_labels_version_01/20140314.1867.Borders.Streets.Housenumbers.png)
 
 ---
