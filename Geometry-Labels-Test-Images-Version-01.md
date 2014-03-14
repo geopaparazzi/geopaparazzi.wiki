@@ -68,7 +68,9 @@ This is the 1910 Straube Plan
       * the Street Numbering then is often different than now
    * west / left of the Brandenburg Gate
       * there are Sub-District/Postal Code Boundaries
-         * I do not see theme here
+         * I do not see them here
+            * Left: `Tiergarten` and `10557` (North of Blue Line) `10785` (South of Blue Line) should bee seen
+            * Right: `Mitte` and `10117`  should bee seen
       * ![1910 Straube Borders, Streets and Housenumbers](images/geometry_labels_version_01/20140314.1910.Borders.Streets.Housenumbers.png)
 
 ---
