@@ -82,6 +82,12 @@ This is the 1867 Liebenow Plan
    * to the top/right is the Brandenburg Gate
       * there are Sub-District/Postal Code Boundaries
          * here the Postal-Codes Labels overwrite each other
+         * of the 7 sub-district, only 3 show up
+            * to the right of the Brandenburg Gate should be `Mitte' 
+            * south of that is `Kreuzberg` (the red line is overwritten by the blue Postal code line)
+            * `Schöneberg is missing (Gps-Signal)
+            * Left of `Schöneberg` should be `Charlottenburg` (North) and `Wilmersdorf` (South) of red line
+            * Lower/Right should be `Tempelhof`
       * ![1867 Liebenow Borders only](images/geometry_labels_version_01/20140314.1867.Streets.Borders.png)
 
 ---
