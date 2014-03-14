@@ -10,9 +10,9 @@ The following Geometries are being used:
 * `Polygons`
    * Borders of Sub-Districts and Postal-Code Border in Berlin
       * Sub-Districts: Red Lines - 94 Polygons
-      * Min-Zoom 15 - Max-Zoom 22
-   * Postal-Code: Blue Lines - 457 Polygons
-      * Min-Zoom 16 - Max-Zoom 22
+         * Min-Zoom 15 - Max-Zoom 22
+      * Postal-Code: Blue Lines - 457 Polygons
+         * Min-Zoom 16 - Max-Zoom 22
 *  `Linestrings`
    * Street Intersections
       * Light-Green Lines - 40970 Linestrings
