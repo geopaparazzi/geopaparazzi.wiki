@@ -32,7 +32,7 @@ The following Geometries are being used:
   * The font size used is 20
 
 * this database can be downloaded from here:
-   * [ berlin_geometries.db - 335 MB || http://www.mj10777.de/public/download/geodb_berlin/berlin_geometries.db  ]
+   * [ berlin_geometries.db - 335 MB](http://www.mj10777.de/public/download/geodb_berlin/berlin_geometries.db "berlin_geometries.db - 335 MB")
 
 ---
 
@@ -41,15 +41,15 @@ The following Maps are being used:
    * this is the first major detailed Map of Berlin and surrounding area
    * it was create 5 years after the `Hobrecht-Plan` was developed
       * which was the first major Street-Planing developed for the Berlin area
-   * [ 1867.Berlin_Liebenow.mbtiles - 385 MB | http://www.mj10777.de/public/download/mbtiles/1867.Berlin_Liebenow.mbtiles  ]
+   * [ 1867.Berlin_Liebenow.mbtiles - 385 MB ] ( http://www.mj10777.de/public/download/mbtiles/1867.Berlin_Liebenow.mbtiles  "1867.Berlin_Liebenow.mbtiles - 385 MB")
 * `1910 Straube` - 'Julius Straubes Übersichtsplan von Berlin (1910)'
    * this is the first high detailed (1:4000) Map of the, then city, of Berlin
       * this was the base of the 1:4000, later 1:5000 used today
-   * [ 1870.Berlin_Umgebung.2_gb.mbtiles - 2.1 GB | http://www.mj10777.de/public/download/mbtiles/1870.Berlin_Umgebung.2_gb.mbtiles  ]
+   * [ 1870.Berlin_Umgebung.2_gb.mbtiles - 2.1 GB ] ( http://www.mj10777.de/public/download/mbtiles/1870.Berlin_Umgebung.2_gb.mbtiles  "1870.Berlin_Umgebung.2_gb.mbtiles - 2.1 GB")
 * `2011 Aerial Pictures of Berlin` - 'Digitale Orthophotos für das gesamte Berliner Stadtgebiet mit einer Bodenauflösung von 0,20 m im Blattschnitt 2 km x 2 km.'
    * 20 cm resolution
       * no street names
-   * [ berlin_luftbilder_2011.mbtiles - 981 MB | http://www.mj10777.de/public/download/mbtiles/berlin_luftbilder_2011.mbtiles  ]
+   * [ berlin_luftbilder_2011.mbtiles - 981 MB ] (http://www.mj10777.de/public/download/mbtiles/berlin_luftbilder_2011.mbtiles "berlin_luftbilder_2011.mbtiles - 981 MB")
 
 ---
 The intention is the following:
