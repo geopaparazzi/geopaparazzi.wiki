@@ -12,7 +12,7 @@ The following Geometries are being used:
       * Sub-Districts: Red Lines - 94 Polygons
          * Min-Zoom 15 - Max-Zoom 22
       * Postal-Code: Blue Lines - 457 Polygons
-         * Min-Zoom 16 - Max-Zoom 22
+         * Min-Zoom 16 - Max-Zoom 22 (Zoom 15 was turned on for this sample)
          * this table will cause problems, since records have been provide for the historical geometries
             * this when shown the labels will `overwrite` each other
                * this would be a good sample to develop a logic that would avoid this
