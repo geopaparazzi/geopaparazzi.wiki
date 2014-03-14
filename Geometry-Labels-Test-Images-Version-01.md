@@ -72,7 +72,7 @@ This is the 1910 Straube Plan
          * I do not see them here
             * Left: `Tiergarten` and `10557` (North of Blue Line) `10785` (South of Blue Line) should bee seen
             * Right: `Mitte` and `10117`  should bee seen
-      * ![1910 Straube Borders, Streets and Housenumbers](images/geometry_labels_version_01/20140314.1910.Borders.Streets.Housenumbers.png)
+  ![1910 Straube Borders, Streets and Housenumbers](images/geometry_labels_version_01/20140314.1910.Borders.Streets.Housenumbers.png)
 
 ---
 
@@ -101,7 +101,7 @@ This is the 1867 Liebenow Plan
       * some of the Linestring Labels are cut off `ollendorf` would be `Nollendorfplatz`
       * some of the Linestring Labels are upside down `Nollendorfplatz` and `Kleiststraße`
          * both in the top/left of Gps-Signal area
-      * ![1867 Liebenow Borders, Streets and Housenumbers](images/geometry_labels_version_01/20140314.1867.Borders.Streets.Housenumbers.png)
+ ![1867 Liebenow Borders, Streets and Housenumbers](images/geometry_labels_version_01/20140314.1867.Borders.Streets.Housenumbers.png)
 
 ---
 This is the 2011 Aerial Pictures of Berlin
@@ -111,7 +111,7 @@ This is the 2011 Aerial Pictures of Berlin
       * complicated borders areas (top/left)
       * Labels do not show up
    * vertical/horizontal overwriting of Street-names and numbers (Left-side of Gps-Signal)
-      * ![2011 Aerial Pictures of Berlin Borders, Streets and Housenumbers](images/geometry_labels_version_01/20140314.2011.Borders.Streets.Housenumbers.png)
+ ![2011 Aerial Pictures of Berlin Borders, Streets and Housenumbers](images/geometry_labels_version_01/20140314.2011.Borders.Streets.Housenumbers.png)
 ---
 2014-03-14 - mj10777
 ---
