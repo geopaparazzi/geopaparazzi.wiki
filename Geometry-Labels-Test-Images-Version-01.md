@@ -66,6 +66,7 @@ This is the 1910 Straube Plan
 * `Brandenburg Gate - Pariser Platz`
    * Zoom 18 (Streets and Numbers are on)
       * the Street Numbering then is often different than now
+      * multiple Street names are caused because they are Street-Segments and is correct
    * west / left of the Brandenburg Gate
       * there are Sub-District/Postal Code Boundaries
          * I do not see them here
