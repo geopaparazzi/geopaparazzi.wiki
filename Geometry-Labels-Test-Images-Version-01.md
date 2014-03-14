@@ -118,11 +118,11 @@ This is the 2011 Aerial Pictures of Berlin
 Label-Configuration:
 * Default Label-Field
    * in `SpatialVectorTable`.`setFieldsList`
-      * the first `TEXT` field of the table is determine and saved in `labelField`
-         * in these sample `name`
-      * if no `TEXT` is present, the first field is set
+      * the first `TEXT` field of the table is determined and saved in `labelField`
+         * in these samples `name`
+      * if no `TEXT` field is present, the first field is set
    * in `SpatialVectorTable`.`setStyle`
-      * the existing (when new default) is made known to the class
+      * the existing (when new: default values) is made known to the class
          * this happens after `setFieldsList`
             * here `getStyle().labelfield` should be set with the value of `labelField`
                * if `getStyle().labelfield` is empty
