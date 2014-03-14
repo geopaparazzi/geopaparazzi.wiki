@@ -68,7 +68,7 @@ This is the 1910 Straube Plan
       * the Street Numbering then is often different than now
       * multiple Street names are caused because they are Street-Segments and is correct
    * west / left of the Brandenburg Gate
-      * there are Sub-District/Postal Code Boundaries
+      * there are Sub-District/Postal-Code Boundaries
          * I do not see them here
             * Left: `Tiergarten` and `10557` (North of Blue Line) `10785` (South of Blue Line) should bee seen
             * Right: `Mitte` and `10117`  should bee seen
@@ -80,11 +80,11 @@ This is the 1867 Liebenow Plan
 * `Tiergarten / Schöneberg (North)`
    * Zoom 15 (Streets and Numbers are off)
    * to the top/right is the Brandenburg Gate
-      * there are Sub-District/Postal Code Boundaries
+      * there are Sub-District/Postal-Code Boundaries
          * here the Postal-Codes Labels overwrite each other
          * of the 7 sub-district, only 3 show up
             * to the right of the Brandenburg Gate should be `Mitte' 
-            * south of that is `Kreuzberg` (the red line is overwritten by the blue Postal code line)
+            * south of that is `Kreuzberg` (the red line is overwritten by the blue Postal-Code line)
             * `Schöneberg` is missing (Area of Gps-Signal)
             * Left of `Schöneberg` should be `Charlottenburg` (North) and `Wilmersdorf` (South) of red intersection
             * Lower/Right should be `Tempelhof`
@@ -96,7 +96,8 @@ This is the 1867 Liebenow Plan
 * `Tiergarten / Schöneberg (North)`
    * Zoom 18 (Streets and Numbers are on)
    * to the top/right is the Brandenburg Gate
-      * there are Sub-District/Postal Code Boundaries
+      * there are Sub-District/Postal-Code Boundaries
+         * none of the Sub-District/Postal-Code labels are showing
       * ![1867 Liebenow Borders, Streets and Housenumbers](images/geometry_labels_version_01/20140314.1867.Borders.Streets.Housenumbers.png)
 
 ---
@@ -104,7 +105,7 @@ This is the 2011 Aerial Pictures of Berlin
 * `Motzstraße / Nollendorf Platz - Schöneberg`
    * Zoom 18 (Streets and Numbers are on)
    * to the top/right is the Brandenburg Gate
-      * there are Sub-District/Postal Code Boundaries
+      * there are Sub-District/Postal-Code Boundaries
       * ![2011 Aerial Pictures of Berlin Borders, Streets and Housenumbers](images/geometry_labels_version_01/20140314.2011.Borders.Streets.Housenumbers.png)
 ---
 2014-03-14 - mj10777
