@@ -93,7 +93,7 @@ This is the 1867 Liebenow Plan
 ---
 
 This is the 1867 Liebenow Plan
-* `Tiergarten / Schöneberg (North)`
+* `Motzstraße / Nollendorfplatz - Schöneberg`
    * Zoom 18 (Streets and Numbers are on)
    * to the top/right is the Brandenburg Gate
       * there are Sub-District/Postal-Code Boundaries
@@ -105,13 +105,15 @@ This is the 1867 Liebenow Plan
 
 ---
 This is the 2011 Aerial Pictures of Berlin
-* `Motzstraße / Nollendorf Platz - Schöneberg` - a bit further south
+* `Motzstraße / Nollendorfplatz - Schöneberg` - a bit further south
    * Zoom 18 (Streets and Numbers are on)
    * there are Postal-Code Boundaries only
-      * complicated borders areas (top/left)
+      * complicated borders areas (top area)
       * Labels do not show up
    * vertical/horizontal overwriting of Street-names and numbers (Left-side of Gps-Signal)
  ![2011 Aerial Pictures of Berlin Borders, Streets and Housenumbers](images/geometry_labels_version_01/20140314.2011.Borders.Streets.Housenumbers.png)
+
 ---
 2014-03-14 - mj10777
+
 ---
