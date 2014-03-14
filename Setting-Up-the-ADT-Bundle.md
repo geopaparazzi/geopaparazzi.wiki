@@ -38,10 +38,11 @@
 `wget` command to directly download the ADT-Bundle package:
 
    * `wget http://dl.google.com/android/adt/adt-bundle-linux-x86_64-20131030.zip`
+   * for other versions, see the [[ADT download site | http://developer.android.com/sdk/index.html]]
 
-* download this file and unpack in a directory of your choice:
+* download this file and unpack it in a directory of your choice, here I will use:
 * `gnu_source/adt-bundle-linux`
-   * whereby I renamed the original directory to `adt-bundle-linux` (was: `adt-bundle-linux-x86_64-20131030`)
+   * for simplicity renaming the original directory that was extracted to `adt-bundle-linux` (was: `adt-bundle-linux-x86_64-20131030`)
       * inside the `adt-bundle-linux` (or whatever you renamed it to) you should find the following.
          * `eclipse/`
          * `sdk/`
@@ -60,6 +61,7 @@ To call SDK programs you must set the sdk-path to the environment variable: `AND
 * open a new Terminal:
   * and type in: `android sdk &`
      * `&` : will call the command without blocking the terminal [i.e. leaving the Terminal free for other commands]
+     * if this call fails, re-check the paths you set in .bashrc and make sure you have java runtime installed (see error help, below).
      * this will open the `Android SDK Manager`
         * with this program you can install all needed `Android NDK`, SDK-Tools and anything else that may be needed
 
@@ -70,7 +72,8 @@ The command to list the `Android targets` that have been installed on your machi
    * no `&` is needed
    * when newly install, you should have the latest android API version:
       * `id: 1 or "android-19"`
-   * if you need other API Versions, the can be installed the the `Android SDK Manager`
+   * if you need other API Versions, the can be installed with the `Android SDK Manager`
+      * (Geopaparazzi works more seamlessly with Eclipse when android-10 and android-16 are installed)
       * after they have been installed, they should then show up with the `android list` command
 
 ***
@@ -80,6 +83,7 @@ The command to list the `Android targets` that have been installed on your machi
 
 ***
 Assuming you have `git` installed, you can then download the `geopaparazzi` project:
+[install git with `sudo apt-get install git`]
 * open a Terminal in the directory where the code should be installed:
    * `git` will create a `geopaparazzi` directory inside that directory with the following command:
       * `git clone git@github.com:geopaparazzi/geopaparazzi.git`
@@ -319,5 +323,4 @@ That should then be everything in my `bag of tricks` on how these things are don
 * 2013-12-23: Mark Johnson, Berlin Germany
 
 ***
-
 
