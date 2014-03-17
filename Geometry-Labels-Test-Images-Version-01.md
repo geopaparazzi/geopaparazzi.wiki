@@ -21,14 +21,14 @@ The following Geometries are being used:
    * Street Intersections
       * Light-Green Lines - 40970 Linestrings
          * these are short Linestrings that start and end at each Street Intersection
-            * Samples are needed still for long Linestrings
+            * A Sample has been added for long Linestrings (Magenta Lines) 
       * Min-Zoom 17 - Max-Zoom 22
 *  `Points`
    * House-Numbers
       * Red Stars - 579909 Points
       * Min-Zoom 18 - Max-Zoom 22
 
-* Each table has a field-name called `name`, which are the firt `TEXT` field of the tables.
+* Each table has a field-name called `name`, which are the first `TEXT` field of the tables.
   * The font size used is 20
 
 * this database can be downloaded from here:
@@ -71,8 +71,26 @@ This is the 1910 Straube Plan
       * there are Sub-District/Postal-Code Boundaries
          * I do not see them here
             * Left: `Tiergarten` and `10557` (North of Blue Line) `10785` (South of Blue Line) should bee seen
-            * Right: `Mitte` and `10117`  should bee seen
+            * Right: `Mitte` and `10117`  should be seen
   ![1910 Straube Borders, Streets and Housenumbers](images/geometry_labels_version_01/20140314.1910.Borders.Streets.Housenumbers.png)
+
+---
+
+This is the 1910 Straube Plan
+* `Unter den Linden - Staatsbibliothek / Humboldt Universität / Neue Wache `
+   * Zoom 18 (Streets and Numbers are on)
+      * the Street Numbering then is often different than now
+      * multiple Street names are caused because they are Street-Segments and is correct
+   * east / right of Image
+      * there are District Boundaries (Magnette colour)
+         * that intersect south of Unter den Linden
+            * Top: `Friedrichswerder,Dorotheenstadt (Innen)` towards top is relatively short
+            * direction West / South: are long linestrings, where the lable does not show
+               * `Dorotheenstadt (Innen),,Friedrichstadt` and
+               * `Friedrichswerder,Friedrichstadt` should be seen
+   * as with the Polygons, the Lables of the Linestring seem to be set at the center of the Geometry
+      * it does not take into consideration whether that portion can be seen on the screen
+  ![1910 Straube Long Line Strings](images/geometry_labels_version_01/20140316.1910.long_linestrings.png)
 
 ---
 
