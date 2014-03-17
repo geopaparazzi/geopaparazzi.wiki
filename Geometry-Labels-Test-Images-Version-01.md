@@ -86,7 +86,7 @@ This is the 1910 Straube Plan
          * that intersect south of Unter den Linden
             * Top: `Friedrichswerder,Dorotheenstadt (Innen)` towards top is relatively short
             * direction West / South: are long linestrings, where the lable does not show
-               * `Dorotheenstadt (Innen),,Friedrichstadt` and
+               * `Dorotheenstadt (Innen),Friedrichstadt` and
                * `Friedrichswerder,Friedrichstadt` should be seen
    * as with the Polygons, the Lables of the Linestring seem to be set at the center of the Geometry
       * it does not take into consideration whether that portion can be seen on the screen
