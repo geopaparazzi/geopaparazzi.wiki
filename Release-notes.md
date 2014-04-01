@@ -1,3 +1,12 @@
+## version 3.9.3 (released 2014-04-01) 
+
+* simple labels for spatialite layers
+* wms tanto service
+* better support for osm and gmap urls
+* GPX now with name and description
+* new high resolution icons
+* quicker access to gps log
+
 ## version 3.9.2 (released 2014-02-06) 
 
 Fix for two nasty bugs:
