@@ -1,3 +1,11 @@
+## version 3.9.4 (released 2014-04-08) 
+
+* log analysis tool added
+* automatic center on gps is now also on map mennu
+* timestamp on log details in local time (was UTC)
+* fix for logging sometimes interrupting without apparent reason
+* fix for geopaparazzi not able to deliver SMS on android 4.4.2
+
 ## version 3.9.3 (released 2014-04-01) 
 
 * simple labels for spatialite layers
