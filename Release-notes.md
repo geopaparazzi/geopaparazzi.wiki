@@ -1,6 +1,7 @@
 ## version 3.9.5 (released 2014-05-09) 
 
 * handling of OSM tile resolution to be readable on high resolution devices
+* added Polish localization
 * gps is now used as a service
 * fixes in the rendering system to fix problems:
 ** position on map wrong due to map bounds
