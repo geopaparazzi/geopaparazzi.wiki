@@ -1,3 +1,13 @@
+## version 3.9.5 (released 2014-05-09) 
+
+* handling of OSM tile resolution to be readable on high resolution devices
+* gps is now used as a service
+* fixes in the rendering system to fix problems:
+** position on map wrong due to map bounds
+** move to bookmark not working
+** center on gps not working
+* fix for recently added *.map files not appearing
+
 ## version 3.9.4 (released 2014-04-08) 
 
 * log analysis tool added
