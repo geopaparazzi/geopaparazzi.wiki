@@ -4,9 +4,9 @@
 * added Polish localization
 * gps is now used as a service
 * fixes in the rendering system to fix problems:
-** position on map wrong due to map bounds
-** move to bookmark not working
-** center on gps not working
+ * position on map wrong due to map bounds
+ * move to bookmark not working
+ * center on gps not working
 * fix for recently added *.map files not appearing
 
 ## version 3.9.4 (released 2014-04-08) 
