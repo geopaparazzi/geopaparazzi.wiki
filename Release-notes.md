@@ -1,3 +1,8 @@
+## version 3.9.6 (released 2014-05-13) 
+
+* fix for database upgrade that caused crash
+* fix for mapurl imports failing on too large results
+
 ## version 3.9.5 (released 2014-05-09) 
 
 * handling of OSM tile resolution to be readable on high resolution devices
