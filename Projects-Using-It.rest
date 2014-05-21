@@ -30,7 +30,7 @@ The TrashMapper is a tool used to keep information about the waste management of
 Trackoid
 ----------------
 
-`Trackoid <http://www.trackoid.eu/>`_ is a mobile sistem for the geolocalization of small/medium fleets and teams of people (rescue). It is a realtime system with a mobile and server side.
+`Trackoid <http://www.trackoid.eu/>`_ is a mobile system for the geolocalization of small/medium fleets and teams of people (rescue). It is a realtime system with a mobile and server side.
 
 **trackoid mobile**
 
