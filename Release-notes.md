@@ -1,3 +1,9 @@
+## version 3.9.7 (released 2014-05-21) 
+
+* added localization for Greek
+* fix for zoom levels blocked at 14
+* fix for scrambled WMS tiles in high resolution mode
+
 ## version 3.9.6 (released 2014-05-13) 
 
 * fix for database upgrade that caused crash
