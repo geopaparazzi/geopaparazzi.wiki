@@ -917,6 +917,7 @@ Spatialite Preferences
 +++++++++++++++++++
 
 In the Spatialite preferences it is possible to 
+
 * set the **Spatialite Recovery Mode**            
 
 When should **Spatialite Recovery Mode** be used?
