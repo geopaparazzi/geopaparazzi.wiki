@@ -876,6 +876,7 @@ In the gps preferences it is possible to
 * have the mapview recentered on the gps position when the position 
   reaces the screen border (usefull while driving)
 * use network based position instead of GPS position. This can be useful 
+
  for testing purposes. The network based position is by no means precise!
 
 .. figure:: wiki/images/19_preferences_gps.png
