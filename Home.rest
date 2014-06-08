@@ -842,7 +842,7 @@ This is a collection of high scaled maps of the area of Berlin between 1870 and 
 
 * this mbtiles file is just under 2 Gb - which is the maximum supported by most sdcard with android
    * http://www.mj10777.de/public/download/mbtiles/1870.Berlin_Umgebung.2_gb.mbtiles
-   * dispute the size, it renders very quickly
+   * disppte the size, it renders very quickly
 
 * shown at Zoom 13
 * with today’s political district borders as a spatialite geometry
@@ -918,19 +918,14 @@ Spatialite Preferences
 +++++++++++++++++++
 
 In the Spatialite preferences it is possible to 
-    set the `Spatialite Recovery Mode`
+* set the `Spatialite Recovery Mode`            
 
 When should `Spatialite Recovery Mode` be used?
-
-    when a **new** Database has been added **and** the geometry does **not** show up
-
-    the Application must be restarted
-
-    faulty entries will be **PERMANENTLY** corrected, where possible
-
-        afterwhich `Spatialite Recovery Mode` **will** set to OFF
-
-            so do be worried, that after restarting, that is is again **OFF**
+* when a **new** Database has been added **and** the geometry does **not** show up
+   * the Application must be restarted
+   * faulty entries will be **PERMANENTLY** corrected, where possible
+      * afterwhich `Spatialite Recovery Mode` **will** set to OFF
+         * so do be worried, that after restarting, that is is again **OFF**
 
 .. figure:: wiki/images/spatialviews/20140608.Spatialite_Recovery_Mode.png
    :align: center
