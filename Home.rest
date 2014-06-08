@@ -842,16 +842,11 @@ This is a collection of high scaled maps of the area of Berlin between 1870 and 
 
 * this mbtiles file is just under 2 Gb - which is the maximum supported by most sdcard with android
    * http://www.mj10777.de/public/download/mbtiles/1870.Berlin_Umgebung.2_gb.mbtiles
-   * dispite the size, it renders very quickly
-
+   * despite the size, it renders very quickly
 * shown at Zoom 13
-
 * with today’s political district borders as a spatialite geometry
-
    * there are other geometries active, but cannot be seen due to the minimal zoom-level (to avoid cluttering)
-
       * Postal Borders (starting at zoom-level 15)
-
       * Streets (starting at zoom-level 16)
       * Houses (starting at zoom-level 17)
 
