@@ -845,9 +845,11 @@ This is a collection of high scaled maps of the area of Berlin between 1870 and 
    * dispite the size, it renders very quickly
 
 * shown at Zoom 13
+
 * with today’s political district borders as a spatialite geometry
 
    * there are other geometries active, but cannot be seen due to the minimal zoom-level (to avoid cluttering)
+
       * Postal Borders (starting at zoom-level 15)
       * Streets (starting at zoom-level 16)
       * Houses (starting at zoom-level 17)
