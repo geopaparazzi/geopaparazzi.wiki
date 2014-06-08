@@ -925,7 +925,7 @@ When should **Spatialite Recovery Mode** be used?
 * when a **new** Database has been added **and** the geometry does **not** show up
    * the Application must be restarted
    * faulty entries will be **PERMANENTLY** corrected, where possible
-      * afterwhich the Spatialite Recovery Mode **will** set to OFF
+      * afterwhich the Spatialite Recovery Mode will set to OFF
          * so do be worried, that after restarting, that is is again **OFF**
 
 
