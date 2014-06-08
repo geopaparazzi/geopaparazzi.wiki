@@ -919,7 +919,7 @@ Spatialite Preferences
 In the Spatialite preferences it is possible to 
 * set the `Spatialite Recovery Mode`            
 
-When should `Spatialite Recovery Mode` be used?
+When should **Spatialite Recovery Mode** be used?
 
 * when a **new** Database has been added **and** the geometry does **not** show up
    * the Application must be restarted
