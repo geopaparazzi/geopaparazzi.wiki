@@ -683,7 +683,7 @@ Ex, the above cycle map example has a::
 
 and a::
 
-    italy_cicle.xml
+    italy_cycle.xml
 
 render theme file in the *maps folder at the root of the sdcard*.
 
