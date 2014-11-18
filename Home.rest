@@ -1549,8 +1549,11 @@ which would check that the inserted number is between 0 (inclusive) and 10 (excl
 Advanced Section
 =====================
 
-Import data into a GIS
+Import data into a GIS (export as shapefiles)
 ---------------------------
+
+* uDig
+* STAGE
 
 uDig
 +++++
@@ -1562,6 +1565,23 @@ A howto can be found `here <http://udig.refractions.net/confluence/display/EN/Ge
 
 .. figure:: wiki/images/import_in_udig.png
    :align: center
+
+STAGE
+++++++
+
+STAGE (Spatial Toolbox And Geoscripting Environment) is sort of a standalone version of the uDig Spatial Toolbox.    
+
+Functionality
+~~~~~~~~~~~~~
+* Convert geopaparazzi projects from version 3 to version 4.
+* Export geopaparazzi projects (version 3 or 4) to shapefiles, notes, profiles, and other details. 
+* Create maps from raster and vector sources.  
+
+More information
+~~~~~~~~~~~~~~~~
+* Basic use: Download, unzip, double click "stage.exe", checkbox "Load Experimental", --> Mobile --> [tool and parameters] --> green triangle "play" button.
+* A blog post and video, `on JGrass Tech Tips <http://jgrasstechtips.blogspot.com/2014/08/stage-desktop-tools-also-for.html>`_.
+* Downloads from http://git.io/stage_releases
 
 
 Tiles preparation
