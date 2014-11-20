@@ -1,3 +1,21 @@
+**RELEASE NOTES AND DOWNLOADS ARE NOW HANDLED DIRECTLY FROM THE RELEASES AREA**
+
+[RELEASE AREA](https://github.com/geopaparazzi/geopaparazzi/releases)
+
+
+***
+
+***
+
+***
+
+***
+
+***
+
+***
+
+
 ## version 3.9.7 (released 2014-05-21) 
 
 * added localization for Greek
