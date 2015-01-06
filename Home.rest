@@ -1793,6 +1793,7 @@ project.
 
 Prepare your data
 ++++++++++++++++++++
+See also a `great blog post <http://jgrasstechtips.blogspot.com/2015/01/how-to-properly-create-spatialite-data.html>`_ on how to do this step by step.
 
 Most users usually hold vector data in `shapefile format <http://en.wikipedia.org/wiki/Shapefile>`_. 
 
