@@ -1804,7 +1804,8 @@ about how to create spatialite databases from shapefiles
 
 Important:
 
-* *Please remember to create spatial indexes when importing the shapfiles.*
+* *Please remember to create spatial indexes when importing the shapefiles.*
+* *Please remember to Update Layer Statistics after importing shapefiles.*
 * The latest version of spatialite-gui that is reported to work properly, is the *1.7*.
 
 
