@@ -625,17 +625,29 @@ The main menu has the following functions:
 Loading a tile source
 -----------------------
 
+Geopaparazzi's mapview supports several map-types: vector or raster, editable or static. Also,
+maps can be pulled live from an Internet server, or be generated locally from a map data file for while in offline operation. You can switch between these modes in here.
+
 From the main menu, when pushing the tile source button, the list of available tile sources are presented,
 properly divided by position inside the maps folder on the device:
 
 .. figure:: wiki/images/44_tiles_source_menu.png
    :align: center
 
-Two maps, **mapnik.mapurl** and **opencycle.mapurl**, are available by default.
+Two maps, **mapnik.mapurl** and **opencycle.mapurl**, are available by default. In general, Geopaparazzi uses two kinds of maps: 
+ 
+  * **Basemaps**: the background map in the map view
+  * **Overlay maps**: vector maps that can be shown on top of the basemaps
 
-Where are tile source definitions hold? All definitions, being it databases, TMS or any kind of urls, 
-they find their place in the *folder named "maps" in the root of the sdcard*. 
-We will refer to it on this page as *maps* folder.
+Basemaps can be of 4 different types:
+
+ * mapurls
+ * mbtiles
+ * mapsforge maps
+ * rasterlite2
+
+Regardless of what kind of map data file you select, the map data files need to be placed in the configured maps folder, which is a folder called *maps* in the **root of the sdcard** by default.
+You can change this path in :ref:`settings <custommapsfolder>`.
 
 Vector maps
 +++++++++++++
@@ -688,22 +700,20 @@ and a::
 render theme file in the *maps folder at the root of the sdcard*.
 
 
-Custom tiles based maps (local and remote)
+Mapurls: Custom tiles based maps (local and remote)
 +++++++++++++++++++++++++++++++++++++++++++++++++
 
-Custom tile sources appear in the main sources list if a definition of the 
-source is found in the *maps* folder.
-
-Tile Sources definitions are simple text files that need to have the 
-extention *.mapurl* to be recognised by geopaparazzi.
-
-* View [[`A (hopefully complete) `|.mapurl-parameters]]  .mapurl parameter list
-
-Let's see two different tile source definitions, one bound to a remote service 
-and one bound to a local.
+Mapurl files are simple text files containing definitions of tile sources, either local or remote.
+A mapurl file must have the file extension/suffix *.mapurl* to be recognised by Geopaparazzi.
 
 Remote Tile sources
 ~~~~~~~~~~~~~~~~~~~~~~
+
+By default, Geopaparazzi is configured to load mapnik rendered tiles live from the Internet, from OpenStreetMap's tile server. Compare the contents of the included mapnik.mapurl file for how this is done. You can exchange the OSM tile server with any other tile server as long as it adheres to the Mapurl URL conventions.
+
+Geopaparazzi will cache/store downloaded Mapurl tiles in a local MBTiles SQLite file, so pre-fetched tiles will remain viewable when Geopaparazzi is operated disconnected from a remote Mapurl source (in offline operation).
+
+Here are the basics of Mapurl definitions:
 
 An example for a remote tiles source is::
 
@@ -748,13 +758,16 @@ Important here are:
 * SRS=EPSG:4326
 * BBOX=XXX,YYY,XXX,YYY
 
+* View [[`A (hopefully complete) `|.mapurl-parameters]]  .mapurl parameter list
+
 Local Tile sources
 ~~~~~~~~~~~~~~~~~~~~~~
 
-Local tile sources are the most useful ones, since they can be used offline.
-Through those it is possible to load on any smarthphone complex maps as for 
+Just like your mapurl configuration may reference an online/remote tile
+sources, your mapurl setting may reference a local tile source for offline
+use. This way it's possible to load on any smarthphone complex maps as for 
 example the following map that has a technical basemap with shapefiles 
-overlayed in transparency:
+overlaid in transparency:
 
 .. figure:: wiki/images/46_tiles_source_ctp.png
    :align: center
