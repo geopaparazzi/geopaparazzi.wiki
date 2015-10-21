@@ -1,4 +1,5 @@
-.. contents::
+**This documentation is deprecated and is kept only for archive purposes. The official documentation can be read at http://www.geopaparazzi.eu . To contribute to it, check out the manual project: https://github.com/geopaparazzi/usermanual**
+
 
 =================================
 Geopaparazzi User Documentation
