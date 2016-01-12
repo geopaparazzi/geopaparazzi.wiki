@@ -1,7 +1,7 @@
 
 These are the code conventions we will from now on try to adhere to:
 
-http://source.android.com/source/code-style.html#follow-field-naming-conventions
+http://source.android.com/source/code-style.html
 
 If you want to contribute code to the project and have your pull requests accepted, this is the way to go.
 
