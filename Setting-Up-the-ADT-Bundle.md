@@ -212,18 +212,18 @@ Error Code: 132</pre>
 
 [[Android NDK Download page|http://developer.android.com/tools/sdk/ndk/index.html]]
 
-The latest version (as of `2013-12-22`) from `adt-bundle-linux/archive` directory :
-   * `wget http://dl.google.com/android/ndk/android-ndk-r9c-linux-x86_64.tar.bz2`
+The latest version (as of `2018-03-09`) from `adt-bundle-linux/archive` directory :
+   * `wget https://dl.google.com/android/repository/android-ndk-r16b-linux-x86_64.zip`
 * from `adt-bundle-linux` directory:
-   * `tar xvjf archive/android-ndk-r9c-linux-x86_64.tar.bz2`
+   * `unzip android-ndk-r16b-linux-x86_64.zip -d ../ndk`
 
-* you should now have a :
-   * `adt-bundle-linux/android-ndk-r9c` directory
+* you should now have, in the ndk/ directory a :
+   * `adt-bundle-linux/android-ndk-r16b` directory
 * now we must tell the system which ndk version is to be used (I have 4 of them):
    * add the following line in `.bashrc`
-      * `export PATH=$PATH:$ANDROID_BASE/android-ndk-r9c`
+      * `export PATH=$PATH:$ANDROID_BASE/ndk/android-ndk-r16b`
    * `which ndk-build` should bring:
-      * `/home/mj10777/gnu_source/adt-bundle-linux/android-ndk-r9c/ndk-build`
+      * `/home/mj10777/gnu_source/adt-bundle-linux/ndk/android-ndk-r16b/ndk-build`
 
 **Note**: changes in `.bashrc` are effective only in Terminals (re-) started after the change has been made
 
