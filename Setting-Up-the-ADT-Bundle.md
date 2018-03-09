@@ -1,10 +1,10 @@
 **Goals**:
-* [General Android Documentation links] (#OriginalDOC)
-* [How to install a development environment for Android] (#AndroidSDK)
+* [General Android Documentation links](#OriginalDOC)
+* [How to install a development environment for Android](#AndroidSDK)
    * samples of setting environment variables in `.bashrc` 
       * at the end of the page is a complete summery of the added commands
-* [Creation of a `keystore` to install a `release` version] (#Keystore)
-* [Download and compile the `geopaparazzi` application] (#Geopaparazzi)
+* [Creation of a `keystore` to install a `release` version](#Keystore)
+* [Download and compile the `geopaparazzi` application](#Geopaparazzi)
    * some `gradle` usage samples and the format of the `ant.properties` file
 * [List of some of the errors received before everything worked](#Errors)
 * [Installation of the Android NDK, to compile c/c++ librarys](#AndroidNDK)
@@ -25,12 +25,12 @@
 ***
 # <a name="OriginalDOC"/> Original Documentation Links
 
-* [[An introduction page for Developers|http://developer.android.com/develop/index.html ]]
-* [[Android SDK Original page Installing Bundle| http://developer.android.com/sdk/installing/bundle.html]] 
-* [[Android SDK Download page|http://developer.android.com/sdk/index.html#download]]
-* [[Android NDK Download page|http://developer.android.com/tools/sdk/ndk/index.html]]
-* [[ Signing Your Applications | http://developer.android.com/tools/publishing/app-signing.html]]
-* [[Using Ant to Automate Building Android Applications | http://www.androidengineer.com/2010/06/using-ant-to-automate-building-android.html]]
+* [An introduction page for Developers](http://developer.android.com/develop/index.html)
+* [Android SDK Original page Installing Bundle](http://developer.android.com/sdk/installing/bundle.html) 
+* [Android SDK Download page](http://developer.android.com/sdk/index.html#download)
+* [Android NDK Download page](http://developer.android.com/tools/sdk/ndk/index.html)
+* [Signing Your Applications](http://developer.android.com/tools/publishing/app-signing.html)
+* [Using Ant to Automate Building Android Applications](http://www.androidengineer.com/2010/06/using-ant-to-automate-building-android.html)
 
 ***
 # <a name="AndroidSDK"/> Android SDK / ADT-Bundle
